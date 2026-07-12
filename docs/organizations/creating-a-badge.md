@@ -61,3 +61,4 @@ If you hit the limit, you'll see an error when creating a new badge with a link 
 
 - [Issuing Credentials](issuing-a-credential.md)
 - [Bulk Issuance](bulk-issuance.md)
+- [Event Claim QR](event-claim-qr.md) — attendee self-claim at live events.

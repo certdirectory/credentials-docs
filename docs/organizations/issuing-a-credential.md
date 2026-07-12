@@ -86,5 +86,6 @@ Each unique **recipient email per organization per calendar month** counts as on
 ## Next
 
 - [Bulk Issuance](bulk-issuance.md)
+- [Event Claim QR](event-claim-qr.md) — let attendees self-claim at live events.
 - [Renewing Credentials](renewing-credentials.md)
 - [Revoking Credentials](revoking-credentials.md)

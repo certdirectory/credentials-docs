@@ -53,6 +53,7 @@ nav:
     - Renewal & Re-issuance Strategy: organizations/planning-renewals.md
     - Issuing Credentials: organizations/issuing-a-credential.md
     - Bulk Issuance: organizations/bulk-issuance.md
+    - Event Claim QR: organizations/event-claim-qr.md
     - Renewing Credentials: organizations/renewing-credentials.md
     - Revoking Credentials: organizations/revoking-credentials.md
     - Members & Roles: organizations/members-and-roles.md
