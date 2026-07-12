@@ -9,6 +9,7 @@ A high-level log of platform releases and notable changes. The most recent entri
 
 ### Q1 2026
 
+- **Event claim QR (self-claim at events).** Each badge now has a reusable QR code that issuers can activate for short, time-bound windows (1–60 minutes). Attendees scan and self-claim by entering their name and email — no account needed to start — on a mobile-first, org-branded claim page. Includes early-disable, a whole-QR kill switch (void / reactivate / rotate), and a per-window audit with claimant drill-down. See [Event Claim QR](../organizations/event-claim-qr.md).
 - **Differentiated email templates for renewals.** Renewal credential emails now use distinct subjects and copy ("Your credential has been renewed 🔄") to avoid confusing recipients with a generic "you've earned" message when they were actually receiving a renewal.
 - **Revoked tagline on public profile and dashboard.** Revoked credentials now display a clear `Revoked <date>` tagline under the credential card, mirroring the existing `Expired <date>` UI for expired credentials.
 - **Credential linking via supersession.** Renewing a credential now creates explicit OB3 supersession links (`supersedesCredentialId` / `supersededByCredentialId`) between the old and new credentials. Both verification pages display callouts pointing to the related credential.

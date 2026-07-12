@@ -89,4 +89,5 @@ Programmatic bulk issuance can be implemented as a loop of single-issue calls ag
 ## Next
 
 - [Issuing Credentials](issuing-a-credential.md)
+- [Event Claim QR](event-claim-qr.md) — attendee self-claim at live events.
 - [Renewing Credentials](renewing-credentials.md)
