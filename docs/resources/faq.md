@@ -121,13 +121,17 @@ Not yet. The API is small enough to use directly with `fetch`/`axios`/`requests`
 
 Once you've fetched the issuer's public key (from `/issuers/{slug}/did.json`) and the OB3 JSON for the credential, you can verify the signature with any Ed25519 library — no internet connection needed for that step. To check current revocation/expiration status, you'd still need to query our API or the issuer.
 
+### Someone sent me a badge image. How do I check it?
+
+Drop the original PNG file on the [lookup page](https://credentials.certdirectory.io/verify-lookup). It tells you whether we gave out that file, and whether the credential is still valid. A screenshot can't be checked. Ask the person for their credential link instead. See [Verifying a Credential](../verification/verifying-a-credential.md#2-look-it-up).
+
 ### What does the "Verified" mark next to an issuer mean?
 
 The issuing organization has [verified ownership of their domain](../organizations/domain-verification.md) via DNS TXT record. It's a stronger signal of issuer authenticity than a self-declared name alone.
 
 ### Why can't I see a credential's page?
 
-Either the issuer made it **private**, and then only the recipient and members of the issuing organization can open it when signed in, or there is no credential with that ID. The page tells you which.
+Either the issuer made it **private**, and then only the recipient and members of the issuing organization can open it when signed in, or there is no credential with that ID. The page tells you which. If it's your own credential, sign in with the email address it was sent to.
 
 ---
 

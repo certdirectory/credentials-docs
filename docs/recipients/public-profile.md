@@ -33,7 +33,7 @@ A credential appears on your public profile when **all** of these are true:
 2. The issuer marked it **public** when issuing.
 3. It hasn't been deleted from your wallet.
 
-Private credentials — those the issuer marked non-public — are still visible to you on your **dashboard**, but never on your public profile, and the verification URL won't render to logged-out viewers.
+Private credentials — those the issuer marked non-public — are still visible to you on your **dashboard**, but never on your public profile. Other people who open the link see "This credential is private".
 
 !!! note "Public/private is set at issue time"
     The public/private flag is currently set by the **issuer** when the credential is created. There is no recipient-side toggle to switch a credential between public and private after issuance.
