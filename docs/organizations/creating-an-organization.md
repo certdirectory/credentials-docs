@@ -12,7 +12,7 @@ Organizations are the **issuers** in CertDirectory. Every credential is signed b
 2. Fill in:
     - **Name** — your organization's display name. Shown on credentials, the public profile, and emails.
     - **Slug** — auto-generated from the name; appears in your public URL `/o/{slug}`. Edit if needed.
-    - **Website** — your organization's primary website. Required if you later want to verify your domain.
+    - **Website** — your organization's primary website. Check it carefully: **you cannot change it later**. Domain verification uses the same address.
     - **Description** — a short blurb shown on your public profile.
 3. Click **Create**.
 
@@ -29,7 +29,9 @@ New organizations start with status **`pending_review`**. While in this state yo
 
 You **cannot** issue credentials until you're **approved**. Approval is typically completed within one business day; you'll get an email when the status changes.
 
-If your organization is **rejected** (e.g. because the website doesn't load or the description is unclear), you'll get an email with the reason. You can update the org details and **resubmit** for review.
+If your organization is **rejected** (e.g. because the website doesn't load or the description is unclear), you'll get an email with the reason. Open your organization, click **Edit Details & Resubmit**, and save it to send it back for review. You can change the name and the description, or save them as they are if you repaired your website.
+
+You cannot change the website address. If it is wrong, create a new organization with the right one.
 
 If your organization is **suspended** later (for policy violations), issuance is paused but existing credentials remain verifiable.
 
@@ -55,12 +57,12 @@ Your organization automatically gets:
 
 | URL | What it serves |
 |---|---|
-| `/o/{slug}` | Public marketing page with stats and badge gallery. |
+| `/o/{slug}` | Your public page: who you are, your totals, and your badges with how long each one is valid. |
 | `/issuers/{slug}` | OB3 issuer profile (JSON-LD). |
 | `/issuers/{slug}/did.json` | DID document with your public key. |
 | `/issuers/{slug}/achievements` | Public catalogue of your badges (JSON-LD). |
 
-Customize the page by setting your **logo** (uploaded from the organization detail page) and keeping your **description** and **website** up to date.
+Customize the page by setting your **logo** (uploaded from the organization detail page) and writing a clear **description** when you create the organization.
 
 ## Subscription tier
 
