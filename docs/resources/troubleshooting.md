@@ -149,9 +149,9 @@ Common causes:
 
 You're on the Free plan. [Upgrade to Professional](../organizations/billing.md) to enable domain verification.
 
-### "Website URL is required"
+### "The website address of our organization is wrong"
 
-Set your organization's website on the org detail page first, then start verification.
+The address is fixed once the organization exists, and domain verification uses it. Create a new organization with the right address.
 
 ---
 
