@@ -23,27 +23,24 @@ When you go to the Issue page (or use Bulk Issue) and the recipient already has 
 
 ## What recipients see
 
-The renewal email is differentiated from a fresh issue:
+The email says that the credential is renewed:
 
-- Subject: e.g. "Your *AWS Fundamentals* credential has been renewed 🔄" (vs the standard "🏆 You've earned a new credential!").
-- Body explicitly mentions this is a renewal and that the original credential's status is now expired/revoked.
+- Subject: "Your AWS Fundamentals credential is renewed". A first credential has "Jane, you earned AWS Fundamentals". If you replace a **revoked** credential, it is "You have a new AWS Fundamentals credential".
+- The text says why there is a new one, and gives the ID of the credential it replaces.
 
-On the verification page, the new credential displays:
+On the verification pages:
 
-- A **"Supersedes"** callout with a link to the prior credential's verification page.
-
-The prior credential displays:
-
-- A **"Superseded by"** callout with a link to the new one.
+- The **new** credential has a **Renewal** section with a link to the one it renews.
+- The **old** one says "There is a newer version" and has a button, **Open newer credential**. If you had revoked it yourself, it still says "This credential was revoked", with a link to the new one.
 
 ## Linking metadata
 
-In the OB3 JSON-LD payload, supersession is captured via:
+The two credentials are linked in our records:
 
-- `supersedesCredentialId` — UUID of the prior credential.
-- `supersededByCredentialId` — UUID of the renewal.
+- `supersedesCredentialId` — the credential that this one renews.
+- `supersededByCredentialId` — the credential that renewed this one.
 
-These appear in API responses (`GET /api/v1/credentials/:id`) and in the public OB3 endpoint (`/credentials/:id/ob3`).
+The API uses these names, and the public [verification API](../verification/verifying-a-credential.md#check-it-from-your-own-code) returns the links as `supersedes` and `supersededBy`. They are not part of the signed Open Badges file.
 
 ## Bulk renewal
 

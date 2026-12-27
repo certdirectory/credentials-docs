@@ -44,11 +44,12 @@ Badges are templates — the *thing* you award.
 4. Check **Make this credential publicly verifiable** if you want anyone with the link to view it (recommended).
 5. Click **Issue credential**.
 
-The recipient receives an email with a **View & Verify** link pointing at `/verify/{credential-id}`.
+The recipient receives an email with a **View your credential** button that opens `/verify/{credential-id}`.
 
 ## 6. Verify the credential
-![verify badge](../images/certdirectory-verify-badge.gif)
-Open the verification link. You'll see the credential's status (**Valid**), the badge image, the issuer, the recipient, the issue date, the skills, and live signature/expiration checks.
+![The verification page of a valid credential](../images/verify-page.png)
+
+Open the verification link. The top of the page says **This credential is valid**. Below it are the badge, the recipient, the issuer, the dates, the skills and the result of each check. See [Verifying a Credential](../verification/verifying-a-credential.md).
 
 That's it — your first verifiable credential is live.
 

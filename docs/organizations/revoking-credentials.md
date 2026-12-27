@@ -6,7 +6,6 @@ Revoke a credential when it should no longer be considered valid — for example
 
 - Sets `revokedAt` on the credential and stores your **reason**.
 - Updates the credential's status to **Revoked**, surfaced everywhere it appears: the verification page, the public profile, the dashboard, and the OB3 JSON.
-- Triggers verification logs to record subsequent verification attempts as failed.
 
 The credential **remains accessible** at its verification URL — that's the whole point of a tamper-evident system: you can always see that something *was* a credential, but the platform clearly marks it as no longer valid.
 
@@ -25,16 +24,17 @@ The credential **remains accessible** at its verification URL — that's the who
     - `Re-certification failed.`
 5. Click **Confirm Revoke**.
 
-The reason is stored on the credential and may be shown publicly on the verification page.
+The reason is stored on the credential and **shown publicly** on the verification page, so don't put personal details in it.
 
 ## What recipients & verifiers see
 
 On the **public verification page** (`/verify/{credential-id}`):
 
-- The status badge changes to **Revoked**.
-- A red banner appears with "Revoked on {date}" and the reason (if provided).
-- The detailed verification checks show **Not Revoked** as failed (red).
-- Sharing actions (LinkedIn, embed) are still possible but display the revoked status prominently.
+- The top of the page turns red and says "This credential was revoked", with the date and "Do not rely on it".
+- Your reason is shown under **Reason from the issuer**.
+- Under **Verification**, the last check says "It was revoked".
+- The holder no longer sees the buttons to share it, add it to LinkedIn or embed it.
+- If you issued a new one since, the page links to it.
 
 On the **public profile** (`/u/{slug}`) and the **dashboard**, revoked credentials show a small `Revoked <date>` tagline under the credential card and use red accents for the date label.
 
@@ -66,7 +66,7 @@ Revoked credentials:
 
 - **Stay** in your credentials list for audit purposes (filter `status=revoked`).
 - **Don't free up** monthly quota — the recipient was already counted that month.
-- **Cannot be claimed** if they were unclaimed at the time of revocation.
+- **Can no longer be claimed from the verification page** if the recipient hadn't claimed them yet.
 - **Can be replaced** by issuing again, which creates a renewal-style supersession link.
 
 ## Next

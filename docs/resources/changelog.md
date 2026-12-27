@@ -7,6 +7,12 @@ A high-level log of platform releases and notable changes. The most recent entri
 
 ## 2026
 
+### Q4 2026
+
+- **New verification page.** One clear answer at the top (valid, expired, revoked, replaced by a newer one, and more), a cleaner view of the credential, and a layout made for phones. An unclaimed credential is now shown as valid. Holders can add it to LinkedIn, share it and embed it from the same page. See [Verifying a Credential](../verification/verifying-a-credential.md).
+- **The signature counts first.** A credential whose signature doesn't match the issuer is never shown as valid.
+- **New emails.** All emails have a new, simpler design. Credential emails come in the issuer's name, with its logo, and show the dates and the credential ID.
+
 ### Q1 2026
 
 - **Event claim QR (self-claim at events).** Each badge now has a reusable QR code that issuers can activate for short, time-bound windows (1–60 minutes). Attendees scan and self-claim by entering their name and email — no account needed to start — on a mobile-first, org-branded claim page. Includes early-disable, a whole-QR kill switch (void / reactivate / rotate), and a per-window audit with claimant drill-down. See [Event Claim QR](../organizations/event-claim-qr.md).

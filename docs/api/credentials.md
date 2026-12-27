@@ -143,7 +143,7 @@ No authentication required:
 GET /api/verify/{credential-id}
 ```
 
-`credential-id` here is either the short ID (`CRD-…`) or the UUID. See [Verifying a Credential](../verification/verifying-a-credential.md) for the response shape.
+`credential-id` here is the short ID (`CRD-…`), not the UUID. See [Verifying a Credential](../verification/verifying-a-credential.md) for the response shape.
 
 ## Get the OB3 JSON-LD (public)
 
@@ -151,7 +151,7 @@ GET /api/verify/{credential-id}
 GET /credentials/{credential-id}/ob3
 ```
 
-Returns the signed Open Badges 3.0 JSON-LD payload. Returns `403` if the credential is private and the request is unauthenticated.
+Returns the signed Open Badges 3.0 JSON-LD payload. Returns `403` if the credential is private.
 
 ## Get the baked PNG (public)
 

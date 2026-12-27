@@ -57,8 +57,8 @@ issued ──► pending ──► (recipient claims) ──► valid ──► 
    └────────► revoked  ◄────────────────────────┘
 ```
 
-- **pending** — issued but not yet claimed by the recipient.
-- **valid** — claimed (or unclaimed and public), unexpired, unrevoked.
+- **pending** — issued but not yet claimed by the recipient. It is already valid, and its verification page says so.
+- **valid** — claimed, not expired and not revoked.
 - **expired** — past its expiration date.
 - **revoked** — explicitly revoked by an org admin or owner; remains verifiable but flagged.
 
