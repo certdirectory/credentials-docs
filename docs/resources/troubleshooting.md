@@ -12,13 +12,27 @@ Common issues and how to resolve them.
 4. Add `notifications@credentials.certdirectory.io` to your contacts.
 5. Some corporate email systems block external senders. Try a personal email if it's available.
 
-### "The link to confirm my email has expired"
+### "This link no longer works"
 
-The link works for 24 hours, and only the newest one works. Sign in with your email and password. The "Check your email" page opens, and **Resend link** sends you a new one.
+- The link to confirm your email works for 24 hours. The link to reset your password works for 1 hour, and only once.
+- Only the link in the newest email works. If you asked for more than one, open the last one.
+- Click **Send new link** on the page. If the page offers **Sign in** instead, sign in with your email and password. If your email isn't confirmed yet, the "Check your email" page opens, and **Resend link** sends you a new one.
+
+### "This password is not right" when I confirm my email
+
+The page asks for the password you chose when you created the account. If you forgot it, or never chose one, click **Choose a new password** on the same page.
+
+### "Your email is already confirmed"
+
+There is nothing left to do. Click **Sign in**.
+
+### The email to reset my password never arrived
+
+Check your spam folder, and check that you used the address of your account. For privacy, the page doesn't say whether an address has an account. If you signed up with Google, you can use **Continue with Google** instead.
 
 ### I see "Check your email" when I sign in
 
-You haven't confirmed your email address yet. Click the link in the email "Confirm your email for CertDirectory Credentials" first. If the email isn't there, see above.
+You haven't confirmed your email address yet. Open the link in the email "Confirm your email for CertDirectory Credentials" and enter your password there. If the email isn't there, see above.
 
 ### "You already have an account"
 

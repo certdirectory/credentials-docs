@@ -8,7 +8,7 @@ Issue your first verifiable credential in about five minutes.
 
 1. Go to [credentials.certdirectory.io](https://credentials.certdirectory.io) and click **Get Started**.
 2. Click **Continue with Google**, or enter your name, email and a password.
-3. If you chose a password, open the email we send you and click **Confirm your email**. Then sign in. (You can't create organizations until your email is confirmed.)
+3. If you chose a password, open the email we send you, click **Confirm your email** and enter the password. You are signed in then. (You can't create organizations until your email is confirmed.)
 
 ## 2. Create an organization
 
