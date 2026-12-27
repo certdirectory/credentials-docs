@@ -32,6 +32,8 @@ GET https://credentials.certdirectory.io/credentials/{credential-id}/ob3
 
 (Returns `403` for private credentials.)
 
+The file is the credential as we signed it. If the issuer changes its name, logo or website later, the file stays the same, so its signature still matches. Credentials signed before 30 January 2026 are an exception: other tools may not confirm their file, so check those on their [verification page](verifying-a-credential.md).
+
 ### Issuer profile (DID)
 
 Each organization publishes:
@@ -74,12 +76,36 @@ Download a baked PNG at:
 GET https://credentials.certdirectory.io/api/credentials/{credential-id}/baked
 ```
 
-Read a baked PNG again. For credentials issued on CertDirectory this also checks the signature. PNGs from other issuers are read, but their signature is not checked:
+Check a baked PNG (smaller than 5 MB):
 
 ```
 POST https://credentials.certdirectory.io/api/credentials/verify-image
 Content-Type: multipart/form-data
 ```
+
+We read the credential inside the image and compare it with our own copy. Response, shortened:
+
+```json
+{
+  "isBaked": true,
+  "extracted": true,
+  "credential": { "...": "what the file says" },
+  "credentialId": "CRD-ZBUYQMTA",
+  "genuine": true,
+  "saysIssuedHere": true
+}
+```
+
+| Field | Meaning |
+|---|---|
+| `genuine` | `true` only if CertDirectory gave out this file and nobody has changed it |
+| `credentialId` | The credential in our records that the file names. Missing if there is none |
+| `saysIssuedHere` | The file says that a CertDirectory issuer issued it. On its own this proves nothing |
+| `credential` | The content of the file. Don't rely on it unless `genuine` is `true` |
+
+`genuine` doesn't tell you whether the credential has expired or was revoked. For that, [ask for the credential by its ID](verifying-a-credential.md#check-it-from-your-own-code). We don't check the signature of PNGs from other platforms.
+
+If there is no credential to read, the answer is `400` with one of these in `error`: `not_png`, `not_baked` or `invalid_credential`.
 
 ### Importing external OB3 credentials
 

@@ -41,7 +41,9 @@ Each credential can only be claimed once. If the page says "Someone has already 
 
 ### …the credential is private?
 
-If the issuer made the credential private, the page says "This credential is private" until you sign in. If you don't see it after signing in, open your **Dashboard** and claim it there.
+If the issuer made the credential private, the page says "This credential is private" until you sign in. Click **Sign in** and use the email address the credential was sent to. The page then opens, and you can claim the credential there.
+
+If you're new, [create an account](creating-an-account.md) with that email address first. Then open the link in the credential email again.
 
 ### …you don't have an account yet?
 
