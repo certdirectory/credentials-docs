@@ -36,7 +36,9 @@ On the **public verification page** (`/verify/{credential-id}`):
 - The holder no longer sees the buttons to share it, add it to LinkedIn or embed it.
 - If you issued a new one since, the page links to it.
 
-On the **public profile** (`/u/{slug}`) and the **dashboard**, revoked credentials show a small `Revoked <date>` tagline under the credential card and use red accents for the date label.
+On the holder's **public profile** (`/u/{slug}`), the credential is marked **Revoked** in red. On their **dashboard** it shows `Revoked <date>`.
+
+A credential that was revoked only because you **renewed** it is marked **Replaced** on the profile. You did not withdraw it.
 
 ## Revocation is intentional and durable
 

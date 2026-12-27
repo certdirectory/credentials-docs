@@ -14,7 +14,7 @@ When you create a badge the single most important choice is whether to set **"Ex
 | Badge setup | Can the same recipient receive it more than once? | Recipient can renew? | Best for |
 |---|---|---|---|
 | **No expiration** (`expiresInDays` left blank) | ❌ No — the platform blocks issuing the same badge to the same recipient twice. | No renewal needed. | One-time achievements — a passed exam, a completed course, a conference attended. |
-| **With expiration** (e.g. `expiresInDays: 365`) | ✅ Yes, but the new credential **supersedes** (replaces) the old one via Open Badges 3.0 linking. The old credential is no longer the "latest" one on their profile. | Yes. Either you or the recipient can re-issue once the credential is near or past expiry. | Time-sensitive qualifications — security certs, role-based credentials, annually-renewed memberships. |
+| **With expiration** (e.g. `expiresInDays: 365`) | ✅ Yes, but the new credential **supersedes** (replaces) the old one via Open Badges 3.0 linking. The old credential is marked "Replaced" on their profile. | Yes. Either you or the recipient can re-issue once the credential is near or past expiry. | Time-sensitive qualifications — security certs, role-based credentials, annually-renewed memberships. |
 
 !!! note "The platform enforces this automatically"
     If you try to issue a no-expiry badge to a recipient who already has one, the issue form stops you with a clear *"already issued"* message. You don't have to police it yourself.

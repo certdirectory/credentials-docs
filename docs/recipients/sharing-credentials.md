@@ -66,7 +66,7 @@ These are on every credential's page, for everyone who can see it.
 
 ## Public profile
 
-Your public profile at `/u/{profile-slug}` shows all the credentials you've claimed (that the issuer marked public). Set up your profile slug at **Profile → Edit** so you have a clean URL to share. See [Public Profile](public-profile.md).
+Your public profile at `/u/{profile-slug}` shows all the credentials you've claimed, except private ones. **Copy profile link** on that page copies its address, and **Edit profile** lets you change it. See [Public Profile](public-profile.md).
 
 ## What about private credentials?
 

@@ -1,70 +1,70 @@
 # Public Profile
 
-Every signed-in user gets a public profile at `https://credentials.certdirectory.io/u/{profile-slug}` — a single page showcasing all your claimed credentials.
+Everyone with an account has a public profile at `https://credentials.certdirectory.io/u/{profile-slug}`: one page with all the credentials you have claimed. Anyone with the link can open it, without an account.
 
-## Set up your profile
+![Your own public profile, with the bar that only you can see](../images/public-profile.png)
 
-Go to **Profile → Edit** (or `/profile/edit`) to configure:
+To find yours, sign in and choose **My Profile** at the top of your dashboard. On the public pages, it is **Your profile** in the menu under your initials. **Copy profile link** copies its address.
+
+## What it shows
+
+- Your **name**, your **photo** (or your initials) and the month you joined.
+- A link to your **LinkedIn profile**, if you added one.
+- How many **credentials** you have, and how many of them are **current**.
+- **Credentials** issued through CertDirectory, the newest first. Click one to open its [verification page](../verification/verifying-a-credential.md).
+- Credentials **from other platforms** that you imported.
+
+Each credential says what state it is in:
+
+| State | What it means |
+|---|---|
+| **Valid** | You can rely on it. |
+| **Expired** | It was genuine, but it is out of date. |
+| **Replaced** | The issuer renewed it, so there is a newer one. |
+| **Revoked** | The issuer withdrew it. |
+| **Imported** | You added it from another platform. We do not check it. |
+
+## Which credentials show
+
+A credential shows on your profile when both are true:
+
+1. You have **claimed** it.
+2. The issuer made it **public**.
+
+When a credential is waiting for you, your profile tells you so. Only you see that message. Choose **Open dashboard** and claim it there. See [Claiming a Credential](claiming-a-credential.md).
+
+A **renewed** credential has to be claimed again. Until you do, your profile only shows the old one, marked **Replaced**.
+
+**Private** credentials never show on your profile, but you can always find them on your **dashboard**.
+
+!!! note "Public or private is the issuer's choice"
+    The issuer decides this when they issue the credential, and it cannot be changed afterwards.
+
+## Edit your profile
+
+Choose **Edit profile** in the bar on your profile.
 
 | Field | What it does |
 |---|---|
-| **First name** & **last name** | Displayed as the page title. |
-| **Profile slug** | The URL-safe identifier in your profile URL. Must be unique. |
-| **LinkedIn URL** | Adds a "LinkedIn Profile" link button to your public profile. |
-| **Avatar** | Profile picture (PNG/JPEG/WebP, max 5 MB). Upload from this page; click **Remove avatar** to delete. |
+| **Photo** | PNG, JPEG or WebP, up to 5 MB. Without one, your profile shows your initials. |
+| **First name** and **last name** | The title of your profile. The name on a credential comes from its issuer and does not change. |
+| **Profile URL** | The last part of your profile's address. We make one from your name when you create your account. Lowercase letters, numbers and hyphens, at least 3 characters. |
+| **LinkedIn profile** | The full address, such as `https://linkedin.com/in/your-name`. |
 
-Pick your profile slug carefully — it's part of every link you share. You can change it later, but old links stop working.
+!!! warning
+    When you change your profile URL, links to the old one stop working.
 
-## What's shown on your profile
+## Import credentials from other platforms
 
-Your public profile includes:
+Choose **Import credential** on your profile. You can upload the badge image (PNG) or the JSON file that the other platform gave you, or paste the JSON. It has to be an Open Badges 3.0 credential.
 
-- Your **name**, **avatar**, and **LinkedIn link** (if set).
-- **Quick stats** — total credentials, total issuers, etc.
-- A grid of **platform credentials** (issued through CertDirectory) that have been claimed and marked public by the issuer.
-- A grid of **imported credentials** (Open Badges from other platforms you've imported into your wallet).
-- Owner-only actions: **Edit profile** and **Export all credentials (JSON)**.
+Imported credentials show under **From other platforms**. Your profile says that we do not check them, because we do not check their signature. When the credential contains a web address, its card links there.
 
-## What controls visibility
+## Download your credentials
 
-A credential appears on your public profile when **all** of these are true:
+**Download credentials** on your profile saves one JSON file with your public credentials from CertDirectory, as a [Verifiable Presentation](../verification/open-badges.md#exporting-your-wallet). Keep it as a copy, or use it in another Open Badges 3.0 wallet.
 
-1. It's been **claimed** by you.
-2. The issuer marked it **public** when issuing.
-3. It hasn't been deleted from your wallet.
-
-Private credentials — those the issuer marked non-public — are still visible to you on your **dashboard**, but never on your public profile. Other people who open the link see "This credential is private".
-
-!!! note "Public/private is set at issue time"
-    The public/private flag is currently set by the **issuer** when the credential is created. There is no recipient-side toggle to switch a credential between public and private after issuance.
-
-## Sharing your profile URL
-
-Once your slug is set, share your profile anywhere:
-
-```
-https://credentials.certdirectory.io/u/your-slug
-```
-
-A great place to put it: email signature, resume, LinkedIn "Contact info → Website", personal site.
-
-## Importing external credentials
-
-Got Open Badges 3.0 credentials from other platforms? Use **Import credentials** (`/credentials/import`) to add them to your wallet:
-
-- Upload a **baked PNG** (badge image with embedded OB3 data).
-- Upload a **JSON file** (raw OB3 credential).
-- Or **paste** the JSON directly.
-
-Imported credentials appear on your public profile alongside platform-issued credentials, in a separate "Imported" section.
-
-## Exporting your wallet
-
-The **Export All (JSON)** button on your profile downloads a Verifiable Presentation (VP) containing every credential in your wallet. Useful for:
-
-- Archiving.
-- Migrating to another OB3-compatible wallet.
-- Programmatic processing.
+Private and imported credentials are not in the file. A private credential cannot be downloaded. You can get an imported one from the platform that issued it.
 
 ## Next
 

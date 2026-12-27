@@ -3,9 +3,9 @@
 You don't strictly need an account to *receive* a credential — anyone with the verification link can already see it. But creating an account lets you:
 
 - **Claim** credentials so they're permanently linked to you.
-- Build a **public profile** at `/u/your-slug` showcasing all your credentials.
+- Have a **public profile** at `/u/your-slug` with the credentials you have claimed.
 - **Import** Open Badges 3.0 credentials you've earned on other platforms.
-- **Export** your wallet as a Verifiable Presentation (VP).
+- **Download** your public credentials as one file.
 
 ## Sign up
 
@@ -55,8 +55,8 @@ If you came from a credential, you go back to it. Otherwise you go to your **Das
 
 When a credential is *issued* to your email, it's already publicly verifiable. **Claiming** it (see [Claiming a Credential](claiming-a-credential.md)) does two things:
 
-1. Permanently links it to your user account, so it appears in your dashboard and on your public profile.
-2. Lets you decide whether to display it on your public profile.
+1. Permanently links it to your user account.
+2. Shows it on your [public profile](public-profile.md), unless the issuer made it private.
 
 ## Next
 
