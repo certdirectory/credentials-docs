@@ -28,10 +28,11 @@ Yes. It is valid from the moment it is issued. Claiming adds it to your profile 
 
 ### I claimed the credential — but it's not showing up on my public profile.
 
-Two possibilities:
+The issuer made it **private**. Private credentials never show on your public profile, but you can find them on your dashboard. Only the issuer can change this, by issuing a new one.
 
-1. The issuer marked the credential as **private**. Private credentials never appear on your public profile.
-2. You haven't set a **profile slug** yet. Go to **Profile → Edit** and set one.
+### My public profile says that my credential is "Replaced".
+
+The issuer renewed it, so there is a newer one. If your profile does not show the newer one, it is waiting for you: a renewed credential has to be claimed again. Open your **Dashboard** and claim it. The old one stays on your profile, marked "Replaced".
 
 ### The email I was issued to is no longer my main email. Can I still claim it?
 
@@ -43,7 +44,7 @@ Not from the recipient side. Public/private is currently set by the issuer at is
 
 ### Can I import credentials from Credly, Badgr, or other Open Badges platforms?
 
-Yes — go to **Credentials → Import** (`/credentials/import`). Upload the baked PNG, the OB3 JSON file, or paste the JSON directly. Imported credentials appear on your public profile in a separate "Imported" section.
+Yes, when they are Open Badges 3.0 credentials. Choose **Import credential** on your public profile. Upload the badge image (PNG) or the JSON file, or paste the JSON. They show on your profile under **From other platforms**, which says that we do not check them. See [Public Profile](../recipients/public-profile.md#import-credentials-from-other-platforms).
 
 ---
 
@@ -67,7 +68,7 @@ Yes. A user can own and operate any number of organizations, each with its own s
 
 ### How do I migrate from another credentialing platform?
 
-Export your existing credentials in OB3 JSON-LD format from your current platform. Recipients can self-import via [Import credentials](../recipients/public-profile.md#importing-external-credentials). For bulk migration of historical credentials issued under your own organization, contact us — we have tooling to ingest your existing data.
+Export your existing credentials in OB3 JSON-LD format from your current platform. Recipients can self-import via [Import credentials](../recipients/public-profile.md#import-credentials-from-other-platforms). For bulk migration of historical credentials issued under your own organization, contact us — we have tooling to ingest your existing data.
 
 ### Why does my badge image look pixelated?
 

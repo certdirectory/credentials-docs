@@ -2,6 +2,9 @@
 
 Re-issue a credential to the same recipient for the same badge. The new credential **supersedes** the original, preserving the full history while making the latest one canonical.
 
+!!! note "The recipient has to claim the new one"
+    On their [public profile](../recipients/public-profile.md) the old credential is marked **Replaced**, and the new one shows once they have claimed it. The verification page of the old one links to the new one straight away.
+
 ## When to renew
 
 - A credential has **expired** and you want the recipient to have a current one.

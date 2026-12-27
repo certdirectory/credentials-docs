@@ -9,6 +9,9 @@ A high-level log of platform releases and notable changes. The most recent entri
 
 ### Q4 2026
 
+- **New public pages.** The public pages of an issuer, a badge and a person who earned credentials have a new look, and work well on phones.
+- **Public profiles show claimed credentials only.** A new credential shows on your [public profile](../recipients/public-profile.md) once you have claimed it. After a renewal, the old credential says **Replaced** instead of "Revoked", and imported credentials say that we do not check them.
+- **Your LinkedIn link stays.** Saving **Edit profile** used to remove the LinkedIn link from your profile. If yours is gone, add it again.
 - **New sign-in and sign-up pages.** Create an account from a credential's page and you come back to that credential. **Sign in to claim** now claims it as soon as you are signed in. See [Creating an Account](../recipients/creating-an-account.md).
 - **New lookup page.** Look up a credential by its ID or its link, or check a badge file. Only a badge file that we gave out is confirmed. See [Verifying a Credential](../verification/verifying-a-credential.md).
 - **New verification page.** One clear answer at the top (valid, expired, revoked, replaced by a newer one, and more), a cleaner view of the credential, and a layout made for phones. An unclaimed credential is now shown as valid. Holders can add it to LinkedIn, share it and embed it from the same page. See [Verifying a Credential](../verification/verifying-a-credential.md).
