@@ -52,7 +52,7 @@ If you're new, click **Sign in** and then **Create an account**, and use that em
 Click **Create account** on the credential's page.
 
 - With **Continue with Google**, you come back to the credential and it is claimed straight away.
-- With an email and password, you confirm your email address first. The link in that email brings you back to the credential. Click **Sign in to claim** and sign in.
+- With an email and password, you confirm your email address first. Open the link in that email and enter your password. You are signed in and come back to the credential. Click **Claim this credential**.
 
 See [Creating an Account](creating-an-account.md).
 

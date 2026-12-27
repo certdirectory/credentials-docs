@@ -16,7 +16,12 @@ You don't strictly need an account to *receive* a credential — anyone with the
     - **Continue with Google**. This uses your Google account, and you are signed in straight away.
     - **Email and password**. Enter your first name, last name, email and a password. The password needs at least 8 characters, with a capital letter, a small letter and a number. Click **Show** to check what you typed.
 3. If you used a password, the page says **Check your email**. Open the email "Confirm your email for CertDirectory Credentials" and click **Confirm your email**. The link works for 24 hours.
-4. Sign in with your email and password.
+4. Enter the password you chose and click **Confirm and sign in**. You are signed in, and go on to the credential you came from or to your dashboard.
+
+![The page to confirm your email address](../images/confirm-email-page.png)
+
+!!! info "Why we ask for the password again"
+    Someone else could sign up with your email address and a password of their own. So the link alone is not enough: it takes the password as well. If you forgot it, or never chose one, click **Choose a new password** on the same page. The old password then stops working.
 
 !!! tip "If you don't see the email"
     Look in your spam folder, then click **Resend link** on the "Check your email" page. You can do this 3 times every 15 minutes. Use the newest email: older links no longer work.
@@ -28,6 +33,14 @@ If the page says **You already have an account**, sign in, or click **Set a new 
 - Go to [credentials.certdirectory.io/login](https://credentials.certdirectory.io/login) and use your email and password, or **Continue with Google**.
 - If you haven't confirmed your email yet, you see **Check your email**, where you can ask for a new link.
 - If the page says "This email and password do not match" and you signed up with Google, use **Continue with Google**.
+
+## Forgot your password?
+
+1. On the sign-in page, click **Forgot password?**, enter your email and click **Send reset link**.
+2. Open the email "Reset your CertDirectory Credentials password" and click **Reset your password**. The link works for 1 hour, and only once.
+3. Enter a new password and click **Save and sign in**.
+
+If no email arrives, look in your spam folder, and check that you used the address of your account. For privacy, the page doesn't say whether an address has an account. You can ask for a link 3 times every 15 minutes.
 
 ## After signing in
 

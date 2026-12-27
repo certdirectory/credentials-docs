@@ -42,7 +42,7 @@ Accept: application/json
 
 - **Global IP limit:** 100 requests/minute.
 - **Per API key:** default 60 requests/minute (configurable per key).
-- **Resending the email to confirm an address:** 3 requests / 15 minutes for each email address.
+- **Emails to confirm an address or to reset a password:** 3 requests of each kind / 15 minutes for each email address.
 
 Responses include the headers `X-RateLimit-Limit`, `X-RateLimit-Remaining`, and `X-RateLimit-Reset`. See [Rate Limits](rate-limits.md).
 
