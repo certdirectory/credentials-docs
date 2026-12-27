@@ -9,6 +9,8 @@ A high-level log of platform releases and notable changes. The most recent entri
 
 ### Q4 2026
 
+- **New sign-in and sign-up pages.** Create an account from a credential's page and you come back to that credential. **Sign in to claim** now claims it as soon as you are signed in. See [Creating an Account](../recipients/creating-an-account.md).
+- **New lookup page.** Look up a credential by its ID or its link, or check a badge file. Only a badge file that we gave out is confirmed. See [Verifying a Credential](../verification/verifying-a-credential.md).
 - **New verification page.** One clear answer at the top (valid, expired, revoked, replaced by a newer one, and more), a cleaner view of the credential, and a layout made for phones. An unclaimed credential is now shown as valid. Holders can add it to LinkedIn, share it and embed it from the same page. See [Verifying a Credential](../verification/verifying-a-credential.md).
 - **The signature counts first.** A credential whose signature doesn't match the issuer is never shown as valid.
 - **New emails.** All emails have a new, simpler design. Credential emails come in the issuer's name, with its logo, and show the dates and the credential ID.

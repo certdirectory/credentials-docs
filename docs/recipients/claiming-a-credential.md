@@ -17,10 +17,12 @@ If the credential replaces an older one, the email says so. The subject is then 
 ![The verification page of a credential that has not been claimed](../images/verify-page-claim.png)
 
 1. Click **View your credential** in the email. The page shows the credential as **valid** and says that you haven't claimed it yet.
-2. Click **Sign in to claim**, or **Create account** if you're new. After signing in you come back to the same page.
-3. Click **Claim this credential**.
+2. Click **Sign in to claim**, or **Create account** if you're new. Use the email address that got the email.
+3. Sign in. You come back to the same page, and the credential is claimed.
 
 The page then says "You have claimed this credential" and shows the date under **Claimed**.
+
+If you are signed in already, click **Claim this credential** instead.
 
 The credential now also appears in your **Dashboard** under "Your Credentials" and, unless the issuer made it private, on your public profile.
 
@@ -43,11 +45,16 @@ Each credential can only be claimed once. If the page says "Someone has already 
 
 If the issuer made the credential private, the page says "This credential is private" until you sign in. Click **Sign in** and use the email address the credential was sent to. The page then opens, and you can claim the credential there.
 
-If you're new, [create an account](creating-an-account.md) with that email address first. Then open the link in the credential email again.
+If you're new, click **Sign in** and then **Create an account**, and use that email address. You come back to the credential afterwards.
 
 ### …you don't have an account yet?
 
-Click **Create account** and confirm your email address. Then open the link in the credential email again to claim it.
+Click **Create account** on the credential's page.
+
+- With **Continue with Google**, you come back to the credential and it is claimed straight away.
+- With an email and password, you confirm your email address first. The link in that email brings you back to the credential. Click **Sign in to claim** and sign in.
+
+See [Creating an Account](creating-an-account.md).
 
 ### …the credential has expired or been revoked before you claimed it?
 

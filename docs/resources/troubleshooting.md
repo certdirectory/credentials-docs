@@ -4,21 +4,29 @@ Common issues and how to resolve them.
 
 ## Sign-up & email verification
 
-### "Verification email never arrived"
+### "The email to confirm my address never arrived"
 
 1. Check your spam/junk folder.
 2. Wait 1–2 minutes — email delivery can be slightly delayed.
-3. From the login page, click **Resend verification email** (allowed 3 times per 15 minutes).
-4. Add `noreply@certdirectory.io` to your contacts.
+3. Click **Resend link** on the "Check your email" page (allowed 3 times per 15 minutes). If you have closed that page, sign in with your email and password, and it opens again.
+4. Add `notifications@credentials.certdirectory.io` to your contacts.
 5. Some corporate email systems block external senders. Try a personal email if it's available.
 
-### "Email verification link expired"
+### "The link to confirm my email has expired"
 
-Verification links are valid for a limited time. Sign in (you'll get a `EMAIL_NOT_VERIFIED` error), then use **Resend verification email** from the login screen — that sends a fresh link.
+The link works for 24 hours, and only the newest one works. Sign in with your email and password. The "Check your email" page opens, and **Resend link** sends you a new one.
 
-### "I get `EMAIL_NOT_VERIFIED` when signing in"
+### I see "Check your email" when I sign in
 
-Click the verification link in your email first. If the email isn't there, see above.
+You haven't confirmed your email address yet. Click the link in the email "Confirm your email for CertDirectory Credentials" first. If the email isn't there, see above.
+
+### "You already have an account"
+
+Someone, probably you, has used this email address here before. Sign in, or click **Set a new password** to get a link by email. If you signed up with Google, use **Continue with Google**.
+
+### "There were too many tries"
+
+Wait as long as the message says, then try again.
 
 ---
 

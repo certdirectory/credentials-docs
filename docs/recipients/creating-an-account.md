@@ -9,23 +9,29 @@ You don't strictly need an account to *receive* a credential — anyone with the
 
 ## Sign up
 
-1. Go to [credentials.certdirectory.io/register](https://credentials.certdirectory.io/register).
-2. Choose either:
-    - **Email + password** — enter your first name, last name, email, and a password (must include upper & lower case, a number, and a symbol; minimum length enforced).
-    - **Continue with Google** — uses your Google account; email is auto-verified.
-3. If you signed up with email, you'll receive a **verification email**. Click the link to activate your account, then return and sign in.
+![The page to create an account](../images/register-page.png)
 
-!!! tip "If you don't see the verification email"
-    Check spam, then use **Resend verification** on the login screen — you can do this 3 times every 15 minutes per email.
+1. Go to [credentials.certdirectory.io/register](https://credentials.certdirectory.io/register). If you got a credential, open it first and click **Create account** there. Then you come back to that credential afterwards.
+2. Choose either:
+    - **Continue with Google**. This uses your Google account, and you are signed in straight away.
+    - **Email and password**. Enter your first name, last name, email and a password. The password needs at least 8 characters, with a capital letter, a small letter and a number. Click **Show** to check what you typed.
+3. If you used a password, the page says **Check your email**. Open the email "Confirm your email for CertDirectory Credentials" and click **Confirm your email**. The link works for 24 hours.
+4. Sign in with your email and password.
+
+!!! tip "If you don't see the email"
+    Look in your spam folder, then click **Resend link** on the "Check your email" page. You can do this 3 times every 15 minutes. Use the newest email: older links no longer work.
+
+If the page says **You already have an account**, sign in, or click **Set a new password**. This also works if you made your account with Google and want a password as well.
 
 ## Sign in
 
-- Email + password, or **Continue with Google**.
-- If you try to sign in before verifying your email, you'll get a clear `EMAIL_NOT_VERIFIED` message with a link to resend the verification email.
+- Go to [credentials.certdirectory.io/login](https://credentials.certdirectory.io/login) and use your email and password, or **Continue with Google**.
+- If you haven't confirmed your email yet, you see **Check your email**, where you can ask for a new link.
+- If the page says "This email and password do not match" and you signed up with Google, use **Continue with Google**.
 
 ## After signing in
 
-You're taken to your **Dashboard** at `/dashboard`, which shows:
+If you came from a credential, you go back to it. Otherwise you go to your **Dashboard** at `/dashboard`, which shows:
 
 - **Pending credentials** — credentials issued to your email that you haven't claimed yet.
 - **Your credentials** — credentials you've claimed.
