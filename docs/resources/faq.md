@@ -22,9 +22,9 @@ The product is currently closed-source. The documentation site you're reading is
 
 No. The credential email contains a verification link that anyone can open. You only need an account if you want to **claim** the credential to your wallet, build a public profile, or import external credentials.
 
-### Why does my credential show as "Pending"?
+### The page says I haven't claimed my credential. Is it still valid?
 
-It's been issued but you haven't claimed it yet. Open the verification link in your email and click **Claim This Credential** after signing in.
+Yes. It is valid from the moment it is issued. Claiming adds it to your profile and lets you share it from its page. Open the link in your email, sign in and click **Claim this credential**. (Your dashboard and the API call an unclaimed credential "pending".)
 
 ### I claimed the credential — but it's not showing up on my public profile.
 
@@ -75,7 +75,7 @@ Aim for at least 512×512px, square, with no text near the edges (since the QR c
 
 ### Can I customize the credential email?
 
-Email subject and copy are platform-controlled today. **Branded emails** (your logo, your sender domain) are available on the **Enterprise** plan — contact us to set up custom email branding.
+On every plan the email comes in your organization's name and shows your logo. The subject and the text are the same for all organizations. Sending from your own domain is on the [roadmap](changelog.md#roadmap) for the **Enterprise** plan.
 
 ### Can I have a credential automatically expire and renew?
 
@@ -94,7 +94,7 @@ Upgrade to **Professional** or **Enterprise** plan, then generate one from your 
 - **Credential ID** (`CRD-ZBUYQMTA`) — the human-friendly short identifier shown on emails, URLs, and certificates.
 - **Credential UUID** (`f1d2c3b4-...`) — the internal database identifier. Used in API responses (`id` field) and required when fetching `/api/v1/credentials/{credentialId}`.
 
-The public verification URL accepts either.
+The public verification page and `GET /api/verify/{credential-id}` accept only the short ID.
 
 ### Can I bulk-issue via the API?
 
@@ -125,9 +125,9 @@ Once you've fetched the issuer's public key (from `/issuers/{slug}/did.json`) an
 
 The issuing organization has [verified ownership of their domain](../organizations/domain-verification.md) via DNS TXT record. It's a stronger signal of issuer authenticity than a self-declared name alone.
 
-### Why does the verification page require sign-in?
+### Why can't I see a credential's page?
 
-Either the credential is marked **private** (only viewable by the recipient when signed in), or the credential doesn't exist (a 404 response).
+Either the issuer made it **private**, and then only the recipient and members of the issuing organization can open it when signed in, or there is no credential with that ID. The page tells you which.
 
 ---
 

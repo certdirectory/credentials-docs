@@ -1,59 +1,68 @@
 # Sharing Your Credentials
 
-Every credential has a unique public verification URL — `https://credentials.certdirectory.io/verify/{credential-id}` — that anyone can visit to confirm authenticity. From the verification page, you have several built-in sharing options.
+Every credential has its own public page, `https://credentials.certdirectory.io/verify/{credential-id}`, where anyone can check that it is real. You can share it in several ways.
+
+Open the page while you are signed in. For a credential you have claimed, a bar at the top says **This is your credential**. Only you see it.
+
+![The bar that the holder sees on the verification page](../images/verify-page-share.png)
+
+The bar isn't shown for a credential that was revoked or replaced by a newer one.
 
 ## LinkedIn
 
-Two options, both available when you're viewing a credential you own:
+### Add it to your profile
 
-### Add to your LinkedIn profile
+**Add to LinkedIn profile** opens LinkedIn's form for licenses and certifications, already filled in with:
 
-The **Add to Profile** button uses LinkedIn's official "Add Credential" URL. It pre-fills:
+- The credential's **name** and **issuing organization**.
+- The **issue date** and the **expiration date**, if there is one.
+- The **credential URL** and **credential ID**.
 
-- Credential **name** and **issuing organization**.
-- **Issue month** and **year**.
-- **Credential URL** (the verification page) and **Credential ID**.
-- **Expiration date** (if applicable).
+Save it, and your LinkedIn profile links back to the verification page.
 
-LinkedIn will add it to the **Licenses & certifications** section of your profile, with a clickable **Show credential** link that points back to your verification page.
+### Share it as a post
 
-### Share as a post
+**Share on LinkedIn** opens a new post with the link to the page.
 
-The **Share to LinkedIn** button opens LinkedIn's share dialog with the verification URL pre-loaded, so you can write a custom post.
+## X
 
-## X (Twitter)
+**Share on X** opens a new post with a short text and the link.
 
-The **Share to X** button opens a pre-filled tweet with a link to your verification page.
+## Embed it on your website
 
-## Direct link
+**Embed** gives you code to copy:
 
-Use **Copy link** to copy the verification URL — paste it anywhere: email signatures, resumes, portfolios, Slack messages, or your personal site.
+| Kind | Use it for |
+|---|---|
+| **Image** | The badge image, linked to the page. Works almost anywhere. |
+| **Badge card** | A small card with the badge, the issuer and the date. |
+| **Markdown** | GitHub READMEs and other places that use Markdown. |
+| **JSON-LD** | Structured data for search engines. It goes in the head of your page. |
 
-## Embed code
+!!! warning "Widget"
+    The **Widget** code doesn't load on other websites at the moment. Use **Image** or **Badge card** until it is fixed.
 
-Click **Embed** on the verification page (when you own the credential) to get a copy-pastable HTML snippet. The embed renders a small verification widget on any web page, with a link back to the full verification page.
+The embed code is only available for public credentials.
 
-The widget is served from `https://credentials.certdirectory.io/api/embed/{credential-id}` and only works for credentials marked as **public**.
+## Copy and download
 
-## QR code
+These are on every credential's page, for everyone who can see it.
 
-If the issuing organization is on a paid plan ([Professional or Enterprise](../organizations/billing.md)), you'll see a **Download QR** button on the verification page. The QR code encodes the verification URL — scan it from any phone to view the credential. Useful for printed certificates and conference badges.
+### Link
 
-## Baked badge image
+**Copy link** copies the address of the page. Paste it anywhere: an email signature, a resume, a portfolio or a message.
 
-Click **Download Badge** to get a **baked PNG** — a high-resolution copy of the badge image with the full Open Badges 3.0 credential data embedded as PNG metadata. This file:
+### Badge image
 
-- Renders as a normal image anywhere.
-- Can be **uploaded back** to the [verification page](../verification/verifying-a-credential.md) to verify it offline-of-our-platform.
-- Travels with you — anyone who has the file can verify it via any OB3-compatible tool.
+**Download badge** saves the badge as a PNG with the signed credential inside it. It looks like a normal image, and other Open Badges 3.0 tools can read and check it. You can also upload it on the [lookup page](../verification/verifying-a-credential.md#2-look-it-up).
 
-## Raw JSON
+### JSON file
 
-Click **Download JSON** to get the full signed Open Badges 3.0 credential as JSON-LD. Useful for:
+**Download JSON** saves the signed Open Badges 3.0 credential, to import into another wallet or to keep.
 
-- Importing into other Open Badges 3.0 wallets.
-- Programmatic verification.
-- Long-term archival.
+### QR code
+
+**Show QR code** is there when the issuing organization is on the [Professional or Enterprise plan](../organizations/billing.md). Scan it from the screen, or download it for printed certificates and conference badges. See [QR Codes](../verification/qr-codes.md).
 
 ## Public profile
 
@@ -61,4 +70,4 @@ Your public profile at `/u/{profile-slug}` shows all the credentials you've clai
 
 ## What about private credentials?
 
-If the issuer marked your credential **private**, the verification page is only visible when you're signed in. Sharing options are limited — embed code and public LinkedIn shares won't work, since the URL doesn't render for unauthenticated viewers.
+If the issuer made your credential **private**, only you and members of the issuing organization can open its page. People you share the link with see "This credential is private", and the badge image, the JSON file and the embed code are not available.

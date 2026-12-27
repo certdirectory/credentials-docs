@@ -19,7 +19,7 @@ Issue a single credential to a recipient by email.
 6. The form runs a **pre-issue check** as you type the email. See [Recipient check states](#recipient-check-states) below.
 7. Click **Issue credential**.
 
-The recipient receives an email with a **View & Verify** button. The credential is immediately public (if marked so) and verifiable.
+The recipient receives an email with a **View your credential** button. The credential is immediately public (if marked so) and verifiable.
 
 ## Recipient check states
 
@@ -40,7 +40,7 @@ This logic prevents accidental duplicates and clearly signals what's about to ha
 The **Make this credential publicly verifiable** checkbox (default checked) controls visibility:
 
 - **Public** — anyone with the verification URL can view the credential. Embed code, LinkedIn share, and public profile inclusion all require this.
-- **Private** — the verification page returns a "Private credential" notice to logged-out users. Only the recipient (when signed in) can see full details. Public profile and embed are disabled.
+- **Private** — the verification page says "This credential is private". Only the recipient and members of your organization can see it, when signed in. It isn't on the public profile, and the badge image, JSON file and embed code are not available.
 
 This setting is fixed at issue time. To change it, you'd need to revoke and re-issue.
 

@@ -20,7 +20,7 @@ Every issued credential includes a full OB3 `OpenBadgeCredential` JSON-LD docume
 - `issuer` — full Issuer profile, with the issuer's URL, name, type, and DID.
 - `validFrom` — issuance timestamp.
 - `validUntil` (optional) — expiration timestamp.
-- `credentialSubject` — recipient identity (name and a hashed identifier of their email by default).
+- `credentialSubject` — recipient identity: a hash of their email address. The name is not included.
 - `credentialSubject.achievement` — the embedded Achievement.
 - `proof` — the Ed25519 signature using `eddsa-rdfc-2022`.
 
@@ -30,7 +30,7 @@ You can fetch any credential's raw OB3 JSON-LD at:
 GET https://credentials.certdirectory.io/credentials/{credential-id}/ob3
 ```
 
-(Returns `403` for private credentials viewed unauthenticated.)
+(Returns `403` for private credentials.)
 
 ### Issuer profile (DID)
 
@@ -74,7 +74,7 @@ Download a baked PNG at:
 GET https://credentials.certdirectory.io/api/credentials/{credential-id}/baked
 ```
 
-Re-verify a baked PNG (works for any OB3 issuer's PNG, not just ours):
+Read a baked PNG again. For credentials issued on CertDirectory this also checks the signature. PNGs from other issuers are read, but their signature is not checked:
 
 ```
 POST https://credentials.certdirectory.io/api/credentials/verify-image
@@ -83,7 +83,7 @@ Content-Type: multipart/form-data
 
 ### Importing external OB3 credentials
 
-Users can import OB3 credentials issued by other platforms (Credly, Badgr, Accredible, etc.) into their CertDirectory wallet. The credential's signature is verified against its issuer's published key, then stored in the user's wallet. Imported credentials show up on the user's [public profile](../recipients/public-profile.md) alongside platform-issued credentials, in a separate "Imported" section.
+Users can import OB3 credentials issued by other platforms (Credly, Badgr, Accredible, etc.) into their CertDirectory wallet. We check that the file is an Open Badges 3.0 credential and store it in the user's wallet. We do not check its signature, so verify imported credentials with the platform that issued them. Imported credentials show up on the user's [public profile](../recipients/public-profile.md) alongside platform-issued credentials, in a separate "Imported" section.
 
 ### Exporting your wallet
 
@@ -97,7 +97,7 @@ Authorization: Bearer <session JWT>
 ## Interoperability notes
 
 - The CertDirectory issuer/achievement/credential URLs are all dereferenceable (return JSON-LD). External verifiers can resolve the chain entirely from URLs.
-- We follow the OB3 specification for the credential subject identifier — by default, recipient identity is hashed for privacy. We use a salted hash matching the OB3 [`IdentityObject`](https://www.imsglobal.org/spec/ob/v3p0/#identityobject) recommendation.
+- We follow the OB3 specification for the credential subject identifier — by default, recipient identity is hashed for privacy. We use the OB3 [`IdentityObject`](https://www.imsglobal.org/spec/ob/v3p0/#identityobject) with a SHA-256 hash and no salt. The address can't be read from the file, but someone who already knows an address can check whether it matches.
 - We do **not** currently issue OB3 credentials in the JWT-VC format — only in the JSON-LD Data Integrity format. JWT support is on the roadmap.
 
 ## Resources

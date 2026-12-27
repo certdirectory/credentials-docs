@@ -86,17 +86,25 @@ Bulk jobs are processed by background workers. If a job stays `processing` for m
 - Double-check the URL — credential IDs look like `CRD-ZBUYQMTA` (8 alphanumeric chars after `CRD-`).
 - The credential may have been deleted (rare; only happens if the issuing organization was removed entirely).
 
-### "Private credential" (403)
+### "This credential is private" (403)
 
-The credential exists but is marked private. Only the signed-in recipient can view it. If you're the issuer, sign in with the issuing org and retrieve from your credentials list.
+The issuer made this credential private. Only the recipient and members of the issuing organization can open it, when signed in. To let others see it, ask the issuer to issue it again as a public credential.
 
-### "Signature invalid" / red signature check on verification page
+### "We could not confirm this credential"
 
 This is rare and indicates the credential's signature doesn't match the issuer's published public key. Causes:
 
 - Tampered credential data (someone modified the JSON after issuance).
 - The issuer rotated keys (we don't currently support rotation in the UI).
 - A bug — please report it.
+
+### "This credential has no signature"
+
+The credential is in our records but was never signed, so we can't prove who issued it. Ask the issuer to issue it again.
+
+### "We could not check this credential"
+
+Something went wrong on our side, or too many checks came from your network at once. It says nothing about the credential. Wait a minute and click **Try again**.
 
 ### Verification page is slow to load
 

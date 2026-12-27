@@ -4,58 +4,58 @@ When an organization issues a credential to your email address, it becomes immed
 
 ## You'll receive an email
 
-The email comes from the organization that issued the credential and includes:
+The email comes from the organization that issued the credential, for example "Acme Academy via CertDirectory". It shows:
 
-- The badge image and name.
-- The issuing organization.
-- The credential ID (e.g. `CRD-ZBUYQMTA`).
-- A primary call-to-action button: **View & Verify Credential** → `https://credentials.certdirectory.io/verify/{credential-id}`.
+- The organization's name, and its logo if it has one.
+- The badge, your name, the issue date, the expiry date and the credential ID (e.g. `CRD-ZBUYQMTA`).
+- A button, **View your credential**, which opens `https://credentials.certdirectory.io/verify/{credential-id}`.
 
-For renewals, the email is differentiated to make the context obvious — for example "Your credential has been renewed 🔄" instead of "You've earned a new credential 🏆".
+If the credential replaces an older one, the email says so. The subject is then "Your AWS Fundamentals credential is renewed" instead of "Jane, you earned AWS Fundamentals".
 
 ## Claim flow
 
-1. Click **View & Verify** in the email — this opens the public verification page.
-2. The page shows the credential as **Pending** (unclaimed) at first.
-3. Click **Sign In to Claim** (or **Create an Account** if you're new).
-    - The login flow preserves where you came from with `?redirect=/verify/{credential-id}`, so you'll land back on the same page after signing in.
-4. After signing in, click **Claim This Credential**.
-5. The page updates: status becomes **Valid** and shows a "Claimed on" date.
+![The verification page of a credential that has not been claimed](../images/verify-page-claim.png)
 
-The credential now also appears in your **Dashboard** under "Your Credentials" and (if marked public by the issuer) on your public profile.
+1. Click **View your credential** in the email. The page shows the credential as **valid** and says that you haven't claimed it yet.
+2. Click **Sign in to claim**, or **Create account** if you're new. After signing in you come back to the same page.
+3. Click **Claim this credential**.
+
+The page then says "You have claimed this credential" and shows the date under **Claimed**.
+
+The credential now also appears in your **Dashboard** under "Your Credentials" and, unless the issuer made it private, on your public profile.
 
 ## What happens if…
 
 ### …you sign in with a different email?
 
-Claiming requires your **signed-in email** to exactly match the **recipient email** the issuer entered. If they differ, you'll see an `EMAIL_MISMATCH` error.
+You can only claim a credential with the email address it was sent to. If you are signed in with another one, the page tells you so.
 
 **Fix it by either:**
 
-- Signing out and signing in with the email the credential was sent to.
-- Asking the issuer to re-send it to your correct email.
+- Clicking **Use another account** and signing in with the address the credential was sent to.
+- Asking the issuer to issue it again to your current address.
 
 ### …the credential has already been claimed?
 
-If someone else (or you, on a previous device) already claimed it, you'll see `ALREADY_CLAIMED`. Each credential can only be claimed once. If this happens to you in error, contact the issuing organization.
+Each credential can only be claimed once. If the page says "Someone has already claimed this credential" and it wasn't you, contact the issuing organization.
 
 ### …the credential is private?
 
-If the issuer marked the credential as private, the verification page shows a "Private credential" message and you'll need to be signed in (and own it) to view full details.
+If the issuer made the credential private, the page says "This credential is private" until you sign in. If you don't see it after signing in, open your **Dashboard** and claim it there.
 
 ### …you don't have an account yet?
 
-The verification page detects this and offers **Create an Account**. After registration and email verification, you'll automatically return to the credential page to claim it.
+Click **Create account** and confirm your email address. Then open the link in the credential email again to claim it.
 
 ### …the credential has expired or been revoked before you claimed it?
 
-You can still claim valid (non-revoked, non-expired) credentials. Expired or revoked credentials remain visible and verifiable, but cannot be newly claimed.
+Its page stays online and shows that it has expired or was revoked, but it no longer offers to claim it.
 
 ## After claiming
 
 - The credential appears on your **Dashboard** and on your **Public Profile** (if the issuer made it public).
-- Use the **Share** button on the verification page to post to LinkedIn or X, or to grab embed code. See [Sharing Your Credentials](sharing-credentials.md).
-- Download the **JSON** (raw OB3 payload), the **baked PNG** (badge image with embedded credential data), or a **QR code** (paid-tier issuers only).
+- When you open its page signed in, a bar at the top offers **Add to LinkedIn profile**, **Share on LinkedIn**, **Share on X** and **Embed**. See [Sharing Your Credentials](sharing-credentials.md).
+- Under **Copy and download** you can copy the link, and download the badge image, the JSON file and (on the issuer's paid plans) a QR code.
 
 ## Next
 

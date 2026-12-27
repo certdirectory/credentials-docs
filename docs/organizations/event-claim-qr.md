@@ -43,7 +43,7 @@ Scanning the QR opens a **mobile-first public claim page** showing your **organi
 
 1. Enter **name** and **email**.
 2. Submit → a success screen confirms the badge is on its way.
-3. They receive the standard issuance email with a **View & Verify** link, exactly like any other credential.
+3. They receive the standard issuance email with a **View your credential** button, exactly like any other credential.
 
 No account is required to claim. Claiming twice with the same email during a window is **idempotent** — it won't create a duplicate.
 

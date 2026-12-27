@@ -29,7 +29,7 @@ Every credential issued through CertDirectory is:
 | **Renewal & revocation** | Credentials can be renewed (with linkage to the original) or revoked with a public reason. |
 | **Domain verification** | Organizations on paid plans can prove ownership of their domain via DNS TXT record. |
 | **API access** | Integrate issuance into your own systems on Professional and Enterprise plans. |
-| **QR codes & embeds** | Download QR codes and embed verification widgets on your site. |
+| **QR codes & embeds** | Download QR codes, and embed your badge on your own site. |
 
 
 ## Next

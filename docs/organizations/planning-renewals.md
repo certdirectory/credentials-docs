@@ -126,9 +126,9 @@ Once the template has been used to issue **even one credential**, almost everyth
 | **External URL** | ✅ Editable | Not part of any signed credential — purely a display field on the badge page. |
 
 !!! info "Why the lock exists"
-    Each credential is signed at issuance time with an Ed25519 signature over a canonical form of the credential data — which *includes* the achievement's image, description, criteria, and skills. The signature is stored on the credential row, but the signed JSON itself is never archived — it's rebuilt from the current template every time a credential is verified or a baked badge image is downloaded.
+    Each credential is signed at issuance time with an Ed25519 signature over a canonical form of the credential data — which *includes* the achievement's image, description, criteria, and skills. The badge image and the JSON file that people download are rebuilt from the current template each time.
 
-    If those fields could be changed, the regenerated JSON would no longer match what was originally signed, and **every existing credential's signature check would fail** — the verification page's *"✓ Signature"* check would flip to *"✕ Signature"*. Recipients and verifiers would see the credential as cryptographically untrusted, even though nothing malicious happened.
+    If those fields could be changed, the rebuilt file would no longer match what was originally signed, and **the signature check would fail** in every tool that reads it. Recipients and verifiers would see the credential as untrusted, even though nothing malicious happened.
 
     The platform closes this door entirely: you can't edit fields that affect the signed payload once anything has been issued, so credentials you issued years ago stay verifiable forever.
 

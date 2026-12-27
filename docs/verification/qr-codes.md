@@ -3,28 +3,27 @@
 QR codes encode the credential's verification URL, so anyone can scan a printed certificate, conference badge, or screen and land directly on the verification page.
 
 !!! info "Plan requirement"
-    QR code download is enabled when the issuing organization is on the **Professional** or **Enterprise** plan. Free-tier issuers can still issue verifiable credentials — recipients just won't see the QR download button.
+    QR codes are available when the issuing organization is on the **Professional** or **Enterprise** plan. Credentials from issuers on the Free plan can be verified in the same way, but their page has no QR code.
 
-## Where the QR button appears
+## Get the QR code
 
-On the public verification page (`/verify/{credential-id}`):
-
-- The **Download QR** button shows up when `features.qrCodeEnabled` is `true` for the credential's issuer.
-- Anyone visiting the page can download the QR — issuer, recipient, or third-party verifier — no sign-in required (for public credentials).
+1. Open the credential's verification page (`/verify/{credential-id}`). Anyone who can see the page can do this, without signing in.
+2. Under **Copy and download**, click **Show QR code**.
+3. Scan it from the screen, or click **Download QR code** to save it as a PNG.
 
 ## What the QR encodes
 
-The QR encodes the **current verification URL**:
+The QR encodes the address of the verification page:
 
 ```
 https://credentials.certdirectory.io/verify/CRD-ZBUYQMTA
 ```
 
-Scanning it from any phone camera opens the verification page in the user's browser. No special app or wallet is required.
+Scanning it with any phone camera opens the page in the browser. No special app or wallet is required.
 
 ## What you get
 
-Clicking **Download QR** generates a PNG containing the QR code. The image is square, with sufficient quiet space for printing, and uses a standard error-correction level (medium-high) so the QR remains scannable even when scaled or printed on coloured backgrounds.
+A square PNG, at least 800 × 800 pixels, with a white margin for printing. It uses the highest error-correction level (H), so it still scans when it is printed small or partly damaged.
 
 ## Recommended uses
 
@@ -52,7 +51,7 @@ await QRCode.toFile('cred.png', `https://credentials.certdirectory.io/verify/${c
 ## Limits
 
 - The QR encodes the verification URL only — not the full credential payload. This keeps the QR small and ensures the recipient always sees the most up-to-date status (including expiry/revocation), since scanning re-fetches.
-- For **private** credentials, the QR still works — but the resulting page will require sign-in (and only the recipient can view the full credential).
+- For **private** credentials, the QR still opens the page, but only the recipient and members of the issuing organization can see the credential, after signing in.
 
 ## Next
 
