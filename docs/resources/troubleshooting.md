@@ -61,7 +61,7 @@ The recipient has an **active, non-expiring** credential of the same badge. Issu
 1. Revoke the existing credential first ([Revoking Credentials](../organizations/revoking-credentials.md)).
 2. Then issue the new one — it'll be linked as a renewal of the revoked credential.
 
-Or, if you actually want to renew with a different cadence: change the badge to have `expiresInDays`, so future credentials are time-bound.
+If people should earn it again and again, create a new badge with an expiry and issue that one. You cannot add an expiry to a badge that you have already issued. See [Renewal & Re-issuance Strategy](../organizations/planning-renewals.md).
 
 ### "The recipient did not get the email"
 
@@ -109,7 +109,7 @@ Common causes:
 
 This means every recipient already has an active, non-expiring credential of this badge. Either:
 
-- The badge has no `expiresInDays`. Set one if recurring issuance makes sense.
+- The badge has no expiry, but people should earn it again and again. Create a new badge with an expiry: you cannot add one to a badge that you have already issued.
 - These recipients genuinely already have the credential — bulk-issuing again is unnecessary.
 
 ### "Bulk job is stuck on `processing`"

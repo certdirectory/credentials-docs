@@ -24,7 +24,7 @@ Invite team members to your organization and assign roles. Roles control who can
 | Promote a member to owner | ✅ | – | – | – |
 | Remove members | ✅ | ✅ | – | – |
 | Leave the organization (self) | ✅* | ✅ | ✅ | ✅ |
-| Create / edit / delete badges | ✅ | ✅ | partial† | – |
+| Create / edit / deactivate badges | ✅ | ✅ | partial† | – |
 | Upload badge images | ✅ | ✅ | ✅ | – |
 | Issue credentials (single & bulk) | ✅ | ✅ | ✅ | – |
 | Revoke credentials | ✅ | ✅ | – | – |
@@ -35,7 +35,7 @@ Invite team members to your organization and assign roles. Roles control who can
 | Manage domain verification | ✅ | – | – | – |
 
 *An owner can leave only if at least one other owner remains. The last owner cannot leave; promote someone else first.
-†Issuers can **create** badges but not **edit** or **delete** them.
+†Issuers can **create** badges but not **edit** or **deactivate** them.
 
 ## Invite members
 
