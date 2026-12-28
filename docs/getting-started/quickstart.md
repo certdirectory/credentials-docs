@@ -17,24 +17,24 @@ Issue your first verifiable credential in about five minutes.
 Organizations are the issuers. Every credential is signed by an organization, not a personal account.
 
 1. From the dashboard, click **Create organisation**.
-2. Fill in your organization's **name**, **website**, and a short **description**. The slug is generated automatically and forms part of your public organization URL: `/o/your-slug`.
+2. Fill in your organization's **name**, **website**, and a short **description**. Check the name and the website: they are fixed once we approve them. The slug is generated automatically and forms part of your public organization URL: `/o/your-slug`.
 3. Submit. Your organization enters **`pending_review`** status while we verify it.
 
 !!! info "Approval"
-    During the review window you can fully set up your organization — create badges, generate signing keys, configure team — but you cannot issue credentials until you're approved. Approval is typically completed within one business day.
+    During the review you can create badges, add your logo and invite your team. You can create your signing key and issue credentials once you're approved. Approval is typically completed within one business day.
 
-## 3. Generate signing keys
+## 3. Create your signing key
 
-![generate signing keys](../images/certdirectory-generate-keys.gif)
+![The next steps of a new organization](../images/organization-next-steps.png)
 
-Credentials are signed with your organization's Ed25519 keypair.
+Credentials are signed with your organization's Ed25519 key.
 
-1. Once verified, open your organization page (`/organizations/{id}`).
-2. In the **Signing keys** section, click **Generate signing keys**. (Owner only.)
+1. Once you're approved, open your organization from the dashboard. **Next steps** shows what is left to do.
+2. Click **Create key**, then **Create signing key**, and confirm. (Owner only.)
 3. Your public key is now published at `/issuers/{slug}/did.json`. The private key is stored encrypted on the server and never leaves it.
 
 !!! warning "One-time action"
-    Keys are generated once. Re-generation is not exposed in the UI to protect existing credentials' verifiability.
+    You create the key once. You cannot replace it, so that the credentials you issued can always be verified.
 
 ## 4. Create a badge
 
@@ -42,7 +42,7 @@ Credentials are signed with your organization's Ed25519 keypair.
 
 Badges are templates — the *thing* you award.
 
-1. Go to **Badge templates → New badge**.
+1. Under **Next steps**, click **Create badge**, or go to **Badges** in the menu.
 2. Upload a badge image (PNG, JPEG, WebP, or SVG; max 5 MB), and fill in the name, description, and criteria.
 3. Optionally set **Expires in days** (e.g. `730` for two years) and add **skills** as tags.
 4. Save.

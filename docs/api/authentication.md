@@ -8,7 +8,7 @@ The `/api/v1/*` endpoints authenticate via **API keys**. API keys are scoped to 
 ## Generate an API key
 
 1. Sign in as an **Owner** of your organization. (Only owners can manage API keys.)
-2. Go to **API Keys** under the organization (`/organizations/{orgId}/api-keys`).
+2. Open your organization and click **API keys** in the menu (`/organizations/{orgId}/api-keys`).
 3. Click **Generate new key**.
 4. Enter a **name** (for your reference only — e.g. `production`, `staging`, `analytics-pipeline`).
 5. The full key is shown **once only**. Copy it now — once you close the dialog, only the prefix and last 4 characters remain visible.

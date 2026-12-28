@@ -5,7 +5,7 @@ Issue a single credential to a recipient by email.
 ## Prerequisites
 
 - Your organization is **approved**.
-- Your organization has **signing keys** generated (otherwise you'll see a warning with a link to fix it).
+- Your organization has a **signing key** (otherwise you'll see a warning with a link to create it).
 - You have at least the **Issuer** role in the organization.
 - You're under your monthly quota (Free & Professional: 1,000 unique recipients/month; Enterprise: 10,000).
 
@@ -46,9 +46,11 @@ This setting is fixed at issue time. To change it, you'd need to revoke and re-i
 
 ## Email notifications
 
-The recipient receives an issuance email by default. You can disable email notifications globally for the organization on the org detail page (the toggle suppresses *all* org emails).
+The recipient gets an email when you issue the credential. Your organization's overview shows [whether it arrived](overview-and-settings.md#email-statuses).
 
-If a credential email fails or wasn't received, owners and admins can **resend** from the credential row in the credentials list. There's a 7-day cooldown to prevent abuse, unless the previous send failed.
+We can turn credential emails off for your organization, for example if you want to send the links yourself. [Contact us](https://credentials.certdirectory.io/contact).
+
+If a credential email fails or wasn't received, owners, admins and issuers can **resend** it from the credential's row in the credentials list. There's a 7-day cooldown to prevent abuse, unless the previous send failed.
 
 ## After issuance
 

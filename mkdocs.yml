@@ -48,6 +48,7 @@ nav:
     - Public Profile: recipients/public-profile.md
   - For Organizations:
     - Creating an Organization: organizations/creating-an-organization.md
+    - Overview & Settings: organizations/overview-and-settings.md
     - Domain Verification: organizations/domain-verification.md
     - Creating a Badge: organizations/creating-a-badge.md
     - Renewal & Re-issuance Strategy: organizations/planning-renewals.md

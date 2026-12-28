@@ -6,7 +6,7 @@ Invite team members to your organization and assign roles. Roles control who can
 
 | Role | Typical use |
 |---|---|
-| **Owner** | The buck stops here. Owners can do everything — including managing billing, generating signing keys, promoting/demoting other members, and deleting the organization. |
+| **Owner** | The buck stops here. Owners can do everything — including managing billing, creating the signing key, and promoting/demoting other members. |
 | **Admin** | Day-to-day management. Can manage badges, issue and revoke credentials, and invite/remove non-owner members. Cannot touch billing or other owners. |
 | **Issuer** | Day-to-day issuance. Can create badges and issue credentials. Cannot revoke or manage members. |
 | **Viewer** | Read-only. Sees the org, badges, credentials, and analytics but cannot make changes. |
@@ -15,8 +15,9 @@ Invite team members to your organization and assign roles. Roles control who can
 
 | Action | Owner | Admin | Issuer | Viewer |
 |---|:-:|:-:|:-:|:-:|
-| Update organization details | ✅ | ✅ | – | – |
-| Generate signing keys | ✅ | – | – | – |
+| Change the logo and the description | ✅ | ✅ | – | – |
+| Send a rejected organization for review again | ✅ | ✅ | – | – |
+| Create the signing key | ✅ | – | – | – |
 | Invite owners | ✅ | – | – | – |
 | Invite admins / issuers / viewers | ✅ | ✅ | – | – |
 | Change member roles (non-owners) | ✅ | – | – | – |
@@ -99,7 +100,7 @@ Members receive email notifications for:
 - Being **removed** by another member.
 - Another **owner leaving** the organization (sent to remaining owners).
 
-Emails are sent from the platform, not from your organization's address. They're suppressible by disabling **Email notifications** at the organization level (this disables *all* org emails, including credential issuance — use with caution).
+Emails are sent from the platform, not from your organization's address.
 
 ## Next
 

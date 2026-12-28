@@ -46,13 +46,13 @@ Wait as long as the message says, then try again.
 
 ## Issuing credentials
 
-### "Signing keys not generated"
+### "Cryptographic Keys Required"
 
-Open the organization detail page, find the **Signing keys** section, and click **Generate signing keys**. You must be the **Owner**. Keys can only be generated once.
+Your organization has no signing key yet. Open your organization, go to **Settings → Credential signing**, and click **Create signing key**. You must be an **owner**, and your organization must be approved. You do this once.
 
 ### "Organization not approved"
 
-You can fully set up your organization while in `pending_review`, but issuance is blocked. Wait for approval (typically one business day). If your organization was rejected, you'll get an email with the reason, and your dashboard shows it — update the org and resubmit.
+While we review your organization you can create badges, add your logo and invite your team, but you cannot issue credentials. Wait for approval (typically one business day). If your organization was rejected, you'll get an email with the reason, and your dashboard shows it. Open the organization, click **Change the details**, and send it to us again.
 
 ### "Recipient already has this credential" (red banner, submit blocked)
 
@@ -62,6 +62,10 @@ The recipient has an **active, non-expiring** credential of the same badge. Issu
 2. Then issue the new one — it'll be linked as a renewal of the revoked credential.
 
 Or, if you actually want to renew with a different cadence: change the badge to have `expiresInDays`, so future credentials are time-bound.
+
+### "The recipient did not get the email"
+
+Open your organization. **Recent credentials** on the overview shows the status of each email, and **Action required** lists those that were not delivered. See [Email statuses](../organizations/overview-and-settings.md#email-statuses) for what each one means. The credential is valid either way.
 
 ### "Quota exceeded"
 
@@ -183,13 +187,13 @@ The API answers `400`. The recipient has an active, non-expiring credential of t
 
 ### "I upgraded but the new features aren't showing"
 
-- Refresh the page. Plan changes take effect within seconds, but the UI state caches briefly.
-- Sign out and back in.
+- Wait a minute. Your organization's overview says **You are on the Professional plan now** as soon as the plan has changed.
+- Refresh the page.
 - If you've waited more than a minute, check Stripe — the subscription should be active. If it isn't, the payment might have failed; check email and your card.
 
 ### "Invoice / receipt not received"
 
-All invoices come from Stripe. Open **Manage Billing → Invoice history** in the Stripe Customer Portal to download. If invoices aren't there, the most recent payment may have failed.
+All invoices come from Stripe. In your organization, open **Settings → Plan and billing**, click **Manage plan**, and find **Invoice history** on Stripe's page. If invoices aren't there, the most recent payment may have failed.
 
 ### "Wrong amount charged"
 

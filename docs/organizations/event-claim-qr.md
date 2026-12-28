@@ -13,7 +13,7 @@ Let attendees **self-claim** a badge at a live event by scanning a QR code — n
 
 ## Prerequisites
 
-- Your organization is **approved** with **signing keys** generated. Until both are true, the **Create QR code** and **Enable QR** buttons are disabled with a link to your organization settings.
+- Your organization is **approved** and has a **signing key**. Until both are true, the **Create QR code** and **Enable QR** buttons are disabled with a link to your organization settings.
 - You have at least the **Issuer** role (Owner / Admin / Issuer).
 - You have headroom in your monthly recipient quota.
 

@@ -19,7 +19,7 @@ Verify ownership of your organization's domain via a DNS TXT record. Verified or
 
 ## Step-by-step
 
-1. Open your organization → **Domain verification** (`/organizations/{id}/domain-verification`).
+1. Open your organization and go to **Settings → Domain verification**. Click **Verify your domain**.
 2. Click **Start verification**. This generates the token and shows the DNS record you need to add.
 3. In your DNS provider, add a record on the domain that matches your organization's website:
 
@@ -45,7 +45,7 @@ Verify ownership of your organization's domain via a DNS TXT record. Verified or
 
 ## Removing verification
 
-1. Go to **Domain verification**.
+1. Go to **Settings → Domain verification** and click **Manage**.
 2. Click **Remove verification**.
 
 The **Verified issuer** mark disappears from your public page and your credentials. You can verify the same domain again at any time.
