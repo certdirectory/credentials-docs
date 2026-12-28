@@ -21,28 +21,10 @@ The first page shows how this month is going:
 
 Below the numbers:
 
-- **Action required** lists what needs you: a payment that failed, or credential emails from the last 30 days that were not delivered. A credential drops off the list when its recipient claims it, or when it is no longer valid.
+- **Action required** lists what needs you: a payment that failed, or credential emails from the last 30 days that were not delivered. Click **Review** to see [these credentials](managing-credentials.md#emails-that-were-not-delivered). A red number beside **Credentials** in the menu shows how many there are.
 - **Next steps** leads a new organization to its first credential: the signing key, the first badge and the logo.
 - **Credentials issued each month** goes back twelve months, or six on a phone.
-- **Recent credentials** shows the last five, with the status of each email.
-
-### Email statuses
-
-| Status | What it means | What you can do |
-|---|---|---|
-| **Delivered** | The recipient's mail server accepted the email. | Nothing. |
-| **Sent** | Their server has not answered yet. | Wait. |
-| **Queued** | The email is waiting to go out. | Wait. |
-| **Bounced** | The address does not work. | Ask for another address, then issue the credential to that one. |
-| **Marked as spam** | We will not email this person again. | Send them the link to the credential yourself. |
-| **Blocked address** | An earlier email to this address did not work. | Ask for another address. |
-| **Invalid address** | A typing mistake, or a domain that cannot get email. | Issue the credential to the right address. |
-| **Failed** | Something went wrong on our side. | [Send the email again](issuing-a-credential.md#email-notifications). |
-| **Turned off** | Emails were turned off when you issued it. | Send them the link yourself. |
-
-The credential is valid in every case, whether the email arrived or not.
-
-If too many of your emails bounce or are marked as spam, we pause your credential emails, and the overview says so. You can still issue credentials. [Contact us](https://credentials.certdirectory.io/contact) to turn emails on again.
+- **Recent credentials** shows the last five, with the [status of each email](managing-credentials.md#email-statuses). **View all** opens the [whole list](managing-credentials.md).
 
 ## Settings
 

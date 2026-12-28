@@ -65,7 +65,20 @@ Or, if you actually want to renew with a different cadence: change the badge to 
 
 ### "The recipient did not get the email"
 
-Open your organization. **Recent credentials** on the overview shows the status of each email, and **Action required** lists those that were not delivered. See [Email statuses](../organizations/overview-and-settings.md#email-statuses) for what each one means. The credential is valid either way.
+Open your organization, click **Credentials**, and search for the person. The **Email** column shows what became of the email, and [Email statuses](../organizations/managing-credentials.md#email-statuses) says what to do.
+
+- **Delivered**, but they can't find it: ask them to look in their spam folder. Then [send it again](../organizations/managing-credentials.md#send-an-email-again), or send them the link yourself.
+- **Bounced** or **Invalid address**: ask for another address, and issue the credential to that one.
+
+The credential is valid either way.
+
+### "Possible from" a later date under "Resend email"
+
+You can send the same email once every 7 days. Until then, click **Copy link** in the same menu and send the link yourself.
+
+### "We cannot email this address" under "Resend email"
+
+An email to this address bounced, or the person marked one as spam. Send them the link yourself, or issue the credential to another address.
 
 ### "Quota exceeded"
 

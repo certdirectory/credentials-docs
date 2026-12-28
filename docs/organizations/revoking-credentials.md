@@ -15,14 +15,14 @@ The credential **remains accessible** at its verification URL — that's the who
 
 ## How to revoke
 
-1. Open **Credentials** (`/organizations/{orgId}/credentials`).
-2. Find the credential row. (Use search and filters to narrow down.)
-3. Click **Revoke** at the end of the row.
-4. The confirmation dialog asks for a **reason** (required, non-empty). Examples:
+1. Open your organization and click **Credentials** in the menu.
+2. [Find the credential](managing-credentials.md#find-a-credential).
+3. Click the three dots at the end of its row, then **Revoke credential**.
+4. Write the **reason**. You cannot revoke without one. Examples:
     - `Recipient withdrew from program.`
     - `Issued in error — wrong recipient email.`
     - `Re-certification failed.`
-5. Click **Confirm Revoke**.
+5. Click **Revoke credential**.
 
 The reason is stored on the credential and **shown publicly** on the verification page, so don't put personal details in it.
 
@@ -66,7 +66,7 @@ Authorization: Bearer <session JWT>
 
 Revoked credentials:
 
-- **Stay** in your credentials list for audit purposes (filter `status=revoked`).
+- **Stay** in your list of credentials. Choose **Revoked** under **Status** to see them.
 - **Don't free up** monthly quota — the recipient was already counted that month.
 - **Can no longer be claimed from the verification page** if the recipient hadn't claimed them yet.
 - **Can be replaced** by issuing again, which creates a renewal-style supersession link.

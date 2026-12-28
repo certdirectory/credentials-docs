@@ -68,7 +68,7 @@ When the job reaches `completed`, every successful recipient has received an ema
 
 ## After the job runs
 
-- Each successful credential appears in the **Credentials list**.
+- Each successful credential appears in your [list of credentials](managing-credentials.md).
 - The job itself stays in your **Bulk jobs history** with a status, counts, and any error messages.
 - Failed rows can be retried by re-uploading just the failed addresses.
 
