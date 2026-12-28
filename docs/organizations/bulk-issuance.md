@@ -33,7 +33,7 @@ A downloadable template is available on the bulk issue page.
 
 ## Step-by-step
 
-1. Go to **Credentials → Bulk issue** (`/organizations/{orgId}/credentials/bulk-issue`).
+1. Go to **Credentials → Bulk issue** (`/organizations/{orgId}/credentials/bulk-issue`). Or open a badge and click **Bulk issue** there, and the badge is already chosen.
 2. Pick the **badge** to issue.
 3. Drop in or select your CSV file.
 4. Click **Validate** — the platform parses the CSV and runs the same recipient check as single-issuance against every row.

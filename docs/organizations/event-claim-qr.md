@@ -13,7 +13,8 @@ Let attendees **self-claim** a badge at a live event by scanning a QR code — n
 
 ## Prerequisites
 
-- Your organization is **approved** and has a **signing key**. Until both are true, the **Create QR code** and **Enable QR** buttons are disabled with a link to your organization settings.
+- Your organization is **approved** and has a **signing key**. Until both are true, the page of the badge does not show the **Event QR code** button. It says what to do first.
+- The badge is **active**. An [inactive badge](creating-a-badge.md#deactivate-a-badge) cannot be claimed.
 - You have at least the **Issuer** role (Owner / Admin / Issuer).
 - You have headroom in your monthly recipient quota.
 
@@ -28,8 +29,8 @@ This "stable QR + short windows" design means a photo of your slide can't be cla
 
 ## Step-by-step (issuer)
 
-1. Open the **badge detail page** (`/organizations/{orgId}/badges/{badgeId}`).
-2. In **Quick Actions**, click **Event claim QR**.
+1. Click **Badges** in the menu of your organization, and open the badge.
+2. Click **Event QR code**.
 3. First time only: click **Create QR code**. This generates the stable QR for the badge.
 4. Pick a **duration** and click **Enable QR**. The QR turns "live" and a countdown starts.
 5. Show the QR (or share the **Copy link** URL). Attendees scan and claim while the window is open.
@@ -85,6 +86,8 @@ The panel keeps an audit trail:
 - **Recent windows** — each activation with its duration, when it opened, when it ended (or "early" if you disabled it), and how many credentials were issued.
 - An **all-time issued** total across every window.
 - **Per-window drill-down** — expand any window to see exactly **who claimed** in it (name, email, credential status, and a verify link).
+
+You open this history with the **Event QR code** button, so the badge has to be active. The people who claimed the badge are also in your [list of credentials](managing-credentials.md), whether the badge is active or not.
 
 Every claim attempt is also logged server-side (non-blocking) for security and support.
 
