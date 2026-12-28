@@ -24,7 +24,11 @@ The page then says "You have claimed this credential" and shows the date under *
 
 If you are signed in already, click **Claim this credential** instead.
 
-The credential now also appears in your **Dashboard** under "Your Credentials" and, unless the issuer made it private, on your public profile.
+The credential now also appears on your **Dashboard** under **Credentials you have earned** and, unless the issuer made it private, on your public profile.
+
+### Claim on your dashboard
+
+You don't need the email. Sign in with the address the credential was sent to and open your **Dashboard**. Credentials that you haven't claimed are listed under "A credential is waiting for you". Click **Claim** next to the credential.
 
 ## What happens if…
 
@@ -59,6 +63,8 @@ See [Creating an Account](creating-an-account.md).
 ### …the credential has expired or been revoked before you claimed it?
 
 Its page stays online and shows that it has expired or was revoked, but it no longer offers to claim it.
+
+You can still claim an **expired** credential on your dashboard. Unless the issuer made it private, it then shows on your profile, marked **Expired**. A **revoked** credential is not listed there.
 
 ## After claiming
 

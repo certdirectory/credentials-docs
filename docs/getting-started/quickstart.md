@@ -16,7 +16,7 @@ Issue your first verifiable credential in about five minutes.
 
 Organizations are the issuers. Every credential is signed by an organization, not a personal account.
 
-1. From the dashboard, click **Create Organization**.
+1. From the dashboard, click **Create organisation**.
 2. Fill in your organization's **name**, **website**, and a short **description**. The slug is generated automatically and forms part of your public organization URL: `/o/your-slug`.
 3. Submit. Your organization enters **`pending_review`** status while we verify it.
 

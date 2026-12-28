@@ -24,7 +24,7 @@ No. The credential email contains a verification link that anyone can open. You 
 
 ### The page says I haven't claimed my credential. Is it still valid?
 
-Yes. It is valid from the moment it is issued. Claiming adds it to your profile and lets you share it from its page. Open the link in your email, click **Sign in to claim** and sign in. (Your dashboard and the API call an unclaimed credential "pending".)
+Yes. It is valid from the moment it is issued. Claiming adds it to your profile and lets you share it from its page. Open the link in your email, click **Sign in to claim** and sign in. You can also claim it on your dashboard. (The API calls an unclaimed credential "pending".)
 
 ### I claimed the credential — but it's not showing up on my public profile.
 

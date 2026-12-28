@@ -52,7 +52,7 @@ Open the organization detail page, find the **Signing keys** section, and click 
 
 ### "Organization not approved"
 
-You can fully set up your organization while in `pending_review`, but issuance is blocked. Wait for approval (typically one business day). If your organization was rejected, you'll get an email with the reason — update the org and resubmit.
+You can fully set up your organization while in `pending_review`, but issuance is blocked. Wait for approval (typically one business day). If your organization was rejected, you'll get an email with the reason, and your dashboard shows it — update the org and resubmit.
 
 ### "Recipient already has this credential" (red banner, submit blocked)
 

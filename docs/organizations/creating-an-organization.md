@@ -8,7 +8,7 @@ Organizations are the **issuers** in CertDirectory. Every credential is signed b
 
 ## Create the organization
 
-1. From your dashboard, click **Create Organization** (or go to `/organizations/new`).
+1. From your dashboard, click **Create organisation** (or go to `/organizations/new`).
 2. Fill in:
     - **Name** — your organization's display name. Shown on credentials, the public profile, and emails.
     - **Slug** — auto-generated from the name; appears in your public URL `/o/{slug}`. Edit if needed.
@@ -29,11 +29,27 @@ New organizations start with status **`pending_review`**. While in this state yo
 
 You **cannot** issue credentials until you're **approved**. Approval is typically completed within one business day; you'll get an email when the status changes.
 
-If your organization is **rejected** (e.g. because the website doesn't load or the description is unclear), you'll get an email with the reason. Open your organization, click **Edit Details & Resubmit**, and save it to send it back for review. You can change the name and the description, or save them as they are if you repaired your website.
+If your organization is **rejected** (e.g. because the website doesn't load or the description is unclear), you'll get an email with the reason. Your dashboard shows it too. Open your organization, click **Edit Details & Resubmit**, and save it to send it back for review. You can change the name and the description, or save them as they are if you repaired your website.
 
 You cannot change the website address. If it is wrong, create a new organization with the right one.
 
-If your organization is **suspended** later (for policy violations), issuance is paused but existing credentials remain verifiable.
+If your organization is **suspended** later (for policy violations), issuance is paused but existing credentials remain verifiable. Your dashboard shows the reason and a link to contact us.
+
+## Your organization on the dashboard
+
+The dashboard lists every organization that you belong to under **Your organisations**.
+
+![The organizations of someone who issues credentials](../images/dashboard.png)
+
+| Column | What it shows |
+|---|---|
+| **Your role** | What you may do there. See [Members & Roles](members-and-roles.md). |
+| **Plan** | Free, Professional or Enterprise. |
+| **Recipients this month** | How many people you issued to this month, and your plan's limit. The bar turns amber at 80 % and red at the limit. |
+| **Status** | **In review**, **Approved**, **Rejected** or **Suspended**. |
+
+- **Issue credential** goes straight to the form. You see it when the organization is approved and your role is Owner, Admin or Issuer.
+- **Open** goes to the organization's own page, with its badges, credentials and team.
 
 ## Generate signing keys
 

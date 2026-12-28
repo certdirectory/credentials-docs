@@ -4,7 +4,7 @@ Everyone with an account has a public profile at `https://credentials.certdirect
 
 ![Your own public profile, with the bar that only you can see](../images/public-profile.png)
 
-To find yours, sign in and choose **My Profile** at the top of your dashboard. On the public pages, it is **Your profile** in the menu under your initials. **Copy profile link** copies its address.
+To find yours, sign in and choose **Your profile** in the menu under your initials, or **View public profile** on your dashboard. **Copy profile link** copies its address.
 
 ## What it shows
 
@@ -56,7 +56,7 @@ Choose **Edit profile** in the bar on your profile.
 
 ## Import credentials from other platforms
 
-Choose **Import credential** on your profile. You can upload the badge image (PNG) or the JSON file that the other platform gave you, or paste the JSON. It has to be an Open Badges 3.0 credential.
+Choose **Import credential** on your profile or your dashboard. You can upload the badge image (PNG) or the JSON file that the other platform gave you, or paste the JSON. It has to be an Open Badges 3.0 credential.
 
 Imported credentials show under **From other platforms**. Your profile says that we do not check them, because we do not check their signature. When the credential contains a web address, its card links there.
 

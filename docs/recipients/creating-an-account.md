@@ -46,10 +46,13 @@ If no email arrives, look in your spam folder, and check that you used the addre
 
 If you came from a credential, you go back to it. Otherwise you go to your **Dashboard** at `/dashboard`, which shows:
 
-- **Pending credentials** — credentials issued to your email that you haven't claimed yet.
-- **Your credentials** — credentials you've claimed.
-- **Organizations** — orgs you own or are a member of (if any).
-- **Invitations** — pending invitations to join other organizations.
+- **Invitations** to join an organization, if you have any.
+- **Your organisations**, if you own one or are a member of one. See [Your organization on the dashboard](../organizations/creating-an-organization.md#your-organization-on-the-dashboard).
+- **Credentials you have earned**. The ones that are waiting for you come first, each with a **Claim** button. Below them are the ones you have claimed or imported.
+
+![The dashboard of someone who earned credentials](../images/dashboard-credentials.png)
+
+Your profile, **Edit profile** and **Sign out** are in the menu under your initials.
 
 ## Why claim credentials?
 

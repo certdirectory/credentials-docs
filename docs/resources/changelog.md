@@ -9,6 +9,7 @@ A high-level log of platform releases and notable changes. The most recent entri
 
 ### Q4 2026
 
+- **New dashboard.** Your organizations are in one table with your role, the plan, the recipients this month and the status, and **Issue credential** goes straight to the form. If you only earn credentials, yours come first. A credential that is waiting for you is listed once, and a renewed one says **Replaced** instead of "Revoked". See [Your organization on the dashboard](../organizations/creating-an-organization.md#your-organization-on-the-dashboard) and [Creating an Account](../recipients/creating-an-account.md#after-signing-in).
 - **Clearer plans.** Enterprise is $250 a month with 10,000 recipients a month (it was $150 with 5,000). Analytics and your logo in emails are on every plan. Webhooks, single sign-on and advanced permissions are no longer listed, because they do not exist yet. See [Billing & Plans](../organizations/billing.md).
 - **New public pages.** The public pages of an issuer, a badge and a person who earned credentials have a new look, and work well on phones.
 - **Public profiles show claimed credentials only.** A new credential shows on your [public profile](../recipients/public-profile.md) once you have claimed it. After a renewal, the old credential says **Replaced** instead of "Revoked", and imported credentials say that we do not check them.
