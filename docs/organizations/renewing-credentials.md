@@ -36,6 +36,10 @@ On the verification pages:
 - The **new** credential has a **Renewal** section with a link to the one it renews.
 - The **old** one says "There is a newer version" and has a button, **Open newer credential**. If you had revoked it yourself, it still says "This credential was revoked", with a link to the new one.
 
+## What you see
+
+In your [list of credentials](managing-credentials.md), the old one says **Replaced**, with a link to the newer one. The new one says **Renewal** below its status. If you had revoked the old one yourself, it still says **Revoked**.
+
 ## Linking metadata
 
 The two credentials are linked in our records:

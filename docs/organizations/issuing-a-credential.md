@@ -46,20 +46,15 @@ This setting is fixed at issue time. To change it, you'd need to revoke and re-i
 
 ## Email notifications
 
-The recipient gets an email when you issue the credential. Your organization's overview shows [whether it arrived](overview-and-settings.md#email-statuses).
+The recipient gets an email when you issue the credential. The list of credentials shows [whether it arrived](managing-credentials.md#email-statuses).
 
 We can turn credential emails off for your organization, for example if you want to send the links yourself. [Contact us](https://credentials.certdirectory.io/contact).
 
-If a credential email fails or wasn't received, owners, admins and issuers can **resend** it from the credential's row in the credentials list. There's a 7-day cooldown to prevent abuse, unless the previous send failed.
+If the email did not arrive, owners, admins and issuers can [send it again](managing-credentials.md#send-an-email-again).
 
 ## After issuance
 
-You're returned to the **Credentials** list (`/organizations/{orgId}/credentials`), with a toast confirming the issue. From this list you can:
-
-- Click any credential to view its public verification page.
-- **Revoke** a credential (Owner/Admin only). See [Revoking Credentials](revoking-credentials.md).
-- **Resend email** (subject to cooldown).
-- See renewal lineage — credentials that supersede or are superseded by another show ↻ icons with a clickable link.
+You come back to the list of credentials, with the new one at the top. There you can open it, copy its link, send the email again or revoke it. See [Managing Credentials](managing-credentials.md).
 
 ## API alternative
 
@@ -89,5 +84,6 @@ Each unique **recipient email per organization per calendar month** counts as on
 
 - [Bulk Issuance](bulk-issuance.md)
 - [Event Claim QR](event-claim-qr.md) — let attendees self-claim at live events.
+- [Managing Credentials](managing-credentials.md)
 - [Renewing Credentials](renewing-credentials.md)
 - [Revoking Credentials](revoking-credentials.md)
