@@ -30,15 +30,15 @@ The "monthly recipients" metric counts **unique recipient emails per organizatio
 
 ## What "Unlimited owners" means on Enterprise
 
-You can promote any number of members to **Owner**. Useful when multiple co-leads need full administrative control (billing, signing keys, member management).
+You can promote any number of members to **Owner**. Useful when multiple co-leads need full administrative control (billing, the signing key, member management).
 
 ## Upgrading to Professional
 
-1. Go to [**Pricing**](https://credentials.certdirectory.io/pricing), or click **Upgrade Plan** in the **Subscription** section of your organization page.
+1. Go to [**Pricing**](https://credentials.certdirectory.io/pricing), or open your organization and click **Settings → Plan and billing → See plans**.
 2. Choose **Monthly** or **Yearly**, then click **Choose Professional**.
 3. Choose the organization. The list shows the organizations that you **own** and that are on the Free plan.
 4. Click **Continue to payment**. You go to Stripe's payment page.
-5. Enter your payment details and confirm. Stripe brings you back, and the new plan starts within a few seconds.
+5. Enter your payment details and confirm. Stripe brings you back to your organization's overview. It says **You are on the Professional plan now** as soon as the plan has changed, usually within a few seconds.
 
 If you leave Stripe's page without paying, nothing is charged and your organization stays on the Free plan.
 
@@ -50,27 +50,22 @@ Click **Contact us** on the [pricing page](https://credentials.certdirectory.io/
 
 ## Managing your subscription
 
-On the organization page, the **Subscription** section shows:
+Open your organization and go to **Settings → Plan and billing**. It shows:
 
-- Your **current plan** with a coloured badge.
-- Your **subscription status** (for example Active or Payment Due).
-- Your **next billing date**, or the date on which a cancelled subscription ends.
-- A **Manage Billing** button (owners only) that opens the Stripe Customer Portal — change card, view invoices, cancel.
+- Your **plan**, and how many recipients you have used this month.
+- The date on which it **renews**, or on which a cancelled plan **ends**.
+- **Payment failed**, if we could not take the last payment.
+- A **Manage plan** button (owners only) that opens Stripe's page: change your card, see invoices, or cancel.
 
 Other members see the plan, but only an owner can change it.
 
-## Subscription statuses
+## If a payment fails
 
-| Status | What it means |
-|---|---|
-| **Free Tier** | The organization is on the Free plan. |
-| **Active** | The subscription is paid and current. |
-| **Payment Due** | The last payment failed. Update your card in **Manage Billing**. Stripe tries again. |
-| **Cancelled** | The subscription has ended, and the organization is on the Free plan. |
+Your organization's overview says **Your last payment did not work**. An owner clicks **Open billing**, then **Manage plan**, and updates the card. Stripe tries again.
 
 ## Cancelling
 
-Cancel any time in **Manage Billing**. You keep the paid features until the end of the period that you have paid for. Then your organization goes back to the Free plan by itself.
+Cancel any time: click **Manage plan** in **Settings → Plan and billing**. You keep the paid features until the end of the period that you have paid for. Then your organization goes back to the Free plan by itself.
 
 After that:
 
@@ -83,13 +78,13 @@ After that:
 
 ## Plans that we gave you
 
-We can also give an organization a plan, for example to a partner. You don't pay for it, so there is no **Manage Billing** button. [Contact us](https://credentials.certdirectory.io/contact) to change it.
+We can also give an organization a plan, for example to a partner. You don't pay for it, so there is no **Manage plan** button. [Contact us](https://credentials.certdirectory.io/contact) to change it.
 
 ## Receipts & invoices
 
 All receipts and invoices are issued by Stripe. Access them through the Stripe Customer Portal:
 
-1. Click **Manage Billing**.
+1. In **Settings → Plan and billing**, click **Manage plan**.
 2. Open **Invoice history**.
 3. Download PDFs for any past invoice.
 

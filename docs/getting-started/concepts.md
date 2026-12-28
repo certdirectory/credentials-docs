@@ -15,7 +15,7 @@ A personal account, identified by email. A user can:
 An **issuer**. Every credential is issued *by* an organization. Each organization has:
 
 - A profile — name, slug, website, description, logo.
-- A pair of Ed25519 **signing keys** used to sign every credential.
+- An Ed25519 **signing key** used to sign every credential.
 - A **status**: `pending_review`, `approved`, `rejected`, or `suspended`. Only **approved** organizations can issue credentials.
 - A **subscription tier**: `Free`, `Professional`, or `Enterprise`. Tier governs limits and feature access (see [Billing & Plans](../organizations/billing.md)).
 - A **public OB3 issuer profile** at `/issuers/{slug}` and a **DID document** at `/issuers/{slug}/did.json`.
@@ -77,7 +77,7 @@ Each organization member has one of four roles:
 
 | Role | Can do |
 |---|---|
-| **Owner** | Everything — billing, members, signing keys, all org actions. |
+| **Owner** | Everything — billing, members, the signing key, all org actions. |
 | **Admin** | Manage members (except other owners), badges, issue, revoke. |
 | **Issuer** | Create badges and issue credentials; cannot revoke or manage members. |
 | **Viewer** | Read-only. |

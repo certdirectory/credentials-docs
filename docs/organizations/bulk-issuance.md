@@ -7,7 +7,7 @@ Issue many credentials at once by uploading a CSV. Bulk issuance runs as a backg
 
 ## Prerequisites
 
-- Your organization is **approved** with **signing keys** generated.
+- Your organization is **approved** and has a **signing key**.
 - You're on **Professional** or **Enterprise**.
 - You have at least the **Issuer** role.
 - You have headroom in your monthly recipient quota.

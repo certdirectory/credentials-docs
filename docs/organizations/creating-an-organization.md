@@ -10,26 +10,26 @@ Organizations are the **issuers** in CertDirectory. Every credential is signed b
 
 1. From your dashboard, click **Create organisation** (or go to `/organizations/new`).
 2. Fill in:
-    - **Name** — your organization's display name. Shown on credentials, the public profile, and emails.
+    - **Name** — your organization's display name. Shown on credentials, the public profile, and emails. Check it carefully: **you cannot change it after we approve it**.
     - **Slug** — auto-generated from the name; appears in your public URL `/o/{slug}`. Edit if needed.
     - **Website** — your organization's primary website. Check it carefully: **you cannot change it later**. Domain verification uses the same address.
     - **Description** — a short blurb shown on your public profile.
 3. Click **Create**.
 
-You'll be taken to the organization detail page (`/organizations/{id}`).
+You'll be taken to your organization's [overview](overview-and-settings.md) (`/organizations/{id}`).
 
 ## Approval flow
 
 New organizations start with status **`pending_review`**. While in this state you can:
 
-- Generate signing keys.
 - Create badge templates.
+- Add your logo.
 - Invite team members.
 - Configure billing & domain verification.
 
-You **cannot** issue credentials until you're **approved**. Approval is typically completed within one business day; you'll get an email when the status changes.
+You **cannot** create your signing key or issue credentials until you're **approved**. Approval is typically completed within one business day; you'll get an email when the status changes.
 
-If your organization is **rejected** (e.g. because the website doesn't load or the description is unclear), you'll get an email with the reason. Your dashboard shows it too. Open your organization, click **Edit Details & Resubmit**, and save it to send it back for review. You can change the name and the description, or save them as they are if you repaired your website.
+If your organization is **rejected** (e.g. because the website doesn't load or the description is unclear), you'll get an email with the reason. Your dashboard shows it too. Open your organization, click **Change the details**, and then **Save and send for review**. You can change the name and the description, or save them as they are if you repaired your website.
 
 You cannot change the website address. If it is wrong, create a new organization with the right one.
 
@@ -49,23 +49,23 @@ The dashboard lists every organization that you belong to under **Your organisat
 | **Status** | **In review**, **Approved**, **Rejected** or **Suspended**. |
 
 - **Issue credential** goes straight to the form. You see it when the organization is approved and your role is Owner, Admin or Issuer.
-- **Open** goes to the organization's own page, with its badges, credentials and team.
+- **Open** goes to the organization's own pages. See [Overview & Settings](overview-and-settings.md).
 
-## Generate signing keys
+## Create your signing key
 
-Every credential is signed with your organization's Ed25519 keypair. Keys are generated **once per organization**.
+Every credential is signed with your organization's Ed25519 key. You create it **once**, after we approve your organization. Only an owner can do this.
 
-1. On the organization page, find the **Signing keys** section.
-2. Click **Generate signing keys**. (Owner only.)
-3. Your public key is now published at:
+1. Open your organization. Under **Next steps**, click **Create key**. You can also go to **Settings → Credential signing**.
+2. Click **Create signing key**, and confirm.
+3. The section now says **Active**, and your public key is published at:
     ```
     https://credentials.certdirectory.io/issuers/{slug}/did.json
     ```
 
 The private key is encrypted and stored on the server — it never leaves it.
 
-!!! warning "Generate keys before you start issuing"
-    The Issue and Bulk Issue pages show a warning until keys are generated. You can't issue credentials without them.
+!!! warning "Create the key before you start issuing"
+    The Issue and Bulk Issue pages show a warning until the key exists. You can't issue credentials without it.
 
 ## Public profile
 
@@ -78,7 +78,7 @@ Your organization automatically gets:
 | `/issuers/{slug}/did.json` | DID document with your public key. |
 | `/issuers/{slug}/achievements` | Public catalogue of your badges (JSON-LD). |
 
-Customize the page by setting your **logo** (uploaded from the organization detail page) and writing a clear **description** when you create the organization.
+Make the page your own with a **logo** and a clear **description**. You can change both at any time in [Settings](overview-and-settings.md#logo-and-description).
 
 ## Subscription tier
 
@@ -88,6 +88,7 @@ Each organization is billed independently. A user can own multiple organizations
 
 ## Next
 
+- [Overview & Settings](overview-and-settings.md)
 - [Domain Verification](domain-verification.md)
 - [Creating a Badge](creating-a-badge.md)
 - [Members & Roles](members-and-roles.md)

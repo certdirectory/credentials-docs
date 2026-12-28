@@ -56,7 +56,7 @@ Submit your organization with a clear name, working website, and accurate descri
 
 ### Can I issue credentials before approval?
 
-No. You can set up everything (badges, members, signing keys) but not issue until approved.
+No. You can create badges, add your logo and invite members. You create your signing key and issue credentials once you're approved.
 
 ### What counts toward my monthly recipient quota?
 
