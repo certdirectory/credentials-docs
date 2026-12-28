@@ -63,10 +63,12 @@ If you try to invite or promote beyond the cap, you'll see an error pointing you
 
 The invited person:
 
-1. Signs in to their dashboard.
-2. Sees a **Pending invitation** card.
-3. Clicks **Accept** (or **Decline**).
-4. Once accepted, they appear in the org's **Team** page with their assigned role.
+1. Signs in and opens their dashboard.
+2. Sees, for example, "Acme Academy invited you" and the role they would get.
+3. Clicks **Accept invitation** (or **Decline**).
+4. Once accepted, the organization shows under **Your organisations** on their dashboard, and they appear on the org's **Team** page with their assigned role.
+
+Someone who declined can only join later if you invite them again.
 
 ## Changing roles
 

@@ -11,7 +11,7 @@ Issue a single credential to a recipient by email.
 
 ## Issue flow
 
-1. Go to **Credentials → Issue credential** (`/organizations/{orgId}/credentials/issue`). Or, from a badge detail page, click **Issue this credential** to pre-fill the badge.
+1. On your dashboard, click **Issue credential** next to your organization. You can also go to **Credentials → Issue credential** (`/organizations/{orgId}/credentials/issue`). Or, from a badge detail page, click **Issue this credential** to pre-fill the badge.
 2. Select the **badge** (or it's pre-selected if you came from a badge page).
 3. Enter the recipient's **name** and **email**.
 4. *(Optional)* Add an **evidence URL** — a link to proof of the achievement (a project, a transcript, a test result).
