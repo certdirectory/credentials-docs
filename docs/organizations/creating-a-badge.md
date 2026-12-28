@@ -27,7 +27,7 @@ A **badge** (a.k.a. an *Achievement* in Open Badges 3.0 terms) is a reusable tem
 
 ## Where badges show up publicly
 
-Once created and your organization is approved, the badge has these public URLs:
+An active badge has these public URLs:
 
 | URL | Purpose |
 |---|---|
@@ -49,22 +49,43 @@ Each card shows how long a credential from this badge is valid, how many you hav
 | **Search** | A word in the name or the description of a badge. |
 | **Status** | **Active** shows the badges you can issue. Choose **Inactive** or **All** to see the others. |
 
+## The page of a badge
+
+Click a badge in the list to open its page.
+
+![The page of a badge, with its buttons, details and newest credentials](../images/badge-detail.png)
+
+| Part | What it is for |
+|---|---|
+| **Issue credential**, **Bulk issue**, **Event QR code** | Issue this badge to [one person](issuing-a-credential.md), to [many people](bulk-issuance.md), or [at an event](event-claim-qr.md). |
+| **Edit**, **Deactivate** | Change the badge, or stop using it. Only owners and admins see these buttons. |
+| **Details** | How long a credential is valid, how many you have issued, the link to the public page, and the badge ID. |
+| **Recent credentials** | The five newest credentials from this badge. **View all** opens the [list of credentials](managing-credentials.md) with only this badge. |
+
+Owners, admins and issuers see the three buttons to issue when the badge is active, your organization is approved, and it has a [signing key](creating-an-organization.md#create-your-signing-key). If something is missing, the page says what to do first.
+
+### Find the badge ID
+
+The [API](../api/credentials.md) needs the ID of the badge. On the page of the badge, go to **Details** and click **Copy** next to **Badge ID**.
+
 ## Edit a badge
 
-Owners and admins can edit a badge. Open the badge and click **Edit Badge**.
+Owners and admins can edit a badge. Open the badge and click **Edit**.
 
 - **Before you issue the first credential** you can change everything except the name and the slug.
 - **After that** you can only change the external URL. The rest is part of the credentials that people already hold. See [Changing your mind later](planning-renewals.md#changing-your-mind-later).
 
+If a new badge has no description or criteria, its page reminds you to add them before you issue it.
+
 ## Deactivate a badge
 
-Badges cannot be deleted on the website. If you no longer need one, deactivate it: open the badge and click **Deactivate**. Owners and admins can do this.
+Badges cannot be deleted on the website. If you no longer need one, deactivate it: open the badge, click **Deactivate** and confirm. Owners and admins can do this.
 
 - Nobody can issue the badge any more, and nobody can claim it with its [event QR code](event-claim-qr.md).
 - The badge disappears from your public page, and its own public page is no longer there.
 - The credentials that people already have stay valid.
 
-To use the badge again, choose **Inactive** under **Status**, open the badge and click **Reactivate**.
+To use the badge again, choose **Inactive** under **Status**, open the badge and click **Reactivate**. It is active again at once.
 
 ## Plan limits
 

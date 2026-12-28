@@ -24,7 +24,7 @@ POST /api/v1/credentials
 
 | Field | Type | Required | Notes |
 |---|---|:-:|---|
-| `badgeId` | UUID | ✅ | The badge template UUID (from the [Badges API](badges.md)). |
+| `badgeId` | UUID | ✅ | The badge template UUID. Get it from the [Badges API](badges.md), or [copy it from the page of the badge](../organizations/creating-a-badge.md#find-the-badge-id). |
 | `recipient.name` | string | ✅ | Display name on the credential. |
 | `recipient.email` | string | ✅ | Recipient's email. The credential is sent here and matched at claim time. |
 

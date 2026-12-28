@@ -51,7 +51,7 @@ Badges are templates — the *thing* you award.
 
 ![issue credential](../images/certdirectory-issue-credential.gif)
 
-1. From the badge detail page, click **Issue this credential**.
+1. Click **Badges** in the menu, open your badge, and click **Issue credential**.
 2. Enter the recipient's **name** and **email**.
 3. The form runs a real-time **recipient check** — if the recipient has previously received this badge, you'll see a banner explaining whether the action is a fresh issue, a renewal, or blocked. (See [Issuing Credentials](../organizations/issuing-a-credential.md).)
 4. Check **Make this credential publicly verifiable** if you want anyone with the link to view it (recommended).
