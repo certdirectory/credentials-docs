@@ -76,7 +76,7 @@ Aim for at least 512×512px, square, with no text near the edges (since the QR c
 
 ### Can I customize the credential email?
 
-On every plan the email comes in your organization's name and shows your logo. The subject and the text are the same for all organizations. Sending from your own domain is on the [roadmap](changelog.md#roadmap) for the **Enterprise** plan.
+On every plan the email comes in your organization's name and shows your logo. The subject and the text are the same for all organizations. Sending from your own domain is on the [roadmap](changelog.md#roadmap).
 
 ### Can I have a credential automatically expire and renew?
 
@@ -106,7 +106,7 @@ Today, loop the `POST /api/v1/credentials` endpoint, respecting your per-key rat
 The platform detects an existing credential of the same badge for the same recipient and behaves accordingly:
 
 - If the prior credential is **expired**, **time-bound** (active), or **revoked** → a renewal is created (linked via `supersedesCredentialId`).
-- If the prior credential is **active and non-expiring** → the request is rejected with `409 CONFLICT`.
+- If the prior credential is **active and non-expiring** → the request is rejected with `400 BAD_REQUEST`.
 
 See [Renewing Credentials](../organizations/renewing-credentials.md).
 

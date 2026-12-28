@@ -51,17 +51,17 @@ POST /api/v1/credentials
     - **Expired** → the new credential supersedes the expired one (`supersedesCredentialId` is set).
     - **Active, time-bound** → the existing credential is revoked, and the new one supersedes it.
     - **Revoked** → the new credential supersedes the revoked one.
-    - **Active, non-expiring** → returns `409 CONFLICT`. Revoke the existing credential first.
+    - **Active, non-expiring** → returns `400 BAD_REQUEST`. Revoke the existing credential first.
 
 ### Errors
 
 | Status | Code | Reason |
 |---|---|---|
 | `400` | `VALIDATION_ERROR` | Missing or malformed fields. |
-| `403` | `FORBIDDEN` | Plan doesn't allow API access, or org isn't approved, or signing keys not generated. |
+| `400` | `BAD_REQUEST` | The monthly recipient limit is reached, the badge is not active, the signing keys are not generated, or the recipient already has an active credential that does not expire. The message says which. |
+| `401` | `UNAUTHORIZED` | The API key is wrong or revoked, or the organization is not approved. |
 | `404` | `NOT_FOUND` | `badgeId` not found or not in your organization. |
-| `409` | `CONFLICT` | Recipient already has an active, non-expiring credential. |
-| `429` | `RATE_LIMITED` | Per-key or quota limit hit. |
+| `429` | `TOO_MANY_REQUESTS` | Too many requests a minute with this key. |
 
 ## List credentials
 
@@ -169,9 +169,9 @@ Each unique recipient email per organization per calendar month counts once towa
 |---|---|
 | **Free** | 1,000 |
 | **Professional** | 1,000 |
-| **Enterprise** | 5,000 |
+| **Enterprise** | 10,000 |
 
-Exceeding the quota returns `403 FORBIDDEN` with a message indicating the limit. The counter resets on the 1st of each month.
+Over the quota, the API returns `400 BAD_REQUEST` with a message that names the limit. The counter resets on the 1st of each month.
 
 ## Next
 

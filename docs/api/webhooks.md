@@ -3,7 +3,7 @@
 Outbound webhooks let your systems react in real time to credential events — e.g. log issuances to a data warehouse, trigger downstream onboarding, or notify recipients via your own channels.
 
 !!! info "Status: roadmap"
-    Outbound webhooks to customer-controlled URLs are flagged as an **Enterprise** feature on the [billing page](../organizations/billing.md). The endpoint and event surface are **not yet generally available**. If you're an Enterprise customer who needs webhooks today, contact us — we can set you up with a custom integration.
+    Outbound webhooks **do not exist yet**, on any plan, and there is no date. Until then, [poll the API](#todays-alternatives).
 
 This page documents the planned model so you can design integrations against it.
 
@@ -62,7 +62,7 @@ You don't call this endpoint directly — it's there for Stripe to call when sub
 
 ## Today's alternatives
 
-Until outbound webhooks are GA, you can poll the API:
+Until then, you can poll the API:
 
 - **List recently issued credentials** — `GET /api/v1/credentials?limit=100` and filter by `issuanceDate`.
 - **Filter by status** — `GET /api/v1/credentials?status=revoked` to find revoked credentials.

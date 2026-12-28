@@ -68,7 +68,7 @@ Or, if you actually want to renew with a different cadence: change the badge to 
 You've reached your monthly recipient quota. Options:
 
 - Wait until the 1st of the next month for the quota to reset.
-- [Upgrade your plan](../organizations/billing.md) — Professional has the same Free quota; Enterprise has 5,000.
+- Ask us about [Enterprise](../organizations/billing.md), which has 10,000 recipients a month. Professional has the same 1,000 as Free.
 - Note that re-issuing to recipients you've already issued to *this month* doesn't count again — only new emails do.
 
 ---
@@ -163,9 +163,9 @@ The address is fixed once the organization exists, and domain verification uses 
 - Confirm the key hasn't been revoked.
 - If you regenerated the key, make sure your code uses the new value.
 
-### "403 Forbidden" with "API access requires Professional plan"
+### "API access is a Professional tier feature"
 
-The organization the API key belongs to is on Free. Upgrade to Professional or higher.
+You see this when you create an API key for an organization on the Free plan. [Upgrade to Professional](../organizations/billing.md) first.
 
 ### "429 Too Many Requests"
 
@@ -173,9 +173,9 @@ The organization the API key belongs to is on Free. Upgrade to Professional or h
 - Implement exponential backoff (see [Rate Limits](../api/rate-limits.md)).
 - For sustained high throughput, contact us about raising your per-key limit.
 
-### "409 Conflict" when issuing
+### "A credential for this badge has already been issued"
 
-The recipient has an active, non-expiring credential of the same badge. Revoke it first, or issue from a different badge. See [Renewing Credentials](../organizations/renewing-credentials.md).
+The API answers `400`. The recipient has an active, non-expiring credential of the same badge. Revoke it first, or issue from a different badge. See [Renewing Credentials](../organizations/renewing-credentials.md).
 
 ---
 

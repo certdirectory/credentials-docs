@@ -7,7 +7,7 @@ Issue a single credential to a recipient by email.
 - Your organization is **approved**.
 - Your organization has **signing keys** generated (otherwise you'll see a warning with a link to fix it).
 - You have at least the **Issuer** role in the organization.
-- You're under your monthly quota (Free & Professional: 1,000 unique recipients/month; Enterprise: 5,000).
+- You're under your monthly quota (Free & Professional: 1,000 unique recipients/month; Enterprise: 10,000).
 
 ## Issue flow
 

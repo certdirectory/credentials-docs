@@ -9,6 +9,7 @@ A high-level log of platform releases and notable changes. The most recent entri
 
 ### Q4 2026
 
+- **Clearer plans.** Enterprise is $250 a month with 10,000 recipients a month (it was $150 with 5,000). Analytics and your logo in emails are on every plan. Webhooks, single sign-on and advanced permissions are no longer listed, because they do not exist yet. See [Billing & Plans](../organizations/billing.md).
 - **New public pages.** The public pages of an issuer, a badge and a person who earned credentials have a new look, and work well on phones.
 - **Public profiles show claimed credentials only.** A new credential shows on your [public profile](../recipients/public-profile.md) once you have claimed it. After a renewal, the old credential says **Replaced** instead of "Revoked", and imported credentials say that we do not check them.
 - **Your LinkedIn link stays.** Saving **Edit profile** used to remove the LinkedIn link from your profile. If yours is gone, add it again.
@@ -49,11 +50,12 @@ A high-level log of platform releases and notable changes. The most recent entri
 
 Things we're actively building or considering. (No commitments on dates.)
 
+- **For Enterprise: expiry reminders, CSV export and an activity log.** Automatic emails before a credential expires, an export of all credentials, and a list of who did what, and when.
 - **Outbound webhooks.** Real-time event notifications to customer-controlled URLs.
 - **First-class bulk issuance API.** A dedicated `POST /api/v1/credentials/bulk` endpoint.
 - **Credential revocation via v1 API.** Currently revocation is session-only.
 - **JS and Python SDKs.** Wrappers around the v1 API.
-- **Branded emails.** Custom-domain sending for Enterprise customers.
+- **Emails from your own domain.** Today they come from our address, in your name and with your logo.
 - **OB3 JWT-VC format.** Alternative to the current Data Integrity (Ed25519 / `eddsa-rdfc-2022`) format.
 - **Recipient-side public/private toggle.** Recipients controlling visibility of their own claimed credentials.
 

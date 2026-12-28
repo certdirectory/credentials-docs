@@ -63,11 +63,11 @@ Common codes you'll see:
 | Status | Code | Meaning |
 |---|---|---|
 | `400` | `VALIDATION_ERROR` | Invalid request body or query parameters. |
+| `400` | `BAD_REQUEST` | The request can't be done, e.g. the monthly limit is reached or the recipient already has this credential. |
 | `401` | `UNAUTHORIZED` | Missing or invalid auth header. |
 | `403` | `FORBIDDEN` | Authenticated but lacking permission, or feature not on your plan. |
 | `404` | `NOT_FOUND` | Resource doesn't exist or isn't visible to you. |
-| `409` | `CONFLICT` | E.g. recipient already has this credential. |
-| `429` | `RATE_LIMITED` | Throttled. Back off using `X-RateLimit-Reset`. |
+| `429` | `TOO_MANY_REQUESTS` | Throttled. Back off using `X-RateLimit-Reset`. |
 | `500` | `INTERNAL_ERROR` | Server-side error. Retry with backoff. |
 
 ## Endpoint catalogue
