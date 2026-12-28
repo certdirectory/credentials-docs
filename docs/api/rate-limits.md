@@ -10,7 +10,7 @@ The CertDirectory API enforces several layers of rate limiting to protect the pl
 | **API key limit** | 60 requests / minute | Per API key (configurable per-key by us). |
 | **Account email limit** | 3 requests / 15 minutes | Per email address, for `/api/auth/resend-verification-public` and `/api/auth/forgot-password` (each has its own count). |
 
-Limits are evaluated independently — exceeding **any one** of them returns `429 RATE_LIMITED`.
+Limits are evaluated independently — exceeding **any one** of them returns `429`.
 
 ## Response headers
 
@@ -99,7 +99,7 @@ For high-volume issuance:
 Two different things:
 
 - **Rate limit** — per-minute throughput. Exceeding it returns `429`. The limit resets every minute.
-- **Monthly recipient quota** — total *unique recipients* per calendar month, set by your subscription tier. Exceeding it returns `403`. Resets on the 1st of each month.
+- **Monthly recipient quota** — total *unique recipients* per calendar month, set by your subscription tier. Exceeding it returns `400`. Resets on the 1st of each month.
 
 See [Billing & Plans](../organizations/billing.md) for monthly quotas.
 

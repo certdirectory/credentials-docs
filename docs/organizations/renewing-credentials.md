@@ -66,7 +66,7 @@ POST /api/v1/credentials
 }
 ```
 
-If the recipient has an `active_non_expiring` credential, you'll get a `409 Conflict` and need to revoke first.
+If the recipient has an `active_non_expiring` credential, you'll get a `400 BAD_REQUEST` and need to revoke first.
 
 ## Next
 

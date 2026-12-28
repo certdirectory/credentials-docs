@@ -27,6 +27,7 @@ Priya Patel,priya@example.com
 - Columns: **`name`** and **`email`** (case-insensitive).
 - Encoding: UTF-8.
 - File limit: 1 MB, `.csv` extension only.
+- Up to 1,000 people in one file on Professional, 10,000 on Enterprise.
 
 A downloadable template is available on the bulk issue page.
 
@@ -73,7 +74,7 @@ When the job reaches `completed`, every successful recipient has received an ema
 
 ## Quota interaction
 
-Each **unique recipient email per month** counts once toward your monthly quota — bulk issuance is no different from single issuance in this regard. If a CSV would push you over your monthly quota, the over-quota recipients are rejected at validation time.
+Each **unique recipient email per month** counts once toward your monthly quota — the same as when you issue one by one. Before a large file, look at **Recipients this month** on your dashboard to see how many you have used.
 
 ## Common pitfalls
 
