@@ -134,7 +134,7 @@ Once the template has been used to issue **even one credential**, almost everyth
 
 ### If you realise a template is set up wrong
 
-The clean path is always the same: **deactivate the old template and create a new one** with the right setup. Deactivation hides a template from new issuances while leaving existing credentials intact and fully verifiable — signatures included.
+The clean path is always the same: **[deactivate the old template](creating-a-badge.md#deactivate-a-badge) and create a new one** with the right setup. Deactivation hides a template from new issuances while leaving existing credentials intact and fully verifiable — signatures included.
 
 This is exactly why the meetup patterns above (one template per event, with a shared display name but unique slug and image) exist: they embrace the immutability rather than fighting it.
 
