@@ -80,11 +80,15 @@ You can send the same email once every 7 days. Until then, click **Copy link** i
 
 An email to this address bounced, or the person marked one as spam. Send them the link yourself, or issue the credential to another address.
 
-### "Claiming isn't open" when people scan the QR code
+### "Claiming is not open yet" or "Claiming is closed" when people scan the QR code
 
-The QR code of a badge works only while claiming is open. Open the badge, click **Event QR code**, and click **Open claiming**. The form then appears on their phones by itself, within half a minute.
+The QR code of a badge works only while claiming is open. Open the badge, click **Event QR code**, and click **Open claiming**. The form then appears on their phones by itself, within a minute.
 
-If they see "Claim link not found", the code was replaced. Show them the new one. See [Event QR Code](../organizations/event-claim-qr.md).
+If they see "This QR code does not work any more", the code was replaced. Show them the new one. See [Event QR Code](../organizations/event-claim-qr.md).
+
+### "You already have this badge" at an event
+
+Someone claimed the badge with this email address before, or you issued it to them. The link is in the email from that day. If they can't find it, search for them under **Credentials** and [send the email again](../organizations/managing-credentials.md#send-an-email-again), or copy the link for them.
 
 ### "Quota exceeded"
 
