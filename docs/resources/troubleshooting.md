@@ -80,6 +80,12 @@ You can send the same email once every 7 days. Until then, click **Copy link** i
 
 An email to this address bounced, or the person marked one as spam. Send them the link yourself, or issue the credential to another address.
 
+### "Claiming isn't open" when people scan the QR code
+
+The QR code of a badge works only while claiming is open. Open the badge, click **Event QR code**, and click **Open claiming**. The form then appears on their phones by itself, within half a minute.
+
+If they see "Claim link not found", the code was replaced. Show them the new one. See [Event QR Code](../organizations/event-claim-qr.md).
+
 ### "Quota exceeded"
 
 You've reached your monthly recipient quota. Options:
