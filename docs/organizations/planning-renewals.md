@@ -19,7 +19,7 @@ When you create a badge, the most important choice is its **Validity**: **Does n
 | **Expires**, for example 1 year after it is issued | ✅ Yes, but the new credential **supersedes** (replaces) the old one via Open Badges 3.0 linking. The old credential is marked "Replaced" on their profile. | Yes. You issue it again to the same person, before or after it expires. | Time-sensitive qualifications — security certs, role-based credentials, annually-renewed memberships. |
 
 !!! note "The platform enforces this automatically"
-    If you try to issue a no-expiry badge to a recipient who already has one, the issue form stops you with a clear *"already issued"* message. You don't have to police it yourself.
+    If you try to issue a no-expiry badge to a recipient who already has one, the form says **They already have this badge** and does not issue it. You don't have to police it yourself.
 
 For the mechanics of the supersession UX (what recipients and organizers see), check [Renewing Credentials](renewing-credentials.md) and [Issuing Credentials](issuing-a-credential.md).
 

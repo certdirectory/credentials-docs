@@ -45,6 +45,7 @@ Click the three dots at the end of a row.
 | **Copy credential ID** | Copies the ID, such as `CRD-ZBUYQMTA`. | Everyone |
 | **Show email address** | Shows the whole address in the list. | Everyone |
 | **Resend email** | [Sends the email again](#send-an-email-again). | Owners, admins and issuers |
+| **Issue to another address** | [Issues it again](issuing-a-credential.md#issue-to-another-address) when the email did not arrive, and revokes the old one. | Owners and admins |
 | **Revoke credential** | [Withdraws the credential](revoking-credentials.md). | Owners and admins |
 
 ## Email statuses
@@ -54,10 +55,10 @@ Click the three dots at the end of a row.
 | **Delivered** | The recipient's mail server accepted the email, or we heard nothing back within 3 days. | Nothing. If the person can't find it, ask them to look in their spam folder. |
 | **Sent** | Their server has not answered yet. | Wait. |
 | **Queued** | The email is waiting to go out. | Wait. |
-| **Bounced** | The address does not work. | Ask for another address, then issue the credential to that one. |
-| **Marked as spam** | We will not email this person again. | Send them the link to the credential yourself. |
-| **Blocked address** | An earlier email to this address did not work. | Ask for another address. |
-| **Invalid address** | A typing mistake, or a domain that cannot get email. | Issue the credential to the right address. |
+| **Bounced** | The address does not work. | Ask for another address, then [issue the credential to that one](issuing-a-credential.md#issue-to-another-address). |
+| **Marked as spam** | We will not email this address again. | Send them the link to the credential yourself. |
+| **Blocked address** | An earlier email to this address did not work. | Ask for another address, then [issue the credential to that one](issuing-a-credential.md#issue-to-another-address). |
+| **Invalid address** | A typing mistake, or a domain that cannot get email. | [Issue the credential to the right address](issuing-a-credential.md#issue-to-another-address). |
 | **Failed** | The email did not get through, for example because the mailbox was full. | [Send it again](#send-an-email-again). |
 | **Turned off** | Emails were turned off when you issued it. | Send them the link yourself. |
 
@@ -71,14 +72,14 @@ A red number beside **Credentials** in the menu shows how many people may not kn
 
 To see them, click the link in the notice at the top of the list, or choose **To review** under **Email**. The [overview](overview-and-settings.md#overview) lists them under **Action required**.
 
-For each one, ask the person for another address, or click **Copy link** and send them the link yourself. A credential drops off when the person claims it, or when it is no longer valid.
+For each one, ask the person for another address and [issue the credential to it](issuing-a-credential.md#issue-to-another-address), or click **Copy link** and send them the link yourself. A credential drops off when the person claims it, or when it is no longer valid.
 
 ## Send an email again
 
 Open the menu of the credential and click **Resend email**.
 
 - You can do this once every 7 days. The menu shows from when it is possible. If the email **Failed**, you can send it again straight away.
-- We cannot send another email to an address that bounced, is blocked, or marked your email as spam. Send the link yourself, or issue the credential to another address.
+- We cannot send another email to an address that bounced, is blocked, or marked your email as spam. Send the link yourself, or [issue the credential to another address](issuing-a-credential.md#issue-to-another-address).
 - You cannot resend the email of a credential that was revoked or replaced.
 
 ## Next

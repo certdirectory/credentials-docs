@@ -46,7 +46,7 @@ Wait as long as the message says, then try again.
 
 ## Issuing credentials
 
-### "Cryptographic Keys Required"
+### "Create your signing key first" or "Cryptographic Keys Required"
 
 Your organization has no signing key yet. Open your organization, go to **Settings → Credential signing**, and click **Create signing key**. You must be an **owner**, and your organization must be approved. You do this once.
 
@@ -54,9 +54,9 @@ Your organization has no signing key yet. Open your organization, go to **Settin
 
 While we review your organization you can create badges, add your logo and invite your team, but you cannot issue credentials. Wait for approval (typically one business day). If your organization was rejected, you'll get an email with the reason, and your dashboard shows it. Open the organization, click **Change the details**, and send it to us again.
 
-### "Recipient already has this credential" (red banner, submit blocked)
+### "They already have this badge"
 
-The recipient has an **active, non-expiring** credential of the same badge. Issuing again would create a duplicate. To proceed:
+The person has a valid credential of this badge, and the badge does not expire, so each person can receive it once. The form links to their credential. If you really need a new one, for example to correct the name:
 
 1. Revoke the existing credential first ([Revoking Credentials](../organizations/revoking-credentials.md)).
 2. Then issue the new one — it'll be linked as a renewal of the revoked credential.
@@ -68,7 +68,7 @@ If people should earn it again and again, [make a copy](../organizations/creatin
 Open your organization, click **Credentials**, and search for the person. The **Email** column shows what became of the email, and [Email statuses](../organizations/managing-credentials.md#email-statuses) says what to do.
 
 - **Delivered**, but they can't find it: ask them to look in their spam folder. Then [send it again](../organizations/managing-credentials.md#send-an-email-again), or send them the link yourself.
-- **Bounced** or **Invalid address**: ask for another address, and issue the credential to that one.
+- **Bounced** or **Invalid address**: ask for another address, and [issue the credential to that one](../organizations/issuing-a-credential.md#issue-to-another-address).
 
 The credential is valid either way.
 
@@ -78,7 +78,7 @@ You can send the same email once every 7 days. Until then, click **Copy link** i
 
 ### "We cannot email this address" under "Resend email"
 
-An email to this address bounced, or the person marked one as spam. Send them the link yourself, or issue the credential to another address.
+An email to this address bounced, or the person marked one as spam. Send them the link yourself, or [issue the credential to another address](../organizations/issuing-a-credential.md#issue-to-another-address).
 
 ### "Claiming is not open yet" or "Claiming is closed" when people scan the QR code
 
@@ -90,7 +90,15 @@ If they see "This QR code does not work any more", the code was replaced. Show t
 
 Someone claimed the badge with this email address before, or you issued it to them. The link is in the email from that day. If they can't find it, search for them under **Credentials** and [send the email again](../organizations/managing-credentials.md#send-an-email-again), or copy the link for them.
 
-### "Quota exceeded"
+### "We cannot send email to" a domain
+
+The address has a typing mistake, or its domain cannot get email. If the form asks **Do you mean** another address, click it to use it. Nothing is issued until the address is right.
+
+### "We did not get an answer" when you issue a credential
+
+The connection broke while we issued it, so the credential may be issued already. Check your internet connection, then look in your list of **Credentials** before you try again.
+
+### "You have reached 1,000 recipients this month"
 
 You've reached your monthly recipient quota. Options:
 
