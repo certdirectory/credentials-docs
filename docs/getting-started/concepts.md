@@ -26,10 +26,10 @@ A user can create or join multiple organizations; each has its own tier, members
 
 A **template** — the reusable definition of "what" you're awarding. A badge has:
 
-- A name, slug, description, and criteria.
+- A name, description, earning criteria, and a page address (the *slug* in the API).
 - A square image.
 - Optional **skills** (tags).
-- An optional **expires-in-days** (e.g. `365` means credentials issued from this badge expire 365 days after issuance).
+- A **validity**: its credentials do not expire, or they expire a number of years or days after they are issued (`expiresInDays` in the API).
 - A public page at `/o/{org-slug}/badges/{badge-slug}` and a JSON-LD definition at `/achievements/{org-slug}/{badge-slug}`.
 
 > In the API and OB3 specification, this concept is called an **Achievement**. The platform UI calls it a **Badge** (template). Both terms refer to the same thing.

@@ -72,7 +72,7 @@ Export your existing credentials in OB3 JSON-LD format from your current platfor
 
 ### Why does my badge image look pixelated?
 
-Aim for at least 512×512px, square, with no text near the edges (since the QR code overlay is sometimes added). PNG with transparency works best.
+We save each image at 400 by 400 pixels. Use a square image of at least that size, because a smaller one is enlarged. PNG with transparency works best.
 
 ### Can I customize the credential email?
 
@@ -80,7 +80,7 @@ On every plan the email comes in your organization's name and shows your logo. T
 
 ### Can I have a credential automatically expire and renew?
 
-Set `expiresInDays` on the badge template. When the credential expires, you (or your integration) can re-issue to the same recipient — that creates a renewal that supersedes the expired one. There's no automatic re-issuance trigger built in; integrate via the API if you need scheduled renewals.
+When you create the badge, choose **Expires** under **Validity**. When the credential expires, you (or your integration) can re-issue to the same recipient — that creates a renewal that supersedes the expired one. There's no automatic re-issuance trigger built in; integrate via the API if you need scheduled renewals.
 
 ---
 

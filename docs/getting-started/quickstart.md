@@ -38,20 +38,22 @@ Credentials are signed with your organization's Ed25519 key.
 
 ## 4. Create a badge
 
-![create a badge](../images/certdirectory-create-a-badge.gif)
+![The form to create a badge, with a preview of the badge](../images/badge-form.png)
 
 Badges are templates — the *thing* you award.
 
 1. Under **Next steps**, click **Create badge**, or go to **Badges** in the menu.
-2. Upload a badge image (PNG, JPEG, WebP, or SVG; max 5 MB), and fill in the name, description, and criteria.
-3. Optionally set **Expires in days** (e.g. `730` for two years) and add **skills** as tags.
-4. Save.
+2. Enter a name, choose an image (PNG, JPEG or WebP, up to 5 MB), and fill in the description and the earning criteria.
+3. Under **Validity**, choose **Does not expire** or **Expires**. Not sure? See [Planning for Renewal & Re-issuance](../organizations/planning-renewals.md).
+4. Click **Create badge**. The page of the new badge opens.
+
+Check the badge before you issue it: after the first credential, almost everything is locked. See [Creating a Badge](../organizations/creating-a-badge.md).
 
 ## 5. Issue your first credential
 
 ![issue credential](../images/certdirectory-issue-credential.gif)
 
-1. Click **Badges** in the menu, open your badge, and click **Issue credential**.
+1. On the page of your badge, click **Issue credential**.
 2. Enter the recipient's **name** and **email**.
 3. The form runs a real-time **recipient check** — if the recipient has previously received this badge, you'll see a banner explaining whether the action is a fresh issue, a renewal, or blocked. (See [Issuing Credentials](../organizations/issuing-a-credential.md).)
 4. Check **Make this credential publicly verifiable** if you want anyone with the link to view it (recommended).

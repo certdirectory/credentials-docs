@@ -9,12 +9,14 @@ This page walks through the trade-offs, with concrete patterns for the two most 
 
 ## How renewal behaviour works
 
-When you create a badge the single most important choice is whether to set **"Expires in days"**. It changes everything downstream.
+When you create a badge, the most important choice is its **Validity**: **Does not expire** or **Expires**. It changes everything downstream.
 
-| Badge setup | Can the same recipient receive it more than once? | Recipient can renew? | Best for |
+![The two choices under Validity in the form for a badge](../images/badge-validity.png){ width=598 }
+
+| Validity | Can the same recipient receive it more than once? | Can it be renewed? | Best for |
 |---|---|---|---|
-| **No expiration** (`expiresInDays` left blank) | ❌ No — the platform blocks issuing the same badge to the same recipient twice. | No renewal needed. | One-time achievements — a passed exam, a completed course, a conference attended. |
-| **With expiration** (e.g. `expiresInDays: 365`) | ✅ Yes, but the new credential **supersedes** (replaces) the old one via Open Badges 3.0 linking. The old credential is marked "Replaced" on their profile. | Yes. Either you or the recipient can re-issue once the credential is near or past expiry. | Time-sensitive qualifications — security certs, role-based credentials, annually-renewed memberships. |
+| **Does not expire** | ❌ No — the platform blocks issuing the same badge to the same recipient twice. | No renewal needed. | One-time achievements — a passed exam, a completed course, a conference attended. |
+| **Expires**, for example 1 year after it is issued | ✅ Yes, but the new credential **supersedes** (replaces) the old one via Open Badges 3.0 linking. The old credential is marked "Replaced" on their profile. | Yes. You issue it again to the same person, before or after it expires. | Time-sensitive qualifications — security certs, role-based credentials, annually-renewed memberships. |
 
 !!! note "The platform enforces this automatically"
     If you try to issue a no-expiry badge to a recipient who already has one, the issue form stops you with a clear *"already issued"* message. You don't have to police it yourself.
@@ -32,14 +34,16 @@ The tempting shortcut is to create a single "Meetup Attendee" template with no e
 Setting an expiry date doesn't rescue you either — the *next* month's issuance would **supersede** the earlier one, so the attendee would lose their standalone proof of attending the previous event.
 
 !!! note "About the examples below"
-    We use **"CertDirectory"** throughout the examples on this page as a stand-in for your own organization or meetup group. Substitute your own name — e.g. *"YourOrg Meetup Attendee"*, slug `yourorg-meetup-attendee-april-2026`, and so on.
+    We use **"CertDirectory"** throughout the examples on this page as a stand-in for your own organization or meetup group. Substitute your own name — e.g. *"YourOrg Meetup Attendee"*, page address `yourorg-meetup-attendee-april-2026`, and so on.
 
 **Recommended pattern:**
 
 - Use a **unique display name** for every event's attendee badge — e.g. `CertDirectory Meetup Attendee April 2026`. Note: Names are not required to be unique, but it's a good idea to use a unique name so that we can easily identify the badge by its name.
-- Give each badge a **unique slug**, like `certdirectory-meetup-attendee-april-2026`, `certdirectory-meetup-attendee-may-2026`, and so on. The slug is what makes two templates distinct in the system.
+- Give each badge its own **page address**, like `certdirectory-meetup-attendee-april-2026`, `certdirectory-meetup-attendee-may-2026`, and so on. Two badges of your organization cannot have the same one. We make it from the name, so a unique name gives a unique address.
 - Give each badge a **unique image** — design a base template and overlay the event's month and year. Recipients end up with a clean collage of per-event badges on their public profile.
-- Leave **expiry blank** (no expiration). Each event's attendance is a permanent record.
+- Under **Validity**, choose **Does not expire**. Each event's attendance is a permanent record.
+
+For the next event, [make a copy](creating-a-badge.md#make-a-copy-of-a-badge) of the last badge, and change the name, the page address and the image.
 
 With this pattern:
 
@@ -49,23 +53,23 @@ With this pattern:
 
 ![Example: a monthly attendee badge with the event month on the image](../images/meetup-attendee-badge-example.png){ width=220 }
 
-*Example: same name, unique slug and image per month.*
+*Example: the image shows the month of the event.*
 
 ### Speaker badges — same pattern as attendees
 
 Speakers who return to speak again shouldn't lose their badge from the previous event. Apply the exact same pattern:
 
 - Shared display name such as `CertDirectory Meetup Speaker`.
-- Unique slug and image per event (e.g. `certdirectory-meetup-speaker-april-2026`).
-- No expiry.
+- Its own page address and image per event (e.g. `certdirectory-meetup-speaker-april-2026`).
+- Validity: **Does not expire**.
 
 ### Organizer & volunteer badges — yearly is usually enough
 
 Organizer and volunteer roles are stable across a year, and the same person rarely holds the role multiple times in the same year. A **yearly template** works well here and keeps your badge list tidy.
 
-- Template name: `CertDirectory 2026 Organizer`, slug `certdirectory-2026-organizer`.
-- No expiration (or set expiry to 31 December 2026 if you want the year-specific meaning to lapse formally).
-- The following year, create a new template: `CertDirectory 2027 Organizer`.
+- Name: `CertDirectory 2026 Organizer`, page address `certdirectory-2026-organizer`.
+- Validity: **Does not expire**. The year is in the name. (An expiry always counts from the day you issue the credential, so it cannot be a fixed date such as 31 December.)
+- The following year, make a copy: `CertDirectory 2027 Organizer`.
 
 Recipients accumulate one organizer badge per year on their profile — a clean timeline of contributions.
 
@@ -73,14 +77,14 @@ Recipients accumulate one organizer badge per year on their profile — a clean 
 
 ### One-time achievement — no expiry
 
-If your badge represents passing a specific exam, finishing a specific course, or attending a specific conference, **and** the content of the achievement doesn't get outdated, leave expiry blank. The credential becomes a permanent record.
+If your badge represents passing a specific exam, finishing a specific course, or attending a specific conference, **and** the content of the achievement doesn't get outdated, choose **Does not expire**. The credential becomes a permanent record.
 
 !!! warning "Remember the one-per-recipient rule"
-    With no expiry set, a recipient can receive this badge **only once**. That's usually exactly what you want for a one-time exam — the same exam shouldn't be taken twice, and the credential should be a permanent proof.
+    A recipient can receive a badge that does not expire **only once**. That's usually exactly what you want for a one-time exam — the same exam shouldn't be taken twice, and the credential should be a permanent proof.
 
 ### Time-sensitive certification — with expiry
 
-If your badge represents a certification whose content changes over time (e.g. a Kubernetes admin exam that gets revised every two years, or an annual workplace-safety recertification), set `expiresInDays` accordingly — for example, `730` for two years.
+If your badge represents a certification whose content changes over time (e.g. a Kubernetes admin exam that gets revised every two years, or an annual workplace-safety recertification), choose **Expires** and enter how long it is valid, for example 2 years.
 
 Then:
 
@@ -93,22 +97,22 @@ Then:
 Still unsure? Ask yourself these questions in order:
 
 1. **Can the same person legitimately earn this more than once?**
-    - *Yes* → set an expiry (with supersession) **or** create a separate template per instance (the attendee pattern).
-    - *No* → leave expiry blank.
+    - *Yes* → choose **Expires** (with supersession) **or** create a separate template per instance (the attendee pattern).
+    - *No* → choose **Does not expire**.
 2. **If they can earn it multiple times, is each earning a distinct event?**
-    - *Yes, distinct events (meetups, conferences)* → follow the attendee pattern: one template per event, shared name, unique slug + image.
-    - *No, it's the same qualification being renewed* → use a single template with an expiry.
+    - *Yes, distinct events (meetups, conferences)* → follow the attendee pattern: one badge per event, each with its own page address and image.
+    - *No, it's the same qualification being renewed* → use a single badge that expires.
 3. **Does the content become outdated over time?**
-    - *Yes* → set `expiresInDays` so holders are prompted to renew.
-    - *No* → leave blank; no renewals needed.
+    - *Yes* → choose **Expires**. Everyone who checks the credential then sees when it is out of date.
+    - *No* → choose **Does not expire**; no renewals needed.
 
 ## Changing your mind later
 
-Badge templates are **deliberately strict** about what can be edited. This is to protect the cryptographic integrity of credentials already issued from them — the whole reason the platform exists.
+Badge templates are **deliberately strict** about what can be edited. This way a badge always says the same as the signed credentials that people hold.
 
 ### Before any credential is issued
 
-You can freely edit anything *except* the template's **name** and **slug** — those are always locked so that a template can't be silently repurposed to mean something different, and so that public URLs don't change underneath anyone.
+You can edit everything, including the validity, *except* the badge's **name** and **page address**. Those two are always locked so that a template can't be silently repurposed to mean something different, and so that public URLs don't change underneath anyone.
 
 ### After the first credential is issued
 
@@ -117,26 +121,24 @@ Once the template has been used to issue **even one credential**, almost everyth
 | Field | After first issuance | Why |
 |---|---|---|
 | **Name** | 🔒 Locked | Prevents silent repurposing. |
-| **Slug** | 🔒 Locked | Preserves existing public URLs like `/o/{org-slug}/badges/{badge-slug}`. |
+| **Page address** | 🔒 Locked | Preserves existing public URLs like `/o/{org-slug}/badges/{badge-slug}`. |
 | **Image** | 🔒 Locked | Part of the signed OB3 credential payload. |
 | **Description** | 🔒 Locked | Part of the signed OB3 credential payload. |
-| **Criteria** | 🔒 Locked | Part of the signed OB3 credential payload. |
+| **Earning criteria** | 🔒 Locked | Part of the signed OB3 credential payload. |
 | **Skills** | 🔒 Locked | Part of the signed OB3 credential payload. |
-| **Expires in days** | 🔒 Locked | Protects the expiry terms of existing credentials. |
-| **External URL** | ✅ Editable | Not part of any signed credential — purely a display field on the badge page. |
+| **Validity** | 🔒 Locked | Protects the expiry terms of existing credentials. |
+| **More information** | ✅ Editable | Not part of any signed credential. It is only a link on the public pages. |
 
 !!! info "Why the lock exists"
-    Each credential is signed at issuance time with an Ed25519 signature over a canonical form of the credential data — which *includes* the achievement's image, description, criteria, and skills. The badge image and the JSON file that people download are rebuilt from the current template each time.
+    Each credential is signed when you issue it, together with the name, image, description, criteria and skills of the badge. A signed credential cannot change.
 
-    If those fields could be changed, the rebuilt file would no longer match what was originally signed, and **the signature check would fail** in every tool that reads it. Recipients and verifiers would see the credential as untrusted, even though nothing malicious happened.
-
-    The platform closes this door entirely: you can't edit fields that affect the signed payload once anything has been issued, so credentials you issued years ago stay verifiable forever.
+    If the badge could change later, its page would say something else than the credentials that people already hold. The lock makes sure that they always say the same.
 
 ### If you realise a template is set up wrong
 
-The clean path is always the same: **[deactivate the old template](creating-a-badge.md#deactivate-a-badge) and create a new one** with the right setup. Deactivation hides a template from new issuances while leaving existing credentials intact and fully verifiable — signatures included.
+[Make a copy](creating-a-badge.md#make-a-copy-of-a-badge) of the badge, change what is wrong, and [deactivate the old one](creating-a-badge.md#deactivate-a-badge). Nobody can issue the old badge any more, and the credentials that people already have stay valid.
 
-This is exactly why the meetup patterns above (one template per event, with a shared display name but unique slug and image) exist: they embrace the immutability rather than fighting it.
+This is also why the meetup patterns above use one badge per event: each badge can stay as it is.
 
 ## Next
 
