@@ -9,6 +9,7 @@ A high-level log of platform releases and notable changes. The most recent entri
 
 ### Q4 2026
 
+- **New form for badges.** It shows a preview, says what is missing, and asks how long a credential is valid. A description and earning criteria are now required, and new images are PNG, JPEG or WebP. **Make a copy** starts a new badge from an old one. Until the first credential you can also change the validity, and after it the edit page shows what is locked. See [Creating a Badge](../organizations/creating-a-badge.md#create-a-badge).
 - **New page for each badge.** It shows the newest credentials from the badge, links to its public page, and has a button to copy the badge ID for the API. You only see the buttons that you can use, and a new badge without a description or criteria reminds you to add them. See [The page of a badge](../organizations/creating-a-badge.md#the-page-of-a-badge).
 - **New list of badges.** Click a card to open the badge. Search the names and the descriptions, and choose which badges you see: active, inactive or all. Viewers no longer see a button that they cannot use. See [Find a badge](../organizations/creating-a-badge.md#find-a-badge).
 - **New list of credentials.** Search and filter all your credentials by badge, status and email. Each one has a menu to open it, copy its link, send the email again or revoke it. The list also shows which emails did not arrive, with a number in the menu. See [Managing Credentials](../organizations/managing-credentials.md).

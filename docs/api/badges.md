@@ -82,7 +82,7 @@ If you need to create badges programmatically today, you can:
 | `slug` | string | URL-safe identifier. Part of `publicUrl` and `achievementUrl`. |
 | `description` | string | What this badge represents. Plain text. |
 | `criteria` | string | What the recipient did to earn it. |
-| `imageUrl` | URL | Badge image (CDN-hosted PNG/JPEG/WebP/SVG). |
+| `imageUrl` | URL | Badge image. Usually a PNG file; some older badges have an SVG image. |
 | `expiresInDays` | integer \| null | If set, credentials expire this many days after issuance. |
 | `tags` | string[] | Skills associated with the badge. |
 | `isActive` | boolean | If `false`, no new credentials can be issued from this badge. |

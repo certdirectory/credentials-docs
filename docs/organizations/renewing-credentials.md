@@ -55,7 +55,7 @@ The same recipient-state detection runs in [Bulk Issuance](bulk-issuance.md). Up
 
 ## What renewal *doesn't* do
 
-- It does **not** copy the original credential's content. Each new credential is issued from the *current* state of the badge template (so if you've updated the badge image or skills, those changes appear in the renewed credential).
+- It does **not** change what the credential says. A badge is [locked after its first credential](planning-renewals.md#changing-your-mind-later), so the new credential has the same name, image, description, criteria and skills as the old one.
 - It does **not** unrevoke a revoked credential — the prior credential stays revoked, it's just linked.
 
 ## API alternative

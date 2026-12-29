@@ -10,20 +10,24 @@ A **badge** (a.k.a. an *Achievement* in Open Badges 3.0 terms) is a reusable tem
 ## Create a badge
 
 1. Open your organization, click **Badges** in the menu, and then **Create badge**.
-2. Fill in the form:
+2. Fill in the form. **Preview** shows how the badge looks on a credential.
+3. Click **Create badge**. If something is missing, the form says what it needs. If not, the page of the new badge opens, with the buttons to issue it.
 
-    | Field | Notes |
-    |---|---|
-    | **Image** | Required. PNG, JPEG, WebP, or SVG. Max 5 MB. Square images work best (recommended 512×512). |
-    | **Name** | The credential title. Appears in emails, on the verification page, and on LinkedIn. |
-    | **Slug** | Auto-generated from the name. Forms part of the public badge URL `/o/{org-slug}/badges/{badge-slug}`. |
-    | **Description** | What this badge represents. Markdown is *not* rendered — keep to plain text. |
-    | **Criteria** | What a recipient did to earn it. Shown on the public verification page. |
-    | **External URL** *(optional)* | A link to your own page about this badge. |
-    | **Expires in days** *(optional)* | If set, every credential issued from this badge will expire that many days after issuance (e.g. `730` for a two-year cert). Leave blank for non-expiring credentials. |
-    | **Skills** | Tags representing the skills the badge covers (e.g. `kubernetes`, `cloud-native`). Shown on the verification page and the public profile. |
+![The form to create a badge, with a preview of the badge](../images/badge-form.png)
 
-3. Click **Create badge**.
+| Field | What to enter |
+|---|---|
+| **Name** | The title of the credential. People see it in emails, on the verification page and on LinkedIn. You cannot change it later. |
+| **Image** | A PNG, JPEG or WebP image, up to 5 MB. Use a square one of at least 400 by 400 pixels. |
+| **Description** | What the badge stands for. Plain text, up to 2,000 characters. |
+| **Earning criteria** | What someone did to earn it. Plain text, up to 5,000 characters. |
+| **Skills** *(optional)* | Up to 20 skills, such as `Kubernetes`. Type one and click **Add**, or press Enter. |
+| **Validity** | **Does not expire**, or **Expires** a number of years or days after the credential is issued. This also decides whether someone can receive the badge again: see [Planning for Renewal & Re-issuance](planning-renewals.md). |
+| **Page address** | The last part of the address of the badge's public page. We make it from the name, and you can write your own with small letters, numbers and hyphens. You cannot change it later. |
+| **More information** *(optional)* | A link to your own page about this badge. People see it on the public page of the badge and on the verification page. |
+
+!!! warning "Check it before you issue it"
+    After the first credential, only the link under **More information** can change. See [Edit a badge](#edit-a-badge).
 
 ## Where badges show up publicly
 
@@ -31,10 +35,8 @@ An active badge has these public URLs:
 
 | URL | Purpose |
 |---|---|
-| `/o/{org-slug}/badges/{badge-slug}` | Marketing-style badge page with description, criteria, skills, and stats. |
+| `/o/{org-slug}/badges/{badge-slug}` | The public page of the badge, with its description, criteria, skills and validity. `{badge-slug}` is what you entered as **Page address**. |
 | `/achievements/{org-slug}/{badge-slug}` | Open Badges 3.0 JSON-LD definition (machine-readable). |
-
-The badge image is uploaded to Google Cloud Storage and served from a stable URL.
 
 ## Find a badge
 
@@ -72,10 +74,26 @@ The [API](../api/credentials.md) needs the ID of the badge. On the page of the b
 
 Owners and admins can edit a badge. Open the badge and click **Edit**.
 
-- **Before you issue the first credential** you can change everything except the name and the slug.
-- **After that** you can only change the external URL. The rest is part of the credentials that people already hold. See [Changing your mind later](planning-renewals.md#changing-your-mind-later).
+- **Before the first credential** you can change everything, including the validity, except the name and the page address.
+- **After the first credential** you can only change the link under **More information**. The page shows what is locked. To change something else, [make a copy](#make-a-copy-of-a-badge). See also [Changing your mind later](planning-renewals.md#changing-your-mind-later).
 
-If a new badge has no description or criteria, its page reminds you to add them before you issue it.
+![The edit page of a badge that people already have: the link can change, the rest is locked](../images/badge-edit.png)
+
+If someone issues the badge while you are changing it, you can no longer save your changes. **Make a copy** then starts with what you wrote.
+
+Some older badges have no description or criteria. Their page reminds you to add them before you issue the badge.
+
+## Make a copy of a badge
+
+A copy saves time when you need almost the same badge again: for the next event, or because the old one is locked. Owners and admins can make one.
+
+1. Open the badge, click **Edit** and then **Make a copy**. If nobody has the badge yet, the link **make a copy** is below **Page address**.
+2. The form opens with everything filled in, and a new page address. Change what you need.
+3. Click **Create badge**.
+
+The old badge stays as it is. If you no longer need it, [deactivate it](#deactivate-a-badge).
+
+If the old badge has an SVG image, choose a new image for the copy. New badges have a PNG, JPEG or WebP image, because many email programs do not show SVG images.
 
 ## Deactivate a badge
 
@@ -100,7 +118,7 @@ Inactive badges count too. If you reach the limit, the form says so when you cre
 ## Tips
 
 - **Use a recognizable image** — the badge image is what recipients share to LinkedIn and Twitter. Make it on-brand.
-- **Set `expiresInDays` thoughtfully** — recipients can renew expired credentials, but a credential that never expires can also never need renewal. Pick what fits your program.
+- **Choose the validity with care** — a badge that expires can be issued to the same person again, and a badge that does not expire cannot. See [Planning for Renewal & Re-issuance](planning-renewals.md).
 - **Add specific skills** — recruiters and ATS systems pick up the skills tags from the OB3 JSON. Be precise.
 
 ## Next
