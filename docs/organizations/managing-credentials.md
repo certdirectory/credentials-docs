@@ -17,6 +17,12 @@ You can use several filters together. They are in the address of the page, so yo
 
 The list shows only a part of each email address. To see all of it, open the menu at the end of the row and click **Show email address**.
 
+### People who claimed at an event
+
+Open the badge, click **Event QR code**, and click **View people** beside a session. The list then shows only the people who claimed in that session, and says so at the top. You can use the filters together with it, for example **Email** to see which emails did not arrive. **Show all credentials** brings you back to the whole list.
+
+Their credentials can say **Not claimed**. It means that the person has not signed in yet to add the credential to an account. The credential is valid all the same.
+
 ## Credential statuses
 
 | Status | What it means |

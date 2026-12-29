@@ -1,110 +1,103 @@
-# Event Claim QR (Self-Claim at Events)
+# Event QR Code
 
-Let attendees **self-claim** a badge at a live event by scanning a QR code — no manual data entry from you, and no accounts required to start. Each badge has one reusable QR; you open short **time-bound windows** during which anyone who scans can claim.
+People at your event scan a QR code with their phone and claim the badge themselves. You don't need to collect names and email addresses, and they don't need an account to start.
 
-!!! info "No plan requirement"
-    Event claim QR is **not tier-gated** — it's available on every plan (Free, Professional, Enterprise). Normal issuance rules (monthly quota, duplicate handling) still apply.
+Each badge has one QR code. It stays the same at every event, but it only works while you have **opened claiming**. A photo of your slide is of no use after the event.
+
+!!! info "On every plan"
+    Event QR codes work on every plan. Everyone who claims counts as one of your [recipients this month](billing.md), like a credential that you issue yourself.
 
 ## When to use it
 
-- **Workshops, meetups, conference talks** — put the QR on your closing slide and open a 5–10 minute window.
-- **Booths and training sessions** — reuse the same QR across the day, opening a fresh window for each cohort.
-- **Anywhere you'd otherwise collect a spreadsheet of emails** and issue later.
+- **Workshops, meetups and talks:** show the code on the last slide and open claiming for 10 or 15 minutes.
+- **Booths and training days:** use the same code all day, and open claiming for each group.
+- **Online events:** put the link in the chat while claiming is open.
 
-## Prerequisites
+## Before you start
 
-- Your organization is **approved** and has a **signing key**. Until both are true, the page of the badge does not show the **Event QR code** button. It says what to do first.
-- The badge is **active**. An [inactive badge](creating-a-badge.md#deactivate-a-badge) cannot be claimed.
-- You have at least the **Issuer** role (Owner / Admin / Issuer).
-- You have headroom in your monthly recipient quota.
+- Your organization is **approved** and has a [signing key](creating-an-organization.md#create-your-signing-key).
+- The badge is **active**.
+- Your role is **Owner**, **Admin** or **Issuer**.
+- Your plan has enough recipients left this month. The page tells you when there are only a few left.
 
-## How it works
+If something is missing, the page says what to do first.
 
-The feature has two parts:
-
-1. **A stable QR** — one per badge. It encodes a public claim URL (`/claim/{token}`). The image never changes, so you can print it, put it on a slide, or share it once and reuse it forever.
-2. **Claim windows** — the QR only works while a window is **open**. You choose how long (whole minutes, **1–60**, default 60). When the window ends, the QR goes dormant until you open the next one.
-
-This "stable QR + short windows" design means a photo of your slide can't be claimed against after your session ends.
-
-## Step-by-step (issuer)
+## Run an event
 
 1. Click **Badges** in the menu of your organization, and open the badge.
 2. Click **Event QR code**.
-3. First time only: click **Create QR code**. This generates the stable QR for the badge.
-4. Pick a **duration** and click **Enable QR**. The QR turns "live" and a countdown starts.
-5. Show the QR (or share the **Copy link** URL). Attendees scan and claim while the window is open.
-6. When you're done, either let the window **expire** on its own or click **Disable now** to end it early.
+3. The first time, click **Create QR code**.
+4. Show the code: click **Full screen** for a projector, or **Download** for a slide or a poster. **Copy link** copies the address behind the code.
+5. When it is time, choose how long under **Open for**, and click **Open claiming**. You can choose 5 to 60 minutes.
 
-To run another session later, just open the panel again and click **Enable QR** — the **same** QR/URL is reused.
+![The event QR code of a badge while claiming is open](../images/event-qr-code.png)
 
-## What the attendee sees
+While claiming is open, you see the time left and how many people have claimed. Both change by themselves.
 
-Scanning the QR opens a **mobile-first public claim page** showing your **organization logo**, the **badge**, and a short form:
+Claiming closes by itself when the time is over. To stop earlier, click **Close now**. You can open it again at any time, with the same code.
 
-1. Enter **name** and **email**.
-2. Submit → a success screen confirms the badge is on its way.
-3. They receive the standard issuance email with a **View your credential** button, exactly like any other credential.
+!!! tip "Try it before the event"
+    Open claiming for 5 minutes, show the full screen on the projector, and scan the code from the back of the room. If your phone shows the form, it works. You don't need to send it.
 
-No account is required to claim. Claiming twice with the same email during a window is **idempotent** — it won't create a duplicate.
+### Full screen
 
-If someone scans while no window is open (or after it's disabled/expired), they see a friendly **"claiming isn't open right now"** message instead of the form.
+**Full screen** shows the badge, a large code and the time left. The code fades while claiming is closed, and the screen says so.
 
-## Issuance rules still apply
+![The QR code in full screen, for the people in the room](../images/event-qr-code-full-screen.png)
 
-A self-claim goes through the **same issuance pipeline** as a manual issue, so:
+You can open claiming on your phone while the laptop shows the full screen. The laptop follows within about 15 seconds. To leave, click **Exit full screen** or press Escape.
 
-- The **monthly recipient quota** is respected.
-- **Duplicate / renewal** handling is identical (expired → renews, active non-expiring → skipped, revoked → replaced). See [Issuing Credentials](issuing-a-credential.md#recipient-check-states).
-- The credential is a fully-signed, verifiable **Open Badges 3.0** credential.
+## What people see on their phone
 
-## Managing an active window
+1. They scan the code and see your logo and the badge.
+2. They enter their **name** and **email**, and click **Claim my badge**.
+3. They can open the credential straight away, and they get the same email as for any other credential.
 
-While a window is live the panel shows:
+If claiming isn't open, the page says so and asks them to check with the host. They don't need to scan again: the form appears within half a minute after you open claiming.
 
-- A **countdown** to expiry.
-- A running **issued count** for the current window.
-- **Disable now** — ends the window immediately (the QR goes dormant).
+Someone who already has the badge sees the credential that they have. They don't get a second one. This is also the case when it has expired: [renew it](renewing-credentials.md) yourself. If you revoked it, they get a new one.
 
-## Kill switch & rotation
+## See who claimed
 
-For the badge's QR as a whole:
+**Sessions** lists every time you opened claiming: when, for how long, and how many people claimed. Click **View people** to see them in your [list of credentials](managing-credentials.md#people-who-claimed-at-an-event).
 
-| Action | What it does | When to use |
+The sessions of an [inactive badge](creating-a-badge.md#deactivate-a-badge) stay there too. Open the badge and click **See the event sessions**.
+
+## Replace or turn off the code
+
+You find both under **Change the code**.
+
+| Choice | What it does | When to use it |
 |---|---|---|
-| **Void QR** | Disables the entire QR. The current link stops working immediately (any open window is ended too). Recoverable. | You want to turn the QR off entirely between events. |
-| **Reactivate** | Clears the void and keeps the **same** token/URL. | You voided it and now want the same printed QR to work again. |
-| **Rotate QR** | Issues a **new** token — the old link dies permanently. | The link leaked, or you want to invalidate previously shared QRs. |
+| **Turn off** | Nobody can claim with the code until you click **Turn on**. The code stays the same. | You don't want to use it for now. |
+| **Replace** | You get a new code. The old one stops working for good, also on slides and posters. | The link was shared with people who should not have it. |
 
-!!! tip "Void vs. Disable now"
-    **Disable now** ends the current *window* (the QR still exists and can be re-enabled). **Void** disables the whole *QR* until you reactivate or rotate it.
+If claiming is open, both close it. People who already claimed keep their credentials.
 
-## Audit & history
-
-The panel keeps an audit trail:
-
-- **Recent windows** — each activation with its duration, when it opened, when it ended (or "early" if you disabled it), and how many credentials were issued.
-- An **all-time issued** total across every window.
-- **Per-window drill-down** — expand any window to see exactly **who claimed** in it (name, email, credential status, and a verify link).
-
-You open this history with the **Event QR code** button, so the badge has to be active. The people who claimed the badge are also in your [list of credentials](managing-credentials.md), whether the badge is active or not.
-
-Every claim attempt is also logged server-side (non-blocking) for security and support.
-
-## Security notes
-
-- The QR token is **high-entropy** and **badge-scoped** — it only ever allows self-claiming *this one badge*, and only while a window is open. It is **not** an API key and grants no access to your organization or its API.
-- Because a QR is meant to be seen by a room, treat it as public. If a link is over-shared, **Rotate** it to invalidate the old one.
-- There are **no per-IP throttles or claim caps** in the current version; use short windows and the kill switch to stay in control.
+Between events you don't need to do anything. Closed is enough: nobody can claim until you open claiming again.
 
 ## Common questions
 
-- **Can I run two windows at once?** No — one active window per badge at a time. Open the next when the first ends.
-- **Can attendees claim after my talk?** Only if a window is open. Disable it (or let it expire) and the QR goes dormant.
-- **Does it count scans?** No — only **successful issues** are recorded, not scans or views.
+**Can I give people more time?**
+Yes. Wait until claiming closes, or close it, and open it again. The code stays the same. It becomes a second session in the list.
+
+**Can everyone claim at the same time?**
+Yes, a whole room can, also on the same Wi-Fi. If someone in a very large room sees an error, they can try again a minute later.
+
+**Do you count how many people scan the code?**
+No, only how many people claimed.
+
+**Who can claim?**
+Anyone who has the code or the link while claiming is open. Open it only for as long as you need.
+
+**Can two colleagues work with the same code?**
+Yes. Both see the same page, and only one session can be open at a time.
+
+**What happens when we reach the limit of our plan?**
+New people cannot claim until the 1st of the next month. People who already got a credential from you this month still can.
 
 ## Next
 
+- [Managing Credentials](managing-credentials.md)
 - [Issuing Credentials](issuing-a-credential.md)
-- [Bulk Issuance](bulk-issuance.md)
-- [Creating a Badge](creating-a-badge.md)
+- [Planning for Renewal & Re-issuance](planning-renewals.md): one badge for each event

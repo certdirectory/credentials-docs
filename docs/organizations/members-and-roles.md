@@ -27,6 +27,7 @@ Invite team members to your organization and assign roles. Roles control who can
 | Create / edit / deactivate badges | ✅ | ✅ | partial† | – |
 | Upload badge images | ✅ | ✅ | ✅ | – |
 | Issue credentials (single & bulk) | ✅ | ✅ | ✅ | – |
+| Use the [event QR code](event-claim-qr.md) of a badge | ✅ | ✅ | ✅ | – |
 | Revoke credentials | ✅ | ✅ | – | – |
 | View credentials | ✅ | ✅ | ✅ | ✅ |
 | View analytics | ✅ | ✅ | ✅ | ✅ |

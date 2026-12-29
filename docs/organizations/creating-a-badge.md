@@ -99,7 +99,7 @@ If the old badge has an SVG image, choose a new image for the copy. New badges h
 
 Badges cannot be deleted on the website. If you no longer need one, deactivate it: open the badge, click **Deactivate** and confirm. Owners and admins can do this.
 
-- Nobody can issue the badge any more, and nobody can claim it with its [event QR code](event-claim-qr.md).
+- Nobody can issue the badge any more, and nobody can claim it with its [event QR code](event-claim-qr.md). **See the event sessions** on the page of the badge still shows who claimed it.
 - The badge disappears from your public page, and its own public page is no longer there.
 - The credentials that people already have stay valid.
 
@@ -125,4 +125,4 @@ Inactive badges count too. If you reach the limit, the form says so when you cre
 
 - [Issuing Credentials](issuing-a-credential.md)
 - [Bulk Issuance](bulk-issuance.md)
-- [Event Claim QR](event-claim-qr.md) — attendee self-claim at live events.
+- [Event QR Code](event-claim-qr.md): people at your event claim the badge themselves.
