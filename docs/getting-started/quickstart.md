@@ -51,13 +51,15 @@ Check the badge before you issue it: after the first credential, almost everythi
 
 ## 5. Issue your first credential
 
-![issue credential](../images/certdirectory-issue-credential.gif)
+![The form to issue a credential, with a preview and the email that the person gets](../images/issue-form.png)
 
 1. On the page of your badge, click **Issue credential**.
 2. Enter the recipient's **name** and **email**.
-3. The form runs a real-time **recipient check** — if the recipient has previously received this badge, you'll see a banner explaining whether the action is a fresh issue, a renewal, or blocked. (See [Issuing Credentials](../organizations/issuing-a-credential.md).)
-4. Check **Make this credential publicly verifiable** if you want anyone with the link to view it (recommended).
+3. Read what the form says below the address. It finds typing mistakes, and says if the person already has this badge.
+4. Keep **Public credential** on if anyone with the link should be able to open it (recommended).
 5. Click **Issue credential**.
+
+See [Issuing Credentials](../organizations/issuing-a-credential.md) for every field.
 
 The recipient receives an email with a **View your credential** button that opens `/verify/{credential-id}`.
 

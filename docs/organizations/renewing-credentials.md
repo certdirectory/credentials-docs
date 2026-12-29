@@ -15,12 +15,12 @@ Re-issue a credential to the same recipient for the same badge. The new credenti
 
 There's no separate "Renew" button — renewal is just **issuing again** to the same email and the same badge. The platform detects the prior credential and creates the renewal automatically.
 
-When you go to the Issue page (or use Bulk Issue) and the recipient already has a credential of this badge, the [recipient check](issuing-a-credential.md#recipient-check-states) banner shows the appropriate state:
+When you enter an address on the [Issue credential](issuing-a-credential.md#recipient-check-states) page, or upload a file with [Bulk Issue](bulk-issuance.md), you see whether the person already has this badge:
 
 | Prior state | What renewal does |
 |---|---|
 | **Expired** | Issues a new credential. New credential's `supersedesCredentialId` points to the expired one; expired credential's `supersededByCredentialId` points to the new one. |
-| **Active, time-bound** | **Revokes** the active credential (with a "superseded by renewal" reason), then issues the new one. Same supersession links. |
+| **Active, time-bound** | Issues a new credential, and **revokes** the one that was still valid. Same supersession links. |
 | **Revoked** | Issues a new credential. Supersession links record the lineage; the revoked credential remains revoked but visible. |
 | **Active, non-expiring** | **Blocked.** Renewal would create a duplicate. Revoke the existing one manually first. |
 
@@ -60,6 +60,7 @@ When someone whose credential has **expired** scans the [event QR code](event-cl
 ## What renewal *doesn't* do
 
 - It does **not** change what the credential says. A badge is [locked after its first credential](planning-renewals.md#changing-your-mind-later), so the new credential has the same name, image, description, criteria and skills as the old one.
+- It does **not** change the address. If the email did not arrive, use [Issue to another address](issuing-a-credential.md#issue-to-another-address).
 - It does **not** unrevoke a revoked credential — the prior credential stays revoked, it's just linked.
 
 ## API alternative
