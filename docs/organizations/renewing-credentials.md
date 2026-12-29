@@ -53,6 +53,10 @@ The API uses these names, and the public [verification API](../verification/veri
 
 The same recipient-state detection runs in [Bulk Issuance](bulk-issuance.md). Upload a CSV and rows for recipients with prior expired/revoked/time-bound credentials are flagged accordingly. Submit, and the platform issues renewals in bulk.
 
+## Renewal at an event
+
+When someone whose credential has **expired** scans the [event QR code](event-claim-qr.md) of the badge and claims it, they get a new credential that renews the old one. While their credential is still valid, scanning does not renew it: issue it again yourself.
+
 ## What renewal *doesn't* do
 
 - It does **not** change what the credential says. A badge is [locked after its first credential](planning-renewals.md#changing-your-mind-later), so the new credential has the same name, image, description, criteria and skills as the old one.
