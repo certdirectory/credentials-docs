@@ -77,12 +77,12 @@ Each organization member has one of four roles:
 
 | Role | Can do |
 |---|---|
-| **Owner** | Everything — billing, members, the signing key, all org actions. |
-| **Admin** | Manage members (except other owners), badges, issue, revoke. |
-| **Issuer** | Create badges and issue credentials; cannot revoke or manage members. |
-| **Viewer** | Read-only. |
+| **Owner** | Everything, including the team, the signing key, API keys and the plan. |
+| **Admin** | Manage badges, issue and revoke credentials, invite people, and remove issuers and viewers. |
+| **Issuer** | Create badges and issue credentials; cannot revoke or manage the team. |
+| **Viewer** | See everything, but not change it. |
 
-See [Members & Roles](../organizations/members-and-roles.md) for the full permission matrix.
+See [Members & Roles](../organizations/members-and-roles.md) for the full list.
 
 ## Identifiers used in URLs and APIs
 
