@@ -91,7 +91,7 @@ Use **exponential backoff with jitter** when you hit a 429 or any 5xx error. A s
 
 For high-volume issuance:
 
-- **Use the [Bulk CSV upload](../organizations/bulk-issuance.md) UI** when you have a one-time batch — it doesn't consume API rate limit at all.
+- **Use the [Bulk CSV upload](../organizations/bulk-issuance.md) UI** on Professional or Enterprise when you have a one-time batch. It does not use your API rate limit.
 - For continuous high-volume issuance over the API, **stay below 60 requests/minute**, batch by spacing out issuance, and contact us if you need a higher per-key limit.
 
 ## Quota vs rate limit

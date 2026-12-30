@@ -51,7 +51,11 @@ The API uses these names, and the public [verification API](../verification/veri
 
 ## Bulk renewal
 
-The same recipient-state detection runs in [Bulk Issuance](bulk-issuance.md). Upload a CSV and rows for recipients with prior expired/revoked/time-bound credentials are flagged accordingly. Submit, and the platform issues renewals in bulk.
+To renew many people at once, upload a file with [Bulk issue](bulk-issuance.md):
+
+- People whose credential has **expired**, or that you **revoked**, get a new one.
+- People whose credential is **still valid** are left out, so nobody is renewed by accident. Tick [Renew these people too](bulk-issuance.md#renew-people-who-still-have-a-valid-credential) to include them.
+- People whose credential **never expires** are always left out.
 
 ## Renewal at an event
 

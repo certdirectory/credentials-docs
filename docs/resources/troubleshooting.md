@@ -110,29 +110,45 @@ You've reached your monthly recipient quota. Options:
 
 ## Bulk issuance
 
-### "Bulk issuance is only available on paid plans"
+### "Bulk issue is part of Professional"
 
-Upgrade to [Professional or Enterprise](../organizations/billing.md). Free-tier organizations can validate a CSV but cannot submit it.
+On the Free plan you can issue one credential at a time, or let people [claim at an event](../organizations/event-claim-qr.md). An owner can [change the plan](../organizations/billing.md).
 
-### "Invalid CSV"
+### The page does not take my file
 
-Common causes:
+The message below the file says what is wrong:
 
-- Missing or misnamed header row. The required headers are `name` and `email` (case-insensitive).
-- Wrong file format. Must be `.csv` (no `.xlsx`, `.tsv`, etc.).
-- File over 1 MB. Split into smaller batches.
-- BOM character at the start of the file (some Excel exports). Re-save as UTF-8 from a plain text editor or `csv` library.
+| Message | What to do |
+|---|---|
+| **This is an Excel file** | In Excel, choose **Save as**, then **CSV UTF-8**, and upload that file. |
+| **We cannot find the column** "name" or "email" | The first line needs the headings `name` and `email`. |
+| **We cannot read some letters** | Save the file as **CSV UTF-8**. Otherwise a name would be wrong on the credential. |
+| **We cannot read this file from line** a number **on** | Look at the quotation marks on that line. Often one is missing. |
+| **There are no people in this file** | Put one person on each line, below the headings. |
+| **This file has** more **people** than your plan takes | Split it. One file can have 1,000 people on Professional, and 10,000 on Enterprise. |
+| **This file is larger than 5 MB** | Split it, or remove the columns that we do not need. |
+| **This file was changed or moved after you chose it** | Choose the file again. |
 
-### "All my rows show as 'Active (non-expiring)'"
+See [The file](../organizations/bulk-issuance.md#the-file).
 
-This means every recipient already has an active, non-expiring credential of this badge. Either:
+### "There is nobody to issue to"
 
-- The badge has no expiry, but people should earn it again and again. [Make a copy](../organizations/creating-a-badge.md#make-a-copy-of-a-badge) of the badge and choose **Expires** under **Validity**: you cannot add an expiry to a badge that you have already issued.
-- These recipients genuinely already have the credential — bulk-issuing again is unnecessary.
+Everyone in the file has the badge already, or needs a correction.
 
-### "Bulk job is stuck on `processing`"
+- **They have the badge, and it expires:** tick **Renew these people too** to [renew them](../organizations/bulk-issuance.md#renew-people-who-still-have-a-valid-credential) now.
+- **They have the badge, and it never expires:** each person can receive it once. If people should earn it again and again, [make a copy](../organizations/creating-a-badge.md#make-a-copy-of-a-badge) of the badge and choose **Expires** under **Validity**. You cannot add an expiry to a badge that you have already issued.
 
-Bulk jobs are processed by background workers. If a job stays `processing` for more than ~10 minutes for under 1,000 recipients, contact support with the job ID.
+### "This file needs" more recipients than you have left
+
+Nobody gets a credential until the whole file fits. Choose a file with fewer new people, or wait until the 1st of the next month. People who already got a credential from you this month do not count again.
+
+### "We did not get an answer" in a bulk issue
+
+It may have started already. Check your internet connection and press the button again: the same list never starts twice.
+
+### A bulk issue did not work for some people
+
+Open it under **Earlier bulk issues** and click **Try these again**. The others keep their credentials and do not get a second email. If a bulk issue makes no progress for an hour, the same button appears for everyone who is still waiting.
 
 ---
 
