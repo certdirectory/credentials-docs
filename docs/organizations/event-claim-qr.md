@@ -15,7 +15,7 @@ Each badge has one QR code. It stays the same at every event, but it only works 
 
 ## Before you start
 
-- Your organization is **approved** and has a [signing key](creating-an-organization.md#create-your-signing-key).
+- Your organization is **approved**.
 - The badge is **active**.
 - Your role is **Owner**, **Admin** or **Issuer**.
 - Your plan has enough recipients left this month. The page tells you when there are only a few left.

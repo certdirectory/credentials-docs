@@ -46,10 +46,6 @@ Wait as long as the message says, then try again.
 
 ## Issuing credentials
 
-### "Create your signing key first" or "Cryptographic Keys Required"
-
-Your organization has no signing key yet. Open your organization, go to **Settings → Credential signing**, and click **Create signing key**. You must be an **owner**, and your organization must be approved. You do this once.
-
 ### "Organization not approved"
 
 While we review your organization you can create badges, add your logo and invite your team, but you cannot issue credentials. Wait for approval (typically one business day). If your organization was rejected, you'll get an email with the reason, and your dashboard shows it. Open the organization, click **Change the details**, and send it to us again.

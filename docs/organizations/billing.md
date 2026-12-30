@@ -30,7 +30,7 @@ The "monthly recipients" metric counts **unique recipient emails per organizatio
 
 ## What "Unlimited owners" means on Enterprise
 
-You can [make any number of members an owner](members-and-roles.md#make-someone-an-owner). This helps when several people need full control: the plan, the signing key and the team.
+You can [make any number of members an owner](members-and-roles.md#make-someone-an-owner). This helps when several people need full control: the plan, the API keys and the team.
 
 ## Upgrading to Professional
 

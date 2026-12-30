@@ -8,7 +8,7 @@
 
 | Role | Typical use |
 |---|---|
-| **Owner** | Controls everything, including the team, the signing key, API keys and the plan. |
+| **Owner** | Controls everything, including the team, API keys and the plan. |
 | **Admin** | Runs the organization from day to day: badges, credentials and invitations. |
 | **Issuer** | Creates badges and issues credentials. |
 | **Viewer** | Sees the badges, credentials, analytics and members, but cannot change anything. |
@@ -31,7 +31,6 @@
 | Invite owners | ✅ | – | – | – |
 | Remove admins and other owners | ✅ | – | – | – |
 | [Change roles](#change-a-role) and [hand over](#hand-over-the-organization) the organization | ✅ | – | – | – |
-| Create the signing key | ✅ | – | – | – |
 | Manage API keys, domain verification and the plan | ✅ | – | – | – |
 | [Leave](#leave-an-organization) the organization | ✅* | ✅ | ✅ | ✅ |
 

@@ -5,7 +5,6 @@ Issue one signed credential to one person. For many people at once, see [Bulk Is
 ## Before you start
 
 - Your organization is **approved**.
-- It has a [signing key](creating-an-organization.md). An owner creates it once.
 - It has at least one active [badge](creating-a-badge.md).
 - Your role is **Owner**, **Admin** or **Issuer**.
 

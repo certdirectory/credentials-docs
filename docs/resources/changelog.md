@@ -9,6 +9,7 @@ A high-level log of platform releases and notable changes. The most recent entri
 
 ### Q4 2026
 
+- **No more signing key to create.** We make your organization's signing key when we approve it, so you can create a badge and issue at once. Organizations that already have a key keep it, and their credentials stay valid. See [Your signing key](../organizations/creating-an-organization.md#your-signing-key).
 - **New team page.** Members and invitations are in their own lists. The form finds typing mistakes in the address, an invitation can be sent again after a day, and you see when one was not delivered. Everyone in the organization can open the page and leave by themselves. See [Members & Roles](../organizations/members-and-roles.md).
 - **Hand over an organization.** When your plan has no free place for another owner, you can give yours to someone else and become an admin. Admins can remove issuers and viewers, and only owners can remove admins and owners. See [Hand over the organization](../organizations/members-and-roles.md#hand-over-the-organization).
 - **New page for bulk issue.** The file is checked first, and you see who gets a credential, who has the badge already and who needs a correction. You correct mistakes on the page, without a new file. The file can have a link to evidence for each person, and you choose public or private for everyone in it. Every bulk issue has its own page with the result and the emails that did not arrive. See [Bulk Issuance](../organizations/bulk-issuance.md).
