@@ -1,108 +1,125 @@
 # Members & Roles
 
-Invite team members to your organization and assign roles. Roles control who can issue, revoke, manage members, and access billing.
+**Team** in the menu of your organization shows who can work in it, and what each role can do. Owners and admins invite people here, and owners also change roles.
 
-## Roles overview
+![The team of an organization, with its members and an invitation](../images/team-page.png)
+
+## Roles
 
 | Role | Typical use |
 |---|---|
-| **Owner** | The buck stops here. Owners can do everything — including managing billing, creating the signing key, and promoting/demoting other members. |
-| **Admin** | Day-to-day management. Can manage badges, issue and revoke credentials, and invite/remove non-owner members. Cannot touch billing or other owners. |
-| **Issuer** | Day-to-day issuance. Can create badges and issue credentials. Cannot revoke or manage members. |
-| **Viewer** | Read-only. Sees the org, badges, credentials, and analytics but cannot make changes. |
+| **Owner** | Controls everything, including the team, the signing key, API keys and the plan. |
+| **Admin** | Runs the organization from day to day: badges, credentials and invitations. |
+| **Issuer** | Creates badges and issues credentials. |
+| **Viewer** | Sees the badges, credentials, analytics and members, but cannot change anything. |
 
-## Permission matrix
+## What each role can do
 
 | Action | Owner | Admin | Issuer | Viewer |
 |---|:-:|:-:|:-:|:-:|
+| View badges, credentials, analytics and the members | ✅ | ✅ | ✅ | ✅ |
+| Create badges and upload their images | ✅ | ✅ | ✅ | – |
+| Edit, copy and deactivate badges | ✅ | ✅ | – | – |
+| Issue credentials, one at a time or in bulk | ✅ | ✅ | ✅ | – |
+| Use the [event QR code](event-claim-qr.md) of a badge | ✅ | ✅ | ✅ | – |
+| [Issue to another address](issuing-a-credential.md#issue-to-another-address) when an email did not arrive | ✅ | ✅ | – | – |
+| Revoke credentials | ✅ | ✅ | – | – |
 | Change the logo and the description | ✅ | ✅ | – | – |
 | Send a rejected organization for review again | ✅ | ✅ | – | – |
-| Create the signing key | ✅ | – | – | – |
+| Invite admins, issuers and viewers | ✅ | ✅ | – | – |
+| Remove issuers and viewers | ✅ | ✅ | – | – |
 | Invite owners | ✅ | – | – | – |
-| Invite admins / issuers / viewers | ✅ | ✅ | – | – |
-| Change member roles (non-owners) | ✅ | – | – | – |
-| Promote a member to owner | ✅ | – | – | – |
-| Remove members | ✅ | ✅ | – | – |
-| Leave the organization (self) | ✅* | ✅ | ✅ | ✅ |
-| Create / edit / deactivate badges | ✅ | ✅ | partial† | – |
-| Upload badge images | ✅ | ✅ | ✅ | – |
-| Issue credentials (single & bulk) | ✅ | ✅ | ✅ | – |
-| [Issue to another address](issuing-a-credential.md#issue-to-another-address) when an email did not arrive | ✅ | ✅ | – | – |
-| Use the [event QR code](event-claim-qr.md) of a badge | ✅ | ✅ | ✅ | – |
-| Revoke credentials | ✅ | ✅ | – | – |
-| View credentials | ✅ | ✅ | ✅ | ✅ |
-| View analytics | ✅ | ✅ | ✅ | ✅ |
-| Manage API keys | ✅ | – | – | – |
-| Manage billing | ✅ | – | – | – |
-| Manage domain verification | ✅ | – | – | – |
+| Remove admins and other owners | ✅ | – | – | – |
+| [Change roles](#change-a-role) and [hand over](#hand-over-the-organization) the organization | ✅ | – | – | – |
+| Create the signing key | ✅ | – | – | – |
+| Manage API keys, domain verification and the plan | ✅ | – | – | – |
+| [Leave](#leave-an-organization) the organization | ✅* | ✅ | ✅ | ✅ |
 
-*An owner can leave only if at least one other owner remains. The last owner cannot leave; promote someone else first.
-†Issuers can **create** badges but not **edit** or **deactivate** them.
+*An owner can leave when at least one other owner has joined.
 
-## Invite members
+## Invite someone
 
-1. Go to **Team** (`/organizations/{orgId}/team`).
-2. Click **Invite member**.
-3. Enter their **email address** and select a **role**.
-4. Click **Send invite**.
+1. Open **Team** and click **Invite member**.
+2. Enter their **email address** and choose a **role**.
+3. Click **Send invitation**.
 
-The invitee receives an email. If they don't have an account yet, the email links them to sign up; their invitation will be pending until they accept it from their dashboard.
+If the address has a typing mistake, such as `gmial.com`, the page asks "Do you mean …" and nothing is sent. Click the right address to use it.
 
-## Owner limits per plan
+They get an email, and you see the address under **Invitations** until they accept. Issuers and viewers don't see the invitations.
 
-The number of **owners** per organization is capped by your subscription tier:
+### Send an invitation again
 
-| Plan | Max owners |
+After a day, **Send again** appears beside the invitation. You can use it once a day.
+
+If the invitation says **Not delivered**, an earlier email to this address did not arrive, so we no longer send to it. Check the address, click **Cancel invitation**, then invite them again with the right one.
+
+### Cancel an invitation
+
+Click **Cancel invitation** and confirm. They can no longer accept it, and we don't email them about it. To give an invited person another role, cancel the invitation and invite them again.
+
+## Accept an invitation
+
+The person you invited:
+
+1. Signs in with the address that got the invitation. Someone who is new creates an account with this address and confirms it first.
+2. Sees "Acme Academy invited you" and the role on the **Dashboard**.
+3. Clicks **Accept invitation** or **Decline**.
+
+They can open the organization once they have accepted. It is then under **Your organisations** on their dashboard, and they are in the list of members. Someone who declined can only join if you invite them again.
+
+## Change a role
+
+Only owners can do this, and only for someone who has joined.
+
+1. Click **Change role** beside the member.
+2. Choose the new role.
+3. Click **Change role**. We email them about it.
+
+### Make someone an owner
+
+![Choosing "Owner" shows a warning before the change](../images/team-change-role.png){ width="420" }
+
+Choose **Owner** and click **Make owner**. **You cannot change this back:** nobody can change the role of an owner. Another owner can only remove them.
+
+### Hand over the organization
+
+When every place for an owner in your plan is taken, the button says **Hand over** instead. On the Free plan this is always so, because it has one owner. The person you choose then takes your place, and **you become an admin**. Only an owner can make you an owner again.
+
+## Owners in each plan
+
+| Plan | Owners |
 |---|---|
 | **Free** | 1 |
 | **Professional** | 2 |
 | **Enterprise** | Unlimited |
 
-There's no hard limit on **admins**, **issuers**, or **viewers** at any tier.
+An owner who is only invited takes a place too. The list of members shows how many places are taken. There is no limit on admins, issuers and viewers.
 
-If you try to invite or promote beyond the cap, you'll see an error pointing you to upgrade.
+## Remove someone
 
-## Accepting invitations
+Click **Remove** beside the member and confirm. They can no longer open the organization, and we email them. The badges and credentials that they made stay.
 
-The invited person:
-
-1. Signs in and opens their dashboard.
-2. Sees, for example, "Acme Academy invited you" and the role they would get.
-3. Clicks **Accept invitation** (or **Decline**).
-4. Once accepted, the organization shows under **Your organisations** on their dashboard, and they appear on the org's **Team** page with their assigned role.
-
-Someone who declined can only join later if you invite them again.
-
-## Changing roles
-
-On the **Team** page (Owner only), click the role next to a member to change it. Notes:
-
-- You cannot change another **owner's** role directly. To remove an owner, promote someone else first, then ask them to step down.
-- **Promoting to owner** counts toward your tier's owner cap and triggers an email to the promoted member.
-
-## Removing a member
-
-Click **Remove** next to a member (Owners and Admins only).
-
-- Owners can remove anyone except other owners.
+- Owners can remove everyone else, also other owners.
 - Admins can remove issuers and viewers.
-- The removed member receives an email notification (unless self-removal).
 
-## Leaving an organization
+When you remove an owner, your API keys keep working, and the owner may have a copy. [Replace each key](../api/authentication.md) that they should not use.
 
-Any member can leave their own organization via **Leave organization** on the Team page. The catch: the **last** owner cannot leave (would orphan the org). Either promote someone first, or contact support if the org should be deleted.
+## Leave an organization
 
-## Notifications
+Click **Leave** in your own row and confirm. You can only come back if someone invites you again. Credentials that you earned stay yours.
 
-Members receive email notifications for:
+If you are the only owner, make someone else an owner first, or [hand over](#hand-over-the-organization) the organization. If the other owner is only invited, wait until they accept. To close an organization, [contact us](https://credentials.certdirectory.io/contact).
 
-- Being **invited** (with accept link).
-- Having their **role changed**.
-- Being **promoted to owner**.
-- Being **removed** by another member.
-- Another **owner leaving** the organization (sent to remaining owners).
+## Emails about the team
 
-Emails are sent from the platform, not from your organization's address.
+We email someone when:
+
+- they are **invited**
+- their **role changes**, or they **become an owner**
+- they are **removed**
+- another **owner leaves** (to the owners who stay).
+
+These emails come from us, not from your organization's address.
 
 ## Next
 

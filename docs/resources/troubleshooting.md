@@ -188,6 +188,26 @@ Common causes:
 
 ---
 
+## Team
+
+### "This person is invited already"
+
+The invitation is in the list under **Invitations** on the **Team** page. After a day you can click **Send again** there. To change the role, click **Cancel invitation** and invite them again. See [Invite someone](../organizations/members-and-roles.md#invite-someone).
+
+### The invitation did not arrive
+
+Ask them to look in their spam folder. They don't need the email: they can sign in with the invited address and accept on their **Dashboard**. If the invitation says **Not delivered**, check the address, cancel the invitation, then invite them again.
+
+### They cannot see the invitation
+
+It is only there for the account with the invited address. If they use another address, cancel the invitation and invite that one.
+
+### "Make someone else an owner before you leave"
+
+You are the only owner who has joined, and an organization needs one. See [Leave an organization](../organizations/members-and-roles.md#leave-an-organization).
+
+---
+
 ## Domain verification
 
 ### "TXT record not found"

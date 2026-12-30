@@ -9,6 +9,8 @@ A high-level log of platform releases and notable changes. The most recent entri
 
 ### Q4 2026
 
+- **New team page.** Members and invitations are in their own lists. The form finds typing mistakes in the address, an invitation can be sent again after a day, and you see when one was not delivered. Everyone in the organization can open the page and leave by themselves. See [Members & Roles](../organizations/members-and-roles.md).
+- **Hand over an organization.** When your plan has no free place for another owner, you can give yours to someone else and become an admin. Admins can remove issuers and viewers, and only owners can remove admins and owners. See [Hand over the organization](../organizations/members-and-roles.md#hand-over-the-organization).
 - **New page for bulk issue.** The file is checked first, and you see who gets a credential, who has the badge already and who needs a correction. You correct mistakes on the page, without a new file. The file can have a link to evidence for each person, and you choose public or private for everyone in it. Every bulk issue has its own page with the result and the emails that did not arrive. See [Bulk Issuance](../organizations/bulk-issuance.md).
 - **Bulk issue no longer renews people by accident.** People whose credential is still valid are left out, unless you tick **Renew these people too**. Before, everyone in the file got a new credential and a new email.
 - **New page to issue a credential.** You see the credential and the email before you issue it. The form finds typing mistakes in the address, says if the person already has the badge, and takes an optional link to evidence. **Issue another** keeps the badge for the next person. See [Issuing Credentials](../organizations/issuing-a-credential.md).

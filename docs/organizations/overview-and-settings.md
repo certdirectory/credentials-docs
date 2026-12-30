@@ -2,7 +2,7 @@
 
 Click **Open** beside your organization on the dashboard. Its pages have a menu at the side. On a smaller screen the menu is behind the button at the top right.
 
-What you see depends on your [role](members-and-roles.md): only owners and admins see **Team**, and only owners see **API keys**. **Credentials** and **Analytics** show up once your organization is approved.
+What you see depends on your [role](members-and-roles.md): everyone sees **Team**, and only owners see **API keys**. **Credentials** and **Analytics** show up once your organization is approved.
 
 If you belong to more than one organization, click its name at the top of the menu to change to another one.
 
