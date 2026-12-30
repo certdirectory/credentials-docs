@@ -107,6 +107,7 @@ The platform detects an existing credential of the same badge for the same recip
 
 - If the prior credential is **expired**, **time-bound** (active), or **revoked** → a renewal is created (linked via `supersedesCredentialId`).
 - If the prior credential is **active and non-expiring** → the request is rejected with `400 BAD_REQUEST`.
+- In a [bulk issue](../organizations/bulk-issuance.md), people whose credential is still valid are left out, unless you choose to renew them too.
 
 See [Renewing Credentials](../organizations/renewing-credentials.md).
 

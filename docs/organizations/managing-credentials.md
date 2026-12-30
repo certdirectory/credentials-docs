@@ -23,6 +23,10 @@ Open the badge, click **Event QR code**, and click **View people** beside a sess
 
 Their credentials can say **Not claimed**. It means that the person has not signed in yet to add the credential to an account. The credential is valid all the same.
 
+### People from one bulk issue
+
+Click **Bulk issue**, open one under **Earlier bulk issues**, and click **View these credentials**. The list then shows only the people from that [file](bulk-issuance.md#the-result).
+
 ## Credential statuses
 
 | Status | What it means |
