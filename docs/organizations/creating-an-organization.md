@@ -27,7 +27,7 @@ New organizations start with status **`pending_review`**. While in this state yo
 - Invite team members.
 - Configure billing & domain verification.
 
-You **cannot** create your signing key or issue credentials until you're **approved**. Approval is typically completed within one business day; you'll get an email when the status changes.
+You **cannot** issue credentials until you're **approved**. Approval is typically completed within one business day; you'll get an email when the status changes.
 
 If your organization is **rejected** (e.g. because the website doesn't load or the description is unclear), you'll get an email with the reason. Your dashboard shows it too. Open your organization, click **Change the details**, and then **Save and send for review**. You can change the name and the description, or save them as they are if you repaired your website.
 
@@ -51,21 +51,22 @@ The dashboard lists every organization that you belong to under **Your organisat
 - **Issue credential** goes straight to the form. You see it when the organization is approved and your role is Owner, Admin or Issuer.
 - **Open** goes to the organization's own pages. See [Overview & Settings](overview-and-settings.md).
 
-## Create your signing key
+## Your signing key
 
-Every credential is signed with your organization's Ed25519 key. You create it **once**, after we approve your organization. Only an owner can do this.
+Every credential is signed with your organization's Ed25519 key, so anyone can check that it is real. **We make this key when we approve your organization.** You do not need to do anything.
 
-1. Open your organization. Under **Next steps**, click **Create key**. You can also go to **Settings → Credential signing**.
-2. Click **Create signing key**, and confirm.
-3. The section now says **Active**, and your public key is published at:
-    ```
-    https://credentials.certdirectory.io/issuers/{slug}/did.json
-    ```
+**Settings → Credential signing** then says **Active**, and shows the public key under **Technical details**. The public key is also published at:
 
-The private key is encrypted and stored on the server — it never leaves it.
+```
+https://credentials.certdirectory.io/issuers/{slug}/did.json
+```
 
-!!! warning "Create the key before you start issuing"
-    The Issue and Bulk Issue pages show a warning until the key exists. You can't issue credentials without it.
+The private key stays on our servers. No page and no API shows it.
+
+The key is never replaced, so the credentials you issued can always be verified.
+
+!!! info "Approved before 31 December 2026"
+    If we approved your organization earlier and it has no key yet, you can issue as usual. We make the key with your first credential.
 
 ## Public profile
 

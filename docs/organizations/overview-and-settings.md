@@ -22,7 +22,7 @@ The first page shows how this month is going:
 Below the numbers:
 
 - **Action required** lists what needs you: a payment that failed, or credential emails from the last 30 days that were not delivered. Click **Review** to see [these credentials](managing-credentials.md#emails-that-were-not-delivered). A red number beside **Credentials** in the menu shows how many there are.
-- **Next steps** leads a new organization to its first credential: the signing key, the first badge and the logo.
+- **Next steps** leads a new organization to its first credential: the first badge and the logo.
 - **Credentials issued each month** goes back twelve months, or six on a phone.
 - **Recent credentials** shows the last five, with the [status of each email](managing-credentials.md#email-statuses). **View all** opens the [whole list](managing-credentials.md).
 
@@ -35,7 +35,7 @@ Below the numbers:
 | **Organisation profile** | Logo, name, website and description. They are on your public page. | Owners and admins |
 | **Domain verification** | Whether your domain is [verified](domain-verification.md). | Owners |
 | **Plan and billing** | Your plan, this month's recipients, and when the plan renews or ends. See [Billing & Plans](billing.md). | Owners |
-| **Credential signing** | Your [signing key](creating-an-organization.md#create-your-signing-key). | Owners |
+| **Credential signing** | Your [signing key](creating-an-organization.md#your-signing-key). We make it when we approve your organization. | – |
 | **Details** | Your role, the date the organization was created, and its ID for the [API](../api/overview.md). | – |
 
 **View public page** at the top opens the page that everyone can see.

@@ -64,7 +64,7 @@ Click a badge in the list to open its page.
 | **Details** | How long a credential is valid, how many you have issued, the link to the public page, and the badge ID. |
 | **Recent credentials** | The five newest credentials from this badge. **View all** opens the [list of credentials](managing-credentials.md) with only this badge. |
 
-Owners, admins and issuers see the three buttons to issue when the badge is active, your organization is approved, and it has a [signing key](creating-an-organization.md#create-your-signing-key). If something is missing, the page says what to do first.
+Owners, admins and issuers see the three buttons to issue when the badge is active and your organization is approved. If something is missing, the page says what to do first.
 
 ### Find the badge ID
 

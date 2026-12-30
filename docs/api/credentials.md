@@ -58,7 +58,7 @@ POST /api/v1/credentials
 | Status | Code | Reason |
 |---|---|---|
 | `400` | `VALIDATION_ERROR` | Missing or malformed fields. |
-| `400` | `BAD_REQUEST` | The monthly recipient limit is reached, the badge is not active, the signing keys are not generated, or the recipient already has an active credential that does not expire. The message says which. |
+| `400` | `BAD_REQUEST` | The monthly recipient limit is reached, the badge is not active, or the recipient already has an active credential that does not expire. The message says which. |
 | `401` | `UNAUTHORIZED` | The API key is wrong or revoked, or the organization is not approved. |
 | `404` | `NOT_FOUND` | `badgeId` not found or not in your organization. |
 | `429` | `TOO_MANY_REQUESTS` | Too many requests a minute with this key. |

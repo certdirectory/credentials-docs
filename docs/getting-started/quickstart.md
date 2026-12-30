@@ -21,26 +21,17 @@ Organizations are the issuers. Every credential is signed by an organization, no
 3. Submit. Your organization enters **`pending_review`** status while we verify it.
 
 !!! info "Approval"
-    During the review you can create badges, add your logo and invite your team. You can create your signing key and issue credentials once you're approved. Approval is typically completed within one business day.
+    During the review you can create badges, add your logo and invite your team. You can issue credentials once you're approved. Approval is typically completed within one business day.
 
-## 3. Create your signing key
+## 3. Create a badge
+
+Open your organization from the dashboard. **Next steps** shows what is left to do.
 
 ![The next steps of a new organization](../images/organization-next-steps.png)
 
-Credentials are signed with your organization's Ed25519 key.
-
-1. Once you're approved, open your organization from the dashboard. **Next steps** shows what is left to do.
-2. Click **Create key**, then **Create signing key**, and confirm. (Owner only.)
-3. Your public key is now published at `/issuers/{slug}/did.json`. The private key is stored encrypted on the server and never leaves it.
-
-!!! warning "One-time action"
-    You create the key once. You cannot replace it, so that the credentials you issued can always be verified.
-
-## 4. Create a badge
+Badges are templates — the *thing* you award.
 
 ![The form to create a badge, with a preview of the badge](../images/badge-form.png)
-
-Badges are templates — the *thing* you award.
 
 1. Under **Next steps**, click **Create badge**, or go to **Badges** in the menu.
 2. Enter a name, choose an image (PNG, JPEG or WebP, up to 5 MB), and fill in the description and the earning criteria.
@@ -49,7 +40,7 @@ Badges are templates — the *thing* you award.
 
 Check the badge before you issue it: after the first credential, almost everything is locked. See [Creating a Badge](../organizations/creating-a-badge.md).
 
-## 5. Issue your first credential
+## 4. Issue your first credential
 
 ![The form to issue a credential, with a preview and the email that the person gets](../images/issue-form.png)
 
@@ -61,9 +52,9 @@ Check the badge before you issue it: after the first credential, almost everythi
 
 See [Issuing Credentials](../organizations/issuing-a-credential.md) for every field.
 
-The recipient receives an email with a **View your credential** button that opens `/verify/{credential-id}`.
+We sign the credential with your organization's [signing key](../organizations/creating-an-organization.md#your-signing-key). The recipient receives an email with a **View your credential** button that opens `/verify/{credential-id}`.
 
-## 6. Verify the credential
+## 5. Verify the credential
 
 ![The verification page of a valid credential](../images/verify-page.png)
 

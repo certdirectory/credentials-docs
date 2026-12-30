@@ -7,7 +7,7 @@ Issue one badge to many people from a file. We check the file first, and you see
 
 ## Before you start
 
-- Your organization is **approved**, and has a [signing key](creating-an-organization.md).
+- Your organization is **approved**.
 - It has at least one active [badge](creating-a-badge.md).
 - Your role is **Owner**, **Admin** or **Issuer**.
 
