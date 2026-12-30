@@ -2,7 +2,7 @@
 
 Click **Open** beside your organization on the dashboard. Its pages have a menu at the side. On a smaller screen the menu is behind the button at the top right.
 
-What you see depends on your [role](members-and-roles.md): everyone sees **Team**, and only owners see **API keys**. **Credentials** and **Analytics** show up once your organization is approved.
+What you see depends on your [role](members-and-roles.md): everyone sees **Team**, and only owners see **API keys**. **Credentials** and [**Analytics**](analytics.md) show up once your organization is approved.
 
 If you belong to more than one organization, click its name at the top of the menu to change to another one.
 
@@ -23,7 +23,7 @@ Below the numbers:
 
 - **Action required** lists what needs you: a payment that failed, or credential emails from the last 30 days that were not delivered. Click **Review** to see [these credentials](managing-credentials.md#emails-that-were-not-delivered). A red number beside **Credentials** in the menu shows how many there are.
 - **Next steps** leads a new organization to its first credential: the first badge and the logo.
-- **Credentials issued each month** goes back twelve months, or six on a phone.
+- **Credentials issued each month** goes back twelve months, or six on a phone. [Analytics](analytics.md) has the numbers for each month, and the earlier years.
 - **Recent credentials** shows the last five, with the [status of each email](managing-credentials.md#email-statuses). **View all** opens the [whole list](managing-credentials.md).
 
 ## Settings
@@ -54,4 +54,5 @@ If we did not approve your organization, you can change the name before you send
 
 - [Creating a Badge](creating-a-badge.md)
 - [Issuing Credentials](issuing-a-credential.md)
+- [Analytics](analytics.md)
 - [Billing & Plans](billing.md)
