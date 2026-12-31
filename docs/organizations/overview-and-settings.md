@@ -22,7 +22,7 @@ The first page shows how this month is going:
 Below the numbers:
 
 - **Action required** lists what needs you: a payment that failed, or credential emails from the last 30 days that were not delivered. Click **Review** to see [these credentials](managing-credentials.md#emails-that-were-not-delivered). A red number beside **Credentials** in the menu shows how many there are.
-- **Next steps** leads a new organization to its first credential: the first badge and the logo.
+- **Next steps** leads a new organization to its first badge and its first credential. If your organization has no logo yet, it also asks owners and admins to add one.
 - **Credentials issued each month** goes back twelve months, or six on a phone. [Analytics](analytics.md) has the numbers for each month, and the earlier years.
 - **Recent credentials** shows the last five, with the [status of each email](managing-credentials.md#email-statuses). **View all** opens the [whole list](managing-credentials.md).
 
@@ -42,7 +42,9 @@ Below the numbers:
 
 ### Logo and description
 
-You can change these at any time. The logo can be a PNG, JPEG or WebP picture of up to 5 MB. A square one looks best. Without a logo we show the first letter of your name.
+You can change these at any time. The logo can be a PNG, JPEG or WebP picture of up to 5 MB. A square one looks best.
+
+You can replace the logo, but not remove it. New organizations choose one when they are created. An older organization without a logo works as before, and we show the first letter of its name until you add one.
 
 ### Name and website
 

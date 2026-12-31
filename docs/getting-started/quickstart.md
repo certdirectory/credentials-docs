@@ -12,16 +12,16 @@ Issue your first verifiable credential in about five minutes.
 
 ## 2. Create an organization
 
-![create an org](../images/certdirectory-create-org.gif)
+![The form to create an organization, with a preview of how people see it](../images/create-organization.png)
 
 Organizations are the issuers. Every credential is signed by an organization, not a personal account.
 
 1. From the dashboard, click **Create organisation**.
-2. Fill in your organization's **name**, **website**, and a short **description**. Check the name and the website: they are fixed once we approve them. The slug is generated automatically and forms part of your public organization URL: `/o/your-slug`.
-3. Submit. Your organization enters **`pending_review`** status while we verify it.
+2. Enter your organization's **name** and **website**, and choose its **logo**. Check the name and the website: you cannot change the website later, and the name is fixed once we approve it. We make the address of your public page from the name.
+3. Click **Create organisation**. We review it, and email you when it is approved.
 
 !!! info "Approval"
-    During the review you can create badges, add your logo and invite your team. You can issue credentials once you're approved. Approval is typically completed within one business day.
+    During the review you can create badges and invite your team. You can issue credentials once you're approved. Approval is typically completed within one business day.
 
 ## 3. Create a badge
 
