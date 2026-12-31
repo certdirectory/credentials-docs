@@ -27,7 +27,7 @@ Every credential issued through CertDirectory is:
 | **Public verification page** | Every credential has a public URL where anyone can verify it. |
 | **Public profiles** | Recipients get a personal profile (`/u/your-slug`) showcasing their claimed credentials. |
 | **Renewal & revocation** | Credentials can be renewed (with linkage to the original) or revoked with a public reason. |
-| **Domain verification** | Organizations on paid plans can prove ownership of their domain via DNS TXT record. |
+| **Domain verification** | Organizations on paid plans can show that they own their domain, and get the [Verified issuer](../organizations/domain-verification.md) mark. |
 | **API access** | Integrate issuance into your own systems on Professional and Enterprise plans. |
 | **QR codes & embeds** | Download QR codes, and embed your badge on your own site. |
 

@@ -1,67 +1,96 @@
 # Domain Verification
 
-Verify ownership of your organization's domain via a DNS TXT record. Verified organizations display a **Verified issuer** mark on their public page and on credentials, signalling to recipients and viewers that the issuer is genuine.
+Anyone can type a name. The **Verified issuer** mark shows that you own the website behind it. To get it, you add one record to the DNS settings of your domain, and we check it once.
 
-!!! info "Plan requirement"
-    Domain verification is available on the **Professional** and **Enterprise** plans. Free-tier organizations see an upsell.
+![The three steps to verify a domain](../images/domain-verification.png)
 
-## Prerequisites
+People see the mark beside your name:
 
-- We verify the domain of the **website** you entered when you created the organization (e.g. `https://acme.example.com`). Nobody can change that address later.
-- You must be on Professional or Enterprise.
-- Only **owners** can start, run, or remove verification.
+- on your public page
+- on every credential and badge
+- in our [list of customers](https://credentials.certdirectory.io/customers), where verified organizations come first
 
-## How it works
+Your credentials are valid with or without the mark.
 
-1. CertDirectory generates a unique **verification token** for your organization.
-2. You add a `TXT` record on your DNS containing that token.
-3. CertDirectory queries DNS, finds the record, and marks your domain verified.
+!!! info "Plans"
+    Domain verification is part of the **Professional** and **Enterprise** plans. A mark that you already have [stays when your plan ends](#when-your-plan-ends).
 
-## Step-by-step
+Only **owners** can verify the domain or remove the mark.
 
-1. Open your organization and go to **Settings → Domain verification**. Click **Verify your domain**.
-2. Click **Start verification**. This generates the token and shows the DNS record you need to add.
-3. In your DNS provider, add a record on the domain that matches your organization's website:
+## Verify your domain
 
-    | Field | Value |
+We verify the domain of the **website** that you entered when you created the organization. [Nobody can change it later](overview-and-settings.md#name-and-website).
+
+1. Open your organization, click **Settings**, and then **Verify your domain**.
+2. Open the **DNS settings** of your domain. You find them where you bought it, for example at GoDaddy or Namecheap. If we recognize the provider, the page names it.
+3. Add a new record. Copy the name and the value from the page, and leave your other records as they are.
+
+    | Field | What to enter |
     |---|---|
     | **Type** | `TXT` |
-    | **Host / Name** | `_certdirectory` (or `_certdirectory.your-domain.com` depending on your provider) |
-    | **Value** | The token shown in the UI (e.g. `certdirectory-verification=abc123...`) |
-    | **TTL** | 300 (or your provider's lowest) |
+    | **Name** (or Host) | `_certdirectory`, or [a longer name](#your-website-is-on-a-subdomain) for a website on a subdomain |
+    | **Value** | The text from the page. It starts with `certdirectory-verify=` |
+    | **TTL** | Leave it as it is |
 
-    Use the **Copy** buttons in the UI to avoid typos.
+4. Click **Check the record**.
 
-4. Wait a few minutes for DNS propagation (typically 1–5 minutes; up to a few hours for some providers).
-5. Click **Verify**. CertDirectory queries the DNS record:
-    - **Match found** → status changes to **Verified**, the verified domain is recorded, and the **Verified issuer** mark appears on your public page.
-    - **No match yet** → message tells you the record wasn't found; try again after another minute.
+The record doesn't change your website or your email. The value stays the same, so you can close the page and come back later.
 
-## After verification
+**Does someone else look after your domain?** Click **Copy as a message** and send them the text. It has everything they need.
 
-- Your **public page** displays **Verified issuer** next to your organization name.
-- The verified domain is also part of your public OB3 issuer profile, so anyone fetching `/issuers/{slug}` can see it.
-- You can leave the TXT record in place permanently (recommended) or remove it after verification — but if you remove it, periodic re-checks may fail.
+### Your website is on a subdomain
 
-## Removing verification
+For a website such as `academy.acme.example`, the DNS settings are usually those of `acme.example`, and the record has a longer name. Copy it from the page:
 
-1. Go to **Settings → Domain verification** and click **Manage**.
-2. Click **Remove verification**.
+| Your website | Name of the record |
+|---|---|
+| `acme.example` or `www.acme.example` | `_certdirectory` |
+| `academy.acme.example` | `_certdirectory.academy` |
 
-The **Verified issuer** mark disappears from your public page and your credentials. You can verify the same domain again at any time.
+Most providers add your domain to the name by themselves. Enter the full name, such as `_certdirectory.academy.acme.example`, only if yours asks for it.
+
+!!! note "Addresses on a platform"
+    An address that belongs to a platform, such as `acme.wordpress.com`, can't be verified, because only the platform can change its DNS settings.
+
+## If the check doesn't find the record
+
+| The page says | What to do |
+|---|---|
+| **We cannot see the record yet** | A new record usually works within a few minutes. With some providers it takes up to 48 hours. If it takes longer than you expect, compare the name and the value with the page. |
+| **The record has a different value** | The page shows what we found. Copy the value again. If you have just corrected it, wait a few minutes. |
+| **The DNS servers of your domain did not answer** | Try again in a few minutes. If it stays like this, ask your DNS provider. |
+| **Another organisation has already verified this domain** | One domain belongs to one organization. If it is yours, [contact us](https://credentials.certdirectory.io/contact). |
+
+To look at the record yourself, use this command with your own domain:
+
+```bash
+dig +short TXT _certdirectory.acme.example
+```
+
+If the answer is empty, check that the domain is not in the name twice, as in `_certdirectory.acme.example.acme.example`. Enter the short name from the page instead.
+
+## After that
+
+![The page of a verified domain](../images/domain-verified.png)
+
+The mark appears at once. There is nothing more to do: we don't check the domain again, so you can keep the record or delete it.
+
+### Remove the mark
+
+1. Open **Settings** and click **Manage** beside your domain.
+2. Click **Remove the mark** and confirm.
+
+Your credentials stay valid. On Professional and Enterprise you can verify the domain again at any time, with the same record.
+
+### When your plan ends
+
+The mark stays when a paid plan ends. If you remove it on the Free plan, you need Professional to get it back.
 
 !!! note "Moving to another domain"
-    The website address of an organization is fixed, so you cannot verify another domain for it. If you move to a new domain, create a new organization with the new address. The credentials you already issued stay valid.
-
-## Troubleshooting
-
-**"Feature not available"** — your organization is on Free. [Upgrade to Professional](billing.md).
-
-**TXT record not found, even though I added it** — DNS can take time. Try `dig TXT _certdirectory.your-domain.com` from a terminal to confirm propagation. If you see the record but the platform doesn't, double-check that the **value** matches exactly (extra quotes or whitespace will fail).
-
-**Multiple TXT records** — you can have multiple TXT records on the same hostname; CertDirectory looks for one matching the expected token, so other records are safely ignored.
+    The website of an organization is fixed, so you can't verify another domain for it. If you move to a new domain, create a new organization with the new address. The credentials that you have issued stay valid.
 
 ## Next
 
-- [Members & Roles](members-and-roles.md)
+- [Overview & Settings](overview-and-settings.md)
+- [Billing & Plans](billing.md)
 - [Issuing Credentials](issuing-a-credential.md)
