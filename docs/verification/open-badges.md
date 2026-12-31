@@ -109,7 +109,9 @@ If there is no credential to read, the answer is `400` with one of these in `err
 
 ### Importing external OB3 credentials
 
-Users can import OB3 credentials issued by other platforms (Credly, Badgr, Accredible, etc.) into their CertDirectory wallet. We check that the file is an Open Badges 3.0 credential and store it in the user's wallet. We do not check its signature, so verify imported credentials with the platform that issued them. They show on the user's [public profile](../recipients/public-profile.md) under **From other platforms**, which says that we do not check them.
+Users can import OB3 credentials issued by other platforms (Credly, Badgr, Accredible, etc.) into their CertDirectory wallet. The file can be a PNG with the credential inside, or JSON with one credential, a list, or a Verifiable Presentation. Open Badges 2.0 and older can't be imported.
+
+We check that the file has Open Badges 3.0 credentials with a name, an issuer and a date, and store them in the user's wallet. We do not check the signature, so verify imported credentials with the platform that issued them. They show on the user's [public profile](../recipients/public-profile.md) under **From other platforms**, which says that we do not check them.
 
 ### Exporting your wallet
 
