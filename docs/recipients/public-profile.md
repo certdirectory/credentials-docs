@@ -61,9 +61,40 @@ Click **Save changes** when you are done. **Cancel** takes back what you have no
 
 ## Import credentials from other platforms
 
-Choose **Import credential** on your profile or your dashboard. You can upload the badge image (PNG) or the JSON file that the other platform gave you, or paste the JSON. It has to be an Open Badges 3.0 credential.
+You can show a badge from another platform on your profile. It has to be an Open Badges 3.0 credential, so look for that name where you download the badge.
+
+1. Choose **Import credential** on your profile or your dashboard.
+2. Choose the PNG or JSON file that the other platform gave you, up to 5 MB, or drop it anywhere on the page. If you only have the text, choose **Paste the JSON text instead**.
+3. Look at what is in the file. Nothing is on your profile yet.
+4. Click **Add to profile**.
+
+![The page shows what is in a badge file before you add it](../images/import-credential.png)
 
 Imported credentials show under **From other platforms**. Your profile says that we do not check them, because we do not check their signature. When the credential contains a web address, its card links there.
+
+A file can hold up to 100 credentials. The page then lists them, and says for each one if it will be added.
+
+!!! tip "Use the PNG file if you have both"
+    We keep a copy of the picture from a PNG file. A JSON file often has only a link to the picture, and our pages don't load pictures from most other websites. The credential then shows a plain icon.
+
+    A badge that you imported earlier can have a plain icon too. Remove it, and import the PNG file.
+
+### If you can't import a file
+
+| What the page says | What to do |
+|---|---|
+| **There is no credential in this image** | It is only a picture, such as a screenshot. Download the badge again from the other platform. |
+| **This is an older kind of badge** | It uses Open Badges 2.0 or older. Ask the issuer if they can give you an Open Badges 3.0 badge. |
+| **This credential is not complete** | The file doesn't have a name, an issuer or a date that we can read. Ask the issuer for a new file. |
+| **We cannot read this file** | A part may be missing. Download it again. |
+| **This credential is from CertDirectory** | You don't need to import it. [Claim it](claiming-a-credential.md), and it shows on your profile. |
+| **Do not rely on this file** | It says that it was issued here, but it doesn't match our records. |
+
+**This badge is for another email address** is only a warning. Add the badge if the other address is yours too.
+
+### Remove an imported credential
+
+Choose **Import credential**. Your imported credentials are at the bottom of the page. Click **Remove** next to the one you don't want to show. It is gone from your profile and your dashboard, and you can import it again later.
 
 ## Download your credentials
 

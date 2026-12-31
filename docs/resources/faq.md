@@ -44,7 +44,7 @@ Not from the recipient side. Public/private is currently set by the issuer at is
 
 ### Can I import credentials from Credly, Badgr, or other Open Badges platforms?
 
-Yes, when they are Open Badges 3.0 credentials. Choose **Import credential** on your public profile. Upload the badge image (PNG) or the JSON file, or paste the JSON. They show on your profile under **From other platforms**, which says that we do not check them. See [Public Profile](../recipients/public-profile.md#import-credentials-from-other-platforms).
+Yes, when they are Open Badges 3.0 credentials. Choose **Import credential** on your public profile, and choose the PNG or JSON file from the other platform. You see what is in it before you add it, and you can remove it again later. They show on your profile under **From other platforms**, which says that we do not check them. See [Public Profile](../recipients/public-profile.md#import-credentials-from-other-platforms).
 
 ---
 
