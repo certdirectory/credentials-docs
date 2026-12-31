@@ -88,7 +88,11 @@ When you create the badge, choose **Expires** under **Validity**. When the crede
 
 ### How do I get an API key?
 
-Upgrade to **Professional** or **Enterprise** plan, then generate one from your organization's API Keys page. See [Authentication](../api/authentication.md).
+API keys are part of the **Professional** and **Enterprise** plans. An owner creates one on the **API keys** page of the organization. See [API Keys](../api/authentication.md#create-a-key).
+
+### Can I change a key without stopping my system?
+
+Yes. Click **Replace** beside the key. You get a new one, and the old one works for 24 more hours. See [Replace a key](../api/authentication.md#replace-a-key).
 
 ### What's the difference between the credential ID and the credential UUID?
 

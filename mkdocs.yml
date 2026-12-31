@@ -67,7 +67,7 @@ nav:
     - Open Badges 3.0: verification/open-badges.md
   - API Reference:
     - Overview: api/overview.md
-    - Authentication: api/authentication.md
+    - API Keys: api/authentication.md
     - Badges: api/badges.md
     - Credentials: api/credentials.md
     - Webhooks: api/webhooks.md

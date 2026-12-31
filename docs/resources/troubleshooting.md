@@ -227,12 +227,17 @@ The address is fixed once the organization exists, and domain verification uses 
 ### "401 Unauthorized" on every request
 
 - Check the `Authorization: Bearer <key>` header is set correctly.
-- Confirm the key hasn't been revoked.
-- If you regenerated the key, make sure your code uses the new value.
+- Look at the key on the **API keys** page of your organization. It may be revoked.
+- If someone replaced the key, your system must use the new one. The old one stops after 24 hours. See [Replace a key](../api/authentication.md#replace-a-key).
+- "Organization is not approved" means that your organization is in review or suspended.
 
-### "API access is a Professional tier feature"
+### "403 Forbidden" on every request
 
-You see this when you create an API key for an organization on the Free plan. [Upgrade to Professional](../organizations/billing.md) first.
+Your organization is on the Free plan, where API keys don't work. The same key works again after you [upgrade](../organizations/billing.md#upgrading-to-professional). See [When your plan ends](../api/authentication.md#when-your-plan-ends).
+
+### "We do not know if we created your key"
+
+Your internet connection stopped before we could show you the key. If there is a new key in the list, revoke it and create another one. We can show a key only once.
 
 ### "429 Too Many Requests"
 

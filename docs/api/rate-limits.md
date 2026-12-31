@@ -6,7 +6,7 @@ The CertDirectory API enforces several layers of rate limiting to protect the pl
 
 | Layer | Default | Scope |
 |---|---|---|
-| **Global IP limit** | 100 requests / minute | Per source IP across all routes. |
+| **IP address limit** | 600 requests / minute that read (`GET`), and 100 of all others | Per source IP address, for all routes together. |
 | **API key limit** | 60 requests / minute | Per API key (configurable per-key by us). |
 | **Account email limit** | 3 requests / 15 minutes | Per email address, for `/api/auth/resend-verification-public` and `/api/auth/forgot-password` (each has its own count). |
 
@@ -113,5 +113,5 @@ If your integration has a legitimate need for higher per-key throughput (e.g. re
 
 ## Next
 
-- [Authentication](authentication.md)
+- [API Keys](authentication.md)
 - [Credentials API](credentials.md)

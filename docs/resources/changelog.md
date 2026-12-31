@@ -9,6 +9,8 @@ A high-level log of platform releases and notable changes. The most recent entri
 
 ### Q4 2026
 
+- **New page for API keys.** **Replace** gives you a new key while the old one works for 24 more hours, so your system doesn't stop. You see who created a key, when it was last used and how many requests it sent, and there are two examples for your first request. See [API Keys](../api/authentication.md).
+- **API keys stop on the Free plan.** When a paid plan ends, the keys of the organization stop working. The same keys work again after an upgrade. See [When your plan ends](../api/authentication.md#when-your-plan-ends).
 - **New analytics page.** Choose a period: the last 12 months, one year, or all time. You see how many credentials you issued, to how many people, how many were claimed, and what has become of them. **Show the numbers** lists every month. "Verifications" is now called **Views**, and coming back to an open tab no longer counts again. See [Analytics](../organizations/analytics.md).
 - **No more signing key to create.** We make your organization's signing key when we approve it, so you can create a badge and issue at once. Organizations that already have a key keep it, and their credentials stay valid. See [Your signing key](../organizations/creating-an-organization.md#your-signing-key).
 - **New team page.** Members and invitations are in their own lists. The form finds typing mistakes in the address, an invitation can be sent again after a day, and you see when one was not delivered. Everyone in the organization can open the page and leave by themselves. See [Members & Roles](../organizations/members-and-roles.md).

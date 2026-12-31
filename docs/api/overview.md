@@ -2,10 +2,12 @@
 
 The CertDirectory Credentials REST API lets you programmatically:
 
-- Manage badge templates.
-- Issue and revoke credentials.
+- List your badge templates.
+- Issue credentials.
 - List and query credentials.
 - Verify credentials publicly.
+
+You create and change badges, and [revoke credentials](../organizations/revoking-credentials.md), in the web app.
 
 !!! info "Plan requirement"
     Programmatic API access (the `/api/v1/*` endpoints) is available on the **Professional** and **Enterprise** plans. Free-tier organizations can still use the public verification endpoints.
@@ -27,7 +29,7 @@ Two mechanisms exist:
 | **API key** | All `/api/v1/*` endpoints (programmatic). | `Authorization: Bearer crd_live_...` |
 | **Session JWT** | The web app's own UI calls (issued at sign-in). | `Authorization: Bearer <jwt>` |
 
-For automation, use **API keys**. See [Authentication](authentication.md).
+For automation, use **API keys**. See [API Keys](authentication.md).
 
 ## Content type
 
@@ -40,7 +42,7 @@ Accept: application/json
 
 ## Rate limits
 
-- **Global IP limit:** 100 requests/minute.
+- **Per IP address:** 600 requests/minute that read (`GET`), and 100 of all others.
 - **Per API key:** default 60 requests/minute (configurable per key).
 - **Emails to confirm an address or to reset a password:** 3 requests of each kind / 15 minutes for each email address.
 
@@ -74,7 +76,7 @@ Common codes you'll see:
 
 | Resource | Endpoints |
 |---|---|
-| **[Authentication](authentication.md)** | API key management |
+| **[API Keys](authentication.md)** | How to create, use and replace a key |
 | **[Badges](badges.md)** | List & retrieve badge templates |
 | **[Credentials](credentials.md)** | List, retrieve, issue credentials |
 | **Verification (public)** | `GET /api/verify/{credential-id}` |
@@ -116,6 +118,6 @@ Response:
 
 ## Next
 
-- [Authentication](authentication.md)
+- [API Keys](authentication.md)
 - [Credentials API](credentials.md)
 - [Rate Limits](rate-limits.md)

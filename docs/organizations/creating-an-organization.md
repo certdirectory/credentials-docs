@@ -83,7 +83,7 @@ Make the page your own with a **logo** and a clear **description**. You can chan
 
 ## Subscription tier
 
-Every new organization starts on the **Free** plan. You can upgrade any time — see [Billing & Plans](billing.md).
+Every new organization starts on the **Free** plan. You can upgrade when we have approved your organization. See [Billing & Plans](billing.md).
 
 Each organization is billed independently. A user can own multiple organizations on different tiers.
 

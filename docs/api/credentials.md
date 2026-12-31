@@ -60,6 +60,7 @@ POST /api/v1/credentials
 | `400` | `VALIDATION_ERROR` | Missing or malformed fields. |
 | `400` | `BAD_REQUEST` | The monthly recipient limit is reached, the badge is not active, or the recipient already has an active credential that does not expire. The message says which. |
 | `401` | `UNAUTHORIZED` | The API key is wrong or revoked, or the organization is not approved. |
+| `403` | `FORBIDDEN` | Your organization is on the Free plan, where [API keys don't work](authentication.md#when-your-plan-ends). |
 | `404` | `NOT_FOUND` | `badgeId` not found or not in your organization. |
 | `429` | `TOO_MANY_REQUESTS` | Too many requests a minute with this key. |
 
@@ -175,6 +176,6 @@ Over the quota, the API returns `400 BAD_REQUEST` with a message that names the 
 
 ## Next
 
-- [Authentication](authentication.md)
+- [API Keys](authentication.md)
 - [Rate Limits](rate-limits.md)
 - [Webhooks](webhooks.md)
