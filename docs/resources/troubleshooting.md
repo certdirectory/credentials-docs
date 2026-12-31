@@ -48,7 +48,7 @@ Wait as long as the message says, then try again.
 
 ### "Organization not approved"
 
-While we review your organization you can create badges, add your logo and invite your team, but you cannot issue credentials. Wait for approval (typically one business day). If your organization was rejected, you'll get an email with the reason, and your dashboard shows it. Open the organization, click **Change the details**, and send it to us again.
+While we review your organization you can create badges and invite your team, but you cannot issue credentials. Wait for approval (typically one business day). If your organization was rejected, you'll get an email with the reason, and your dashboard shows it. Open the organization, click **Change the details**, and send it to us again.
 
 ### "They already have this badge"
 

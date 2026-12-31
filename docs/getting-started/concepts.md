@@ -14,7 +14,7 @@ A personal account, identified by email. A user can:
 
 An **issuer**. Every credential is issued *by* an organization. Each organization has:
 
-- A profile — name, slug, website, description, logo.
+- A profile — name, logo, website, description, and a page address (the *slug* in the API).
 - An Ed25519 **signing key** used to sign every credential. We make it when we approve the organization.
 - A **status**: `pending_review`, `approved`, `rejected`, or `suspended`. Only **approved** organizations can issue credentials.
 - A **subscription tier**: `Free`, `Professional`, or `Enterprise`. Tier governs limits and feature access (see [Billing & Plans](../organizations/billing.md)).

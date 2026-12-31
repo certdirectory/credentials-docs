@@ -8,26 +8,32 @@ Organizations are the **issuers** in CertDirectory. Every credential is signed b
 
 ## Create the organization
 
-1. From your dashboard, click **Create organisation** (or go to `/organizations/new`).
-2. Fill in:
-    - **Name** — your organization's display name. Shown on credentials, the public profile, and emails. Check it carefully: **you cannot change it after we approve it**.
-    - **Slug** — auto-generated from the name; appears in your public URL `/o/{slug}`. Edit if needed.
-    - **Website** — your organization's primary website. Check it carefully: **you cannot change it later**. Domain verification uses the same address.
-    - **Description** — a short blurb shown on your public profile.
-3. Click **Create**.
+![The form to create an organization, with a preview of how people see it](../images/create-organization.png)
 
-You'll be taken to your organization's [overview](overview-and-settings.md) (`/organizations/{id}`).
+1. From your dashboard, click **Create organisation**.
+2. Fill in the form. The preview beside it shows how people will see you.
+
+    | Field | What to know |
+    |---|---|
+    | **Name** | People see it on your public page, on every credential and in your emails. **You cannot change it after we approve it.** |
+    | **Logo** | Required. A PNG, JPEG or WebP picture of up to 5 MB. A square one looks best. You can change it at any time. |
+    | **Description** | Optional. It is on your public page, and you can change it at any time. |
+    | **Website** | The full address, such as `https://example.com`. We look at it to check that your organization is real, and [domain verification](domain-verification.md) uses the same address. **You cannot change it later.** |
+    | **Page address** | The end of the link to your public page: `/o/your-organization`. We make it from the name, and you can write your own. **You cannot change it later.** |
+
+3. Click **Create organisation**. The [overview](overview-and-settings.md) of your new organization opens.
+
+!!! tip "Use an email address at your own domain"
+    Our review is faster when the email address of your account is at the website of your organization. If it is not, email [verification@certdirectory.io](mailto:verification@certdirectory.io) and tell us your role there.
 
 ## Approval flow
 
 New organizations start with status **`pending_review`**. While in this state you can:
 
 - Create badge templates.
-- Add your logo.
 - Invite team members.
-- Configure billing & domain verification.
 
-You **cannot** issue credentials until you're **approved**. Approval is typically completed within one business day; you'll get an email when the status changes.
+You **cannot** issue credentials or upgrade your plan until you're **approved**. Approval is typically completed within one business day; you'll get an email when the status changes.
 
 If your organization is **rejected** (e.g. because the website doesn't load or the description is unclear), you'll get an email with the reason. Your dashboard shows it too. Open your organization, click **Change the details**, and then **Save and send for review**. You can change the name and the description, or save them as they are if you repaired your website.
 
@@ -70,7 +76,7 @@ The key is never replaced, so the credentials you issued can always be verified.
 
 ## Public profile
 
-Your organization automatically gets:
+Your organization automatically gets these pages. `{slug}` is what you entered under **Page address**.
 
 | URL | What it serves |
 |---|---|
@@ -79,7 +85,7 @@ Your organization automatically gets:
 | `/issuers/{slug}/did.json` | DID document with your public key. |
 | `/issuers/{slug}/achievements` | Public catalogue of your badges (JSON-LD). |
 
-Make the page your own with a **logo** and a clear **description**. You can change both at any time in [Settings](overview-and-settings.md#logo-and-description).
+The page shows your **logo** and your **description**. You can change both at any time in [Settings](overview-and-settings.md#logo-and-description).
 
 ## Subscription tier
 
