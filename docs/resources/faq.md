@@ -133,7 +133,7 @@ Drop the original PNG file on the [lookup page](https://credentials.certdirector
 
 ### What does the "Verified" mark next to an issuer mean?
 
-The issuing organization has [verified ownership of their domain](../organizations/domain-verification.md) via DNS TXT record. It's a stronger signal of issuer authenticity than a self-declared name alone.
+The organization has [shown that it owns the domain of its website](../organizations/domain-verification.md). Anyone can type a name, but only the owner of a domain can change its DNS settings. A credential without the mark is valid too.
 
 ### Why can't I see a credential's page?
 

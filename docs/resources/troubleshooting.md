@@ -206,15 +206,21 @@ You are the only owner who has joined, and an organization needs one. See [Leave
 
 ## Domain verification
 
-### "TXT record not found"
+### "We cannot see the record yet"
 
-- Wait 5–10 minutes after adding the record. DNS propagation can take time.
-- Verify with a third-party DNS tool: `dig TXT _certdirectory.example.com` or [whatsmydns.net](https://www.whatsmydns.net/).
-- Confirm the **value** matches the token shown in the UI exactly. Trailing whitespace or quotation marks added by the DNS provider can cause mismatches.
+- A new record usually works within a few minutes. With some providers it takes up to 48 hours.
+- Compare the **name** with the page. For a website on a subdomain it is [longer](../organizations/domain-verification.md#your-website-is-on-a-subdomain), and your domain must not be in it twice.
+- Look at the record with `dig +short TXT _certdirectory.acme.example`, or on [whatsmydns.net](https://www.whatsmydns.net/).
 
-### "Domain verification feature unavailable"
+More about each message is in [If the check doesn't find the record](../organizations/domain-verification.md#if-the-check-doesnt-find-the-record).
 
-You're on the Free plan. [Upgrade to Professional](../organizations/billing.md) to enable domain verification.
+### "The verified issuer mark is part of Professional"
+
+You are on the Free plan. [Upgrade to Professional](../organizations/billing.md) to verify your domain. A mark that you already have stays when a paid plan ends.
+
+### "You cannot verify the domain"
+
+Only owners can do this. Ask an owner of your organization, or see [Members & Roles](../organizations/members-and-roles.md).
 
 ### "The website address of our organization is wrong"
 
