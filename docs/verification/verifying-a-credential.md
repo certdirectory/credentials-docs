@@ -83,7 +83,7 @@ The badge image, the JSON file and the embed code are not available for private 
 
 ## What we record
 
-We record each check: the time, the IP address, the browser and the referring page. Issuers see only how many times their credentials were checked.
+When someone opens or checks a credential, we record the time, the IP address, the browser and the referring page. Issuers see only [how many views](../organizations/analytics.md#what-counts-as-a-view) their credentials had.
 
 ## Check it from your own code
 

@@ -17,7 +17,7 @@ CertDirectory Credentials has three plans. Each organization has its own plan: y
 | Expiry dates and renewals | ✅ | ✅ | ✅ |
 | Emails with your logo | ✅ | ✅ | ✅ |
 | [QR code for events](event-claim-qr.md) | ✅ | ✅ | ✅ |
-| Analytics | ✅ | ✅ | ✅ |
+| [Analytics](analytics.md) | ✅ | ✅ | ✅ |
 | [Bulk CSV issuance](bulk-issuance.md), people in one file | – | 1,000 | 10,000 |
 | [QR code on credentials](../verification/qr-codes.md) | – | ✅ | ✅ |
 | [Verified issuer mark](domain-verification.md) | – | ✅ | ✅ |

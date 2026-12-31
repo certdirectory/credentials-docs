@@ -17,7 +17,7 @@
 
 | Action | Owner | Admin | Issuer | Viewer |
 |---|:-:|:-:|:-:|:-:|
-| View badges, credentials, analytics and the members | ✅ | ✅ | ✅ | ✅ |
+| View badges, credentials, [analytics](analytics.md) and the members | ✅ | ✅ | ✅ | ✅ |
 | Create badges and upload their images | ✅ | ✅ | ✅ | – |
 | Edit, copy and deactivate badges | ✅ | ✅ | – | – |
 | Issue credentials, one at a time or in bulk | ✅ | ✅ | ✅ | – |

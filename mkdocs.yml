@@ -58,6 +58,7 @@ nav:
     - Managing Credentials: organizations/managing-credentials.md
     - Renewing Credentials: organizations/renewing-credentials.md
     - Revoking Credentials: organizations/revoking-credentials.md
+    - Analytics: organizations/analytics.md
     - Members & Roles: organizations/members-and-roles.md
     - Billing & Plans: organizations/billing.md
   - Verification:
