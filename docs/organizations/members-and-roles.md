@@ -101,7 +101,7 @@ Click **Remove** beside the member and confirm. They can no longer open the orga
 - Owners can remove everyone else, also other owners.
 - Admins can remove issuers and viewers.
 
-When you remove an owner, your API keys keep working, and the owner may have a copy. [Replace each key](../api/authentication.md) that they should not use.
+When you remove an owner, your API keys keep working, and the owner may have a copy. [Replace each key](../api/authentication.md#replace-a-key) that they should not use, then revoke the old one: it works for another 24 hours after you replace it.
 
 ## Leave an organization
 

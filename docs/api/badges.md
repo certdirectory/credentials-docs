@@ -92,4 +92,4 @@ If you need to create badges programmatically today, you can:
 ## Next
 
 - [Credentials API](credentials.md) — issue credentials from a badge.
-- [Authentication](authentication.md)
+- [API Keys](authentication.md)

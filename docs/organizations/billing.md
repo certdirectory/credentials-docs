@@ -36,7 +36,7 @@ You can [make any number of members an owner](members-and-roles.md#make-someone-
 
 1. Go to [**Pricing**](https://credentials.certdirectory.io/pricing), or open your organization and click **Settings → Plan and billing → See plans**.
 2. Choose **Monthly** or **Yearly**, then click **Choose Professional**.
-3. Choose the organization. The list shows the organizations that you **own** and that are on the Free plan.
+3. Choose the organization. The list shows the organizations that you **own** and that are on the Free plan. If yours is new, wait until we have approved it.
 4. Click **Continue to payment**. You go to Stripe's payment page.
 5. Enter your payment details and confirm. Stripe brings you back to your organization's overview. It says **You are on the Professional plan now** as soon as the plan has changed, usually within a few seconds.
 
@@ -71,7 +71,7 @@ After that:
 
 - **Everything you have issued stays valid** and can still be verified.
 - **Bulk issuance** and the **QR code on credentials** are no longer available.
-- You **can't create new API keys**.
+- Your [**API keys** stop working](../api/authentication.md#when-your-plan-ends). They work again if you upgrade later.
 - **Badge templates** above the Free limit are kept. You can't create new ones until you are below it.
 - **Owners** above the Free limit stay. You can't add more.
 - Your **verified issuer mark** stays.
@@ -101,4 +101,4 @@ Stripe automatically calculates and collects applicable taxes based on the billi
 ## Next
 
 - [Members & Roles](members-and-roles.md)
-- [API Authentication](../api/authentication.md)
+- [API Keys](../api/authentication.md)
