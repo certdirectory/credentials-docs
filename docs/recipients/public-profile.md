@@ -1,6 +1,6 @@
 # Public Profile
 
-Everyone with an account has a public profile at `https://credentials.certdirectory.io/u/{profile-slug}`: one page with all the credentials you have claimed. Anyone with the link can open it, without an account.
+Everyone with an account has a public profile at `https://credentials.certdirectory.io/u/{page-address}`: one page with all the credentials you have claimed. Anyone with the link can open it, without an account.
 
 ![Your own public profile, with the bar that only you can see](../images/public-profile.png)
 
@@ -9,7 +9,7 @@ To find yours, sign in and choose **Your profile** in the menu under your initia
 ## What it shows
 
 - Your **name**, your **photo** (or your initials) and the month you joined.
-- A link to your **LinkedIn profile**, if you added one.
+- A link to your **LinkedIn profile** or your **website**, if you added one.
 - How many **credentials** you have, and how many of them are **current**.
 - **Credentials** issued through CertDirectory, the newest first. Click one to open its [verification page](../verification/verifying-a-credential.md).
 - Credentials **from other platforms** that you imported.
@@ -42,17 +42,22 @@ A **renewed** credential has to be claimed again. Until you do, your profile onl
 
 ## Edit your profile
 
-Choose **Edit profile** in the bar on your profile.
+Choose **Edit profile** in the menu under your initials, or in the bar on your profile.
 
-| Field | What it does |
+![The page to edit your profile](../images/edit-profile.png)
+
+| Field | What it is for |
 |---|---|
-| **Photo** | PNG, JPEG or WebP, up to 5 MB. Without one, your profile shows your initials. |
-| **First name** and **last name** | The title of your profile. The name on a credential comes from its issuer and does not change. |
-| **Profile URL** | The last part of your profile's address. We make one from your name when you create your account. Lowercase letters, numbers and hyphens, at least 3 characters. |
-| **LinkedIn profile** | The full address, such as `https://linkedin.com/in/your-name`. |
+| **Photo** | PNG, JPEG or WebP, up to 5 MB. We cut it to a square, around the middle. It is saved as soon as you choose it. Without a photo, your profile shows your initials. |
+| **First name** and **last name** | The title of your profile, and the name on your credentials. When you change it, the pages of the credentials you already have show the new name too. The last name is optional. |
+| **Page address** | The last part of your profile's address. We make one from your name when you create your account. It has at least 3 lowercase letters, numbers or hyphens, and a hyphen cannot be the first or the last. |
+| **LinkedIn or website** | Optional. The full address, such as `https://linkedin.com/in/your-name`. |
+| **Email** | The address you sign in with. It does not show on your profile, and you cannot change it here. |
 
-!!! warning
-    When you change your profile URL, links to the old one stop working.
+Click **Save changes** when you are done. **Cancel** takes back what you have not saved yet.
+
+!!! warning "Before you change your page address"
+    Links to your old address stop working as soon as you save, and someone else can take that address. Change it where you shared it, such as on LinkedIn or in your CertDirectory profile.
 
 ## Import credentials from other platforms
 
