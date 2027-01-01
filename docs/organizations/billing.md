@@ -54,20 +54,37 @@ Open your organization and go to **Settings → Plan and billing**. It shows:
 
 - Your **plan**, and how many recipients you have used this month.
 - The date on which it **renews**, or on which a cancelled plan **ends**.
-- **Payment failed**, if we could not take the last payment.
+- **Payment failed**, if we could not take the last payment or it waits for your confirmation.
 - A **Manage plan** button (owners only) that opens Stripe's page: change your card, see invoices, or cancel.
 
 Other members see the plan, but only an owner can change it.
 
 ## If a payment fails
 
-Your organization's overview says **Your last payment did not work**. An owner clicks **Open billing**, then **Manage plan**, and updates the card. Stripe tries again.
+Sometimes a renewal does not go through. Then every **owner** gets an email, and your organization's overview says **Your last payment did not work**. Your plan keeps working for about two weeks, so you have time to fix it.
+
+| Email | What happened | What to do |
+|---|---|---|
+| **We could not take your payment** | Your card was declined. The email says when we try again. | Before that day, change your card, or click **Pay now** as described below. |
+| **Confirm your payment** | The payment needs your approval, for example because your bank asks for it. We do not try again by ourselves. | Click **Confirm the payment** in the email, and follow the steps within 14 days. |
+| **Your organization is on the Free plan now** | Nobody paid in time, so the plan has ended. | Upgrade again if you want it back. See [what stays and what stops](#when-your-plan-ends). |
+
+You can also start from your organization:
+
+1. On the overview, click **Open billing**, then **Manage plan**. Stripe's page opens.
+2. Next to the open bill, click **Pay now** or **Confirm**.
+
+When the payment has gone through, **Payment failed** disappears and you see the next renewal date again.
+
+Most renewals need nothing from you. When you buy a plan, there is no such email: if your bank asks for a confirmation, you see it at once on Stripe's page.
 
 ## Cancelling
 
 Cancel any time: click **Manage plan** in **Settings → Plan and billing**. You keep the paid features until the end of the period that you have paid for. Then your organization goes back to the Free plan by itself.
 
-After that:
+## When your plan ends
+
+This is the same whether you cancelled the plan or a payment failed:
 
 - **Everything you have issued stays valid** and can still be verified.
 - **Bulk issuance** and the **QR code on credentials** are no longer available.
