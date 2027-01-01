@@ -9,6 +9,7 @@ A high-level log of platform releases and notable changes. The most recent entri
 
 ### Q1 2027
 
+- **An email when a payment fails.** Every owner gets an email when the card is declined at a renewal, when a payment needs your confirmation, and when a plan has ended because nobody paid. See [If a payment fails](../organizations/billing.md#if-a-payment-fails).
 - **Choose where replies to your credential emails go.** Owners and admins can add a contact email in Settings. Until you add one, replies go to CertDirectory, as before. See [Contact email](../organizations/overview-and-settings.md#contact-email).
 - **A suspended organization cannot resend credential emails.** It is the same rule as for issuing. Credentials that were issued before stay valid. See [Send an email again](../organizations/managing-credentials.md#send-an-email-again).
 - **An email when your credential emails are paused.** When too many of your emails bounce or are marked as spam, every owner now gets an email with a link to the ones that did not arrive. See [Emails](../organizations/managing-credentials.md#email-statuses).
