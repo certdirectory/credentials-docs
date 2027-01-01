@@ -9,6 +9,7 @@ A high-level log of platform releases and notable changes. The most recent entri
 
 ### Q1 2027
 
+- **Buy Enterprise by yourself.** Click **Choose Enterprise** on the pricing page. If you are on Professional, what is left of your last payment is taken off, and you see the amount before you pay. You can go back to Professional at the end of the period that you have paid for. See [Upgrading](../organizations/billing.md#upgrading).
 - **An email when a payment fails.** Every owner gets an email when the card is declined at a renewal, when a payment needs your confirmation, and when a plan has ended because nobody paid. See [If a payment fails](../organizations/billing.md#if-a-payment-fails).
 - **Choose where replies to your credential emails go.** Owners and admins can add a contact email in Settings. Until you add one, replies go to CertDirectory, as before. See [Contact email](../organizations/overview-and-settings.md#contact-email).
 - **A suspended organization cannot resend credential emails.** It is the same rule as for issuing. Credentials that were issued before stay valid. See [Send an email again](../organizations/managing-credentials.md#send-an-email-again).

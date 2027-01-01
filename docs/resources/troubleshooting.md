@@ -239,7 +239,7 @@ The address is fixed once the organization exists, and domain verification uses 
 
 ### "403 Forbidden" on every request
 
-Your organization is on the Free plan, where API keys don't work. The same key works again after you [upgrade](../organizations/billing.md#upgrading-to-professional). See [When your plan ends](../api/authentication.md#when-your-plan-ends).
+Your organization is on the Free plan, where API keys don't work. The same key works again after you [upgrade](../organizations/billing.md#upgrading). See [When your plan ends](../api/authentication.md#when-your-plan-ends).
 
 ### "We do not know if we created your key"
 
