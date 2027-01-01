@@ -9,6 +9,7 @@ A high-level log of platform releases and notable changes. The most recent entri
 
 ### Q1 2027
 
+- **An email when your credential emails are paused.** When too many of your emails bounce or are marked as spam, every owner now gets an email with a link to the ones that did not arrive. See [Emails](../organizations/managing-credentials.md#email-statuses).
 - **Invitations start when your organization is approved.** While we review it you can create your badges. Once it is approved you can invite your team: up to 100 invitations a day, and 3 a day to the same address. Invitations that you sent earlier still work.
 
 ## 2026

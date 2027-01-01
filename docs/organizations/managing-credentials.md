@@ -68,7 +68,15 @@ Click the three dots at the end of a row.
 
 The credential is valid in every case, whether the email arrived or not.
 
-If too many of your emails bounce or are marked as spam, we pause your credential emails, and your organization's pages say so. You can still issue credentials. [Contact us](https://credentials.certdirectory.io/contact) to turn emails on again.
+If too many of your emails bounce or are marked as spam, we pause your credential emails. Every owner gets an email about it, and your organization's pages say so. You can still issue credentials, but people don't get an email about them.
+
+To turn emails on again:
+
+1. Click **See which emails did not arrive** in our email, or choose **Not delivered** under **Email** in your list of credentials.
+2. Check your list of people for wrong addresses, and for people who did not expect a badge.
+3. Reply to our email, or [contact us](https://credentials.certdirectory.io/contact).
+
+People who got a credential during the pause show as **Turned off**. Send them the link yourself.
 
 ## Emails that were not delivered
 
