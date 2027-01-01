@@ -36,7 +36,7 @@ If your organization is **rejected** (e.g. because the website doesn't load or t
 
 You cannot change the website address. If it is wrong, create a new organization with the right one.
 
-If your organization is **suspended** later (for policy violations), you cannot issue credentials or invite people, but existing credentials remain verifiable. Your dashboard shows the reason and a link to contact us.
+If your organization is **suspended** later (for policy violations), you cannot issue credentials, resend their emails or invite people, but existing credentials remain verifiable. Your dashboard shows the reason and a link to contact us.
 
 ## Your organization on the dashboard
 
