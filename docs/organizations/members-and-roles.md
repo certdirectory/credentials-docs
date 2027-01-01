@@ -38,6 +38,8 @@
 
 ## Invite someone
 
+You can invite people once we have approved your organization. Until then the **Team** page has no **Invite member** button.
+
 1. Open **Team** and click **Invite member**.
 2. Enter their **email address** and choose a **role**.
 3. Click **Send invitation**.
@@ -49,6 +51,10 @@ They get an email, and you see the address under **Invitations** until they acce
 ### Send an invitation again
 
 After a day, **Send again** appears beside the invitation. You can use it once a day.
+
+### How many invitations you can send
+
+An organization can send 100 invitations a day, and 3 a day to the same address. **Send again** counts too.
 
 If the invitation says **Not delivered**, an earlier email to this address did not arrive, so we no longer send to it. Check the address, click **Cancel invitation**, then invite them again with the right one.
 

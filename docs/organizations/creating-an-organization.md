@@ -28,18 +28,15 @@ Organizations are the **issuers** in CertDirectory. Every credential is signed b
 
 ## Approval flow
 
-New organizations start with status **`pending_review`**. While in this state you can:
+New organizations start with status **`pending_review`**. While in this state you can create badge templates.
 
-- Create badge templates.
-- Invite team members.
-
-You **cannot** issue credentials or upgrade your plan until you're **approved**. Approval is typically completed within one business day; you'll get an email when the status changes.
+You **cannot** issue credentials, invite people to your team or upgrade your plan until you're **approved**. Approval is typically completed within one business day; you'll get an email when the status changes.
 
 If your organization is **rejected** (e.g. because the website doesn't load or the description is unclear), you'll get an email with the reason. Your dashboard shows it too. Open your organization, click **Change the details**, and then **Save and send for review**. You can change the name and the description, or save them as they are if you repaired your website.
 
 You cannot change the website address. If it is wrong, create a new organization with the right one.
 
-If your organization is **suspended** later (for policy violations), issuance is paused but existing credentials remain verifiable. Your dashboard shows the reason and a link to contact us.
+If your organization is **suspended** later (for policy violations), you cannot issue credentials or invite people, but existing credentials remain verifiable. Your dashboard shows the reason and a link to contact us.
 
 ## Your organization on the dashboard
 

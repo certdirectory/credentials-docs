@@ -5,6 +5,12 @@ A high-level log of platform releases and notable changes. The most recent entri
 !!! note
     This changelog is curated for end-users. For day-to-day commit history, see the source repository (private).
 
+## 2027
+
+### Q1 2027
+
+- **Invitations start when your organization is approved.** While we review it you can create your badges. Once it is approved you can invite your team: up to 100 invitations a day, and 3 a day to the same address. Invitations that you sent earlier still work.
+
 ## 2026
 
 ### Q4 2026
