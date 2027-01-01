@@ -21,7 +21,7 @@ Organizations are the issuers. Every credential is signed by an organization, no
 3. Click **Create organisation**. We review it, and email you when it is approved.
 
 !!! info "Approval"
-    During the review you can create badges and invite your team. You can issue credentials once you're approved. Approval is typically completed within one business day.
+    During the review you can create badges. You can issue credentials and invite your team once you're approved. Approval is typically completed within one business day.
 
 ## 3. Create a badge
 

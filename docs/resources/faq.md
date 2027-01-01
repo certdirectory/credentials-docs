@@ -56,7 +56,7 @@ Submit your organization with a clear name, working website, and accurate descri
 
 ### Can I issue credentials before approval?
 
-No. You can create badges and invite members. You can issue credentials once you're approved.
+No. You can create badges while you wait. You can issue credentials and invite people to your team once you're approved.
 
 ### What counts toward my monthly recipient quota?
 
