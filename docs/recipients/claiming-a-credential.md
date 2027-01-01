@@ -12,6 +12,8 @@ The email comes from the organization that issued the credential, for example "A
 
 If the credential replaces an older one, the email says so. The subject is then "Your AWS Fundamentals credential is renewed" instead of "Jane, you earned AWS Fundamentals".
 
+If you have a question, or did not expect the email, reply to it. The last line says who gets your reply.
+
 ## Claim flow
 
 ![The verification page of a credential that has not been claimed](../images/verify-page-claim.png)

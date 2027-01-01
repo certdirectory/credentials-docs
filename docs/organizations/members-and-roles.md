@@ -24,7 +24,7 @@
 | Use the [event QR code](event-claim-qr.md) of a badge | ✅ | ✅ | ✅ | – |
 | [Issue to another address](issuing-a-credential.md#issue-to-another-address) when an email did not arrive | ✅ | ✅ | – | – |
 | Revoke credentials | ✅ | ✅ | – | – |
-| Change the logo and the description | ✅ | ✅ | – | – |
+| Change the logo, the description and the [contact email](overview-and-settings.md#contact-email) | ✅ | ✅ | – | – |
 | Send a rejected organization for review again | ✅ | ✅ | – | – |
 | Invite admins, issuers and viewers | ✅ | ✅ | – | – |
 | Remove issuers and viewers | ✅ | ✅ | – | – |
@@ -106,6 +106,8 @@ Click **Remove** beside the member and confirm. They can no longer open the orga
 
 - Owners can remove everyone else, also other owners.
 - Admins can remove issuers and viewers.
+
+If their own address is the [contact email](overview-and-settings.md#contact-email) of your organization, we stop sending replies there. Add another one in **Settings**.
 
 When you remove an owner, your API keys keep working, and the owner may have a copy. [Replace each key](../api/authentication.md#replace-a-key) that they should not use, then revoke the old one: it works for another 24 hours after you replace it.
 
