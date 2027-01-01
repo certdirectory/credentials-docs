@@ -93,6 +93,7 @@ Open the menu of the credential and click **Resend email**.
 - You can do this once every 7 days. The menu shows from when it is possible. If the email **Failed**, you can send it again straight away.
 - We cannot send another email to an address that bounced, is blocked, or marked your email as spam. Send the link yourself, or [issue the credential to another address](issuing-a-credential.md#issue-to-another-address).
 - You cannot resend the email of a credential that was revoked or replaced.
+- You cannot resend emails while your organization is [suspended](creating-an-organization.md#approval-flow).
 
 ## Next
 
