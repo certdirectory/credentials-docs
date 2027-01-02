@@ -84,6 +84,8 @@ Your organization automatically gets these pages. `{slug}` is what you entered u
 
 The page shows your **logo** and your **description**. You can change both at any time in [Settings](overview-and-settings.md#logo-and-description).
 
+Once we have approved your organization, search engines can show this page and the pages of your badges, and previews of shared links have your description and your logo. Before that, a preview only has your name.
+
 ## Subscription tier
 
 Every new organization starts on the **Free** plan. You can upgrade when we have approved your organization. See [Billing & Plans](billing.md).
