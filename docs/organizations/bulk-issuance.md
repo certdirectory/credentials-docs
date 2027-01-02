@@ -75,7 +75,7 @@ Below **New** or **Renewal** it can say **We cannot email this address**. An ear
 
 Check the names, and then click **Issue**. The button says how many credentials it issues. You cannot change a name afterward.
 
-Each person gets their email as soon as their credential is signed. We send up to ten emails a second, so 1,000 people take about two minutes or more. You can close the page, and it goes on without you.
+Each person gets their email as soon as their credential is signed. We send up to ten emails a second, so 1,000 people take about two minutes or more, and 10,000 people about 20 minutes or more. You can close the page, and it goes on without you.
 
 ## Renew people who still have a valid credential
 
