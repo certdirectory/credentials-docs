@@ -19,7 +19,7 @@ A **badge** (a.k.a. an *Achievement* in Open Badges 3.0 terms) is a reusable tem
 |---|---|
 | **Name** | The title of the credential. People see it in emails, on the verification page and on LinkedIn. You cannot change it later. |
 | **Image** | A PNG, JPEG or WebP image, up to 5 MB. Use a square one of at least 400 by 400 pixels. |
-| **Description** | What the badge stands for. Plain text, up to 2,000 characters. |
+| **Description** | What the badge stands for. Plain text, up to 2,000 characters. Search engines and previews of shared links show the start of it, so begin with what matters most. |
 | **Earning criteria** | What someone did to earn it. Plain text, up to 5,000 characters. |
 | **Skills** *(optional)* | Up to 20 skills, such as `Kubernetes`. Type one and click **Add**, or press Enter. |
 | **Validity** | **Does not expire**, or **Expires** a number of years or days after the credential is issued. This also decides whether someone can receive the badge again: see [Planning for Renewal & Re-issuance](planning-renewals.md). |

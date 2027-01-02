@@ -40,6 +40,16 @@ A **renewed** credential has to be claimed again. Until you do, your profile onl
 !!! note "Public or private is the issuer's choice"
     The issuer decides this when they issue the credential, and it cannot be changed afterwards.
 
+## Search engines
+
+Search engines such as Google can show your profile and the pages of your credentials in their results. They decide themselves if and when they do.
+
+These stay out of search engines:
+
+- **Private** and **revoked** credentials.
+- Credentials that you have **not claimed** yet.
+- A profile with no credentials on it.
+
 ## Edit your profile
 
 Choose **Edit profile** in the menu under your initials, or in the bar on your profile.

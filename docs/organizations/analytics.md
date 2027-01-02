@@ -44,6 +44,7 @@ Some things to know when you read the number:
 - **It counts everyone:** employers, the recipients themselves, and your own team. We do not show who it was.
 - **It counts openings, not people.** Reloading the page or opening it in another tab is another view. Coming back to a tab that is still open is not.
 - **It counts the views in the period**, also of credentials that you issued before it.
+- **Search engines do not count.** A visit from Google or Bing, for example, is not a view.
 - **Private credentials** count only when someone who may see them opens the page.
 - **Numbers from before 2027 are a little too high.** Until the end of December 2026, coming back to an open tab could count again.
 

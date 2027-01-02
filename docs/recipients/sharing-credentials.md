@@ -28,6 +28,15 @@ Save it, and your LinkedIn profile links back to the verification page.
 
 **Share on X** opens a new post with a short text and the link.
 
+## What people see in a preview
+
+LinkedIn, Slack and many other sites and apps show a small preview of a link. For your credential it has the badge image, the name of the badge, your name, the issuer and the date.
+
+- If the credential is **expired**, **revoked** or **replaced** by a newer one, the preview says so.
+- For a **private** credential it only says that it is private.
+
+The site or app decides how the preview looks, and it can show an older one for a while.
+
 ## Embed it on your website
 
 **Embed** gives you code to copy:
@@ -66,7 +75,7 @@ These are on every credential's page, for everyone who can see it.
 
 ## Public profile
 
-Your public profile at `/u/{page-address}` shows all the credentials you've claimed, except private ones. **Copy profile link** on that page copies its address, and **Edit profile** lets you change it. See [Public Profile](public-profile.md).
+Your public profile at `/u/{page-address}` shows all the credentials you've claimed, except private ones. **Copy profile link** on that page copies its address, and **Edit profile** lets you change it. Search engines can find it too. See [Public Profile](public-profile.md#search-engines).
 
 ## What about private credentials?
 
