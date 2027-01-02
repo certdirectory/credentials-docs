@@ -30,12 +30,17 @@ Save it, and your LinkedIn profile links back to the verification page.
 
 ## What people see in a preview
 
-LinkedIn, Slack and many other sites and apps show a small preview of a link. For your credential it has the badge image, the name of the badge, your name, the issuer and the date.
+LinkedIn, Slack and many other sites and apps show a preview of a link, with a picture. For your credential, the picture has the badge, your name and the issuer.
 
-- If the credential is **expired**, **revoked** or **replaced** by a newer one, the preview says so.
-- For a **private** credential it only says that it is private.
+![The picture for the link of a credential: the badge, the name of the person and the issuer](../images/share-picture.png)
 
-The site or app decides how the preview looks, and it can show an older one for a while.
+- If the credential is **expired** or **replaced** by a newer one, the picture and the text say so.
+- If it is **revoked**, the text says so, and the picture has no badge and no names.
+- For a **private** credential, the preview only says that it is private.
+
+Badges, issuers and public profiles have their own pictures too. The picture of a profile shows up to five credentials that are still valid.
+
+The site or app decides how the preview looks, and it can show an older one for a while. Names in some alphabets, such as Chinese, Arabic or Sinhala, are not in the picture yet. They are in the text of the preview.
 
 ## Embed it on your website
 

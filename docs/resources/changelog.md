@@ -9,6 +9,7 @@ A high-level log of platform releases and notable changes. The most recent entri
 
 ### Q1 2027
 
+- **A picture for every shared link.** When someone shares a credential, a badge, an issuer or a profile on LinkedIn, Slack or X, the preview has a large picture with the badge, the person and the issuer. Before, it was only the badge image. An expired credential says so in the picture too. See [What people see in a preview](../recipients/sharing-credentials.md#what-people-see-in-a-preview).
 - **Every public page has its own title.** Browser tabs, search results and previews of shared links now name the badge, the issuer or the person. Before, almost every page had the same title. See [What people see in a preview](../recipients/sharing-credentials.md#what-people-see-in-a-preview).
 - **Search engines can read public pages.** That is the pages of approved organizations, their badges, and profiles and credentials of people. Credentials that are private, revoked or not claimed yet stay out. See [Search engines](../recipients/public-profile.md#search-engines).
 - **Buy Enterprise by yourself.** Click **Choose Enterprise** on the pricing page. If you are on Professional, what is left of your last payment is taken off, and you see the amount before you pay. You can go back to Professional at the end of the period that you have paid for. See [Upgrading](../organizations/billing.md#upgrading).
