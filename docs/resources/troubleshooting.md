@@ -99,7 +99,7 @@ The connection broke while we issued it, so the credential may be issued already
 You've reached your monthly recipient quota. Options:
 
 - Wait until the 1st of the next month for the quota to reset.
-- Ask us about [Enterprise](../organizations/billing.md), which has 10,000 recipients a month. Professional has the same 1,000 as Free.
+- [Upgrade to Enterprise](../organizations/billing.md#upgrading), which has 10,000 recipients a month. Professional has the same 1,000 as Free.
 - Note that re-issuing to recipients you've already issued to *this month* doesn't count again — only new emails do.
 
 ---
@@ -239,7 +239,7 @@ The address is fixed once the organization exists, and domain verification uses 
 
 ### "403 Forbidden" on every request
 
-Your organization is on the Free plan, where API keys don't work. The same key works again after you [upgrade](../organizations/billing.md#upgrading-to-professional). See [When your plan ends](../api/authentication.md#when-your-plan-ends).
+Your organization is on the Free plan, where API keys don't work. The same key works again after you [upgrade](../organizations/billing.md#upgrading). See [When your plan ends](../api/authentication.md#when-your-plan-ends).
 
 ### "We do not know if we created your key"
 
@@ -261,7 +261,7 @@ The API answers `400`. The recipient has an active, non-expiring credential of t
 
 ### "I upgraded but the new features aren't showing"
 
-- Wait a minute. Your organization's overview says **You are on the Professional plan now** as soon as the plan has changed.
+- Wait a minute. Your organization's overview says **You are on the Professional plan now**, or **Enterprise**, as soon as the plan has changed.
 - Refresh the page.
 - If you've waited more than a minute, check Stripe — the subscription should be active. If it isn't, the payment might have failed; check email and your card.
 
@@ -271,7 +271,7 @@ All invoices come from Stripe. In your organization, open **Settings → Plan an
 
 ### "Wrong amount charged"
 
-Pricing in Stripe and pricing displayed in-app should match. If they don't, contact us.
+Our prices are in US dollars, without tax. Stripe adds tax where it applies, and can show the price in your own currency. When you change from Professional to Enterprise, [what is left of your last payment is taken off](../organizations/billing.md#from-professional-to-enterprise). If the amount still looks wrong, [contact us](https://credentials.certdirectory.io/contact).
 
 ---
 
